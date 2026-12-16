@@ -1,11 +1,23 @@
-"""Gradio demosu. Repo kökünden çalıştır:  python -m app.app   (Colab'da share=True link verir)"""
-import html, json
+"""Gradio demosu (Kişi 4). Repo kökünden çalıştır:  python -m app.app
+Colab'da app/demo_colab.ipynb kullanılır; launch(share=True) bir gradio.live linki verir."""
+import html
+import json
+
 import gradio as gr
-from app.pipeline import parse_text, run, ROLES_MODULE, NOTES_MODULE
+
+from app.pipeline import ASR_AVAILABLE, ASR_MODULE, parse_text, run, run_audio, status
 
 COLORS = {"Doctor": "#dbeafe", "Patient": "#dcfce7", None: "#f3f4f6"}
 LABEL = {"Doctor": "Doktor", "Patient": "Hasta", None: "?"}
+SECTIONS = {"S": "Subjective", "O": "Objective", "A": "Assessment", "P": "Plan"}
 ORNEK = open("app/demo_metin.txt", encoding="utf-8").read()
+KISA = "A: What brings you in?\nB: I have a sore throat since yesterday.\nA: Any fever?\nB: No."
+
+
+def _time(s):
+    if s["start"] is None:
+        return ""
+    return f' · {s["start"]:.1f}–{s["end"]:.1f} sn'
 
 
 def render_transcript(d):
@@ -14,37 +26,73 @@ def render_transcript(d):
         p = "" if s["role_prob"] is None else f'{s["role_prob"]:.2f}'
         rows.append(
             f'<div style="background:{COLORS[s["role"]]};padding:6px 10px;margin:4px 0;border-radius:6px;color:#111">'
-            f'<b>{LABEL[s["role"]]}</b> <small>({s["speaker"]}, P(doktor)={p})</small><br>{html.escape(s["text"])}</div>')
+            f'<b>{LABEL[s["role"]]}</b> <small>({html.escape(s["speaker"])}, P(doktor)={p}{_time(s)})</small><br>'
+            f'{html.escape(s["text"])}</div>')
     return "".join(rows)
 
 
-def render_note(n):
-    names = {"S": "Subjective", "O": "Objective", "A": "Assessment", "P": "Plan"}
-    return "\n\n".join(f"### {k} – {names[k]}\n{n[k]}" for k in "SOAP") + f"\n\n<small>model: {n['model']}</small>"
+def render_note(n, title):
+    body = "\n\n".join(f"**{k} – {SECTIONS[k]}**\n\n{n[k]}" for k in "SOAP")
+    return f"### {title}\n\n{body}\n\n<small>model: {n['model']} · koşul: {n['condition']}</small>"
 
 
-def predict(text):
+def render_notices(notices):
+    if not notices:
+        return ""
+    return "\n".join(f"> ⚠️ {m}" for m in notices)
+
+
+def _outputs(d, notes, notices):
+    rolsuz = render_note(notes["rolsuz"], "Not – rolsüz (karşılaştırma)") if "rolsuz" in notes else ""
+    return (render_notices(notices), render_transcript(d),
+            render_note(notes["rollu"], "Not – rollü"), rolsuz,
+            json.dumps(d, ensure_ascii=False, indent=2))
+
+
+def predict_text(text, compare):
     try:
-        d, note = run(parse_text(text))
+        return _outputs(*run(parse_text(text), compare=compare))
     except Exception as e:
         raise gr.Error(str(e))
-    return render_transcript(d), render_note(note), json.dumps(d, ensure_ascii=False, indent=2)
+
+
+def predict_audio(path, compare):
+    try:
+        return _outputs(*run_audio(path, compare=compare))
+    except Exception as e:
+        raise gr.Error(str(e))
 
 
 with gr.Blocks(title="MedScribe") as demo:
-    gr.Markdown("# MedScribe\nDoktor–hasta konuşmasından rol tespiti ve SOAP notu"
-                f"\n<small>rol modülü: {ROLES_MODULE} · not modülü: {NOTES_MODULE}</small>")
+    gr.Markdown("# MedScribe\nDoktor–hasta konuşmasından konuşmacı rolü tespiti ve SOAP notu"
+                f"\n\n<small>{html.escape(status())}</small>")
     with gr.Row():
         with gr.Column():
-            inp = gr.Textbox(label="Konuşma (her satır 'A: ...' veya 'B: ...')", value=ORNEK, lines=14)
-            gr.Audio(label="Ses (yakında)", type="filepath", interactive=False)
-            btn = gr.Button("Çalıştır", variant="primary")
+            with gr.Tab("Metin"):
+                inp = gr.Textbox(label="Konuşma (her satır 'A: ...' veya 'B: ...'; İngilizce)",
+                                 value=ORNEK, lines=14)
+                gr.Examples([[ORNEK], [KISA]], inputs=inp, label="Örnekler (ikincisi kısa konuşma uyarısını gösterir)")
+                btn_text = gr.Button("Metinden çalıştır", variant="primary")
+            with gr.Tab("Ses"):
+                audio = gr.Audio(label="Ses kaydı (İngilizce, iki konuşmacı)", type="filepath",
+                                 sources=["upload", "microphone"], interactive=ASR_AVAILABLE)
+                if not ASR_AVAILABLE:
+                    gr.Markdown(f"<small>Ses modülü bu ortamda kapalı: {html.escape(ASR_MODULE)}. "
+                                "Colab (T4 GPU) defterinde açılır.</small>")
+                btn_audio = gr.Button("Sesten çalıştır", variant="primary", interactive=ASR_AVAILABLE)
+            compare = gr.Checkbox(label="Rolsüz notu da üret (araştırma sorusu: roller notu iyileştiriyor mu?)",
+                                  value=False)
         with gr.Column():
+            notices = gr.Markdown()
             tr = gr.HTML(label="Rollü transkript")
-            note = gr.Markdown()
-    with gr.Accordion("Ham JSON", open=False):
+            with gr.Row():
+                note = gr.Markdown()
+                note_rolsuz = gr.Markdown()
+    with gr.Accordion("Ham JSON (ortak format)", open=False):
         raw = gr.Code(language="json")
-    btn.click(predict, inp, [tr, note, raw])
+    outs = [notices, tr, note, note_rolsuz, raw]
+    btn_text.click(predict_text, [inp, compare], outs)
+    btn_audio.click(predict_audio, [audio, compare], outs)
 
 if __name__ == "__main__":
     demo.launch(share=True)
