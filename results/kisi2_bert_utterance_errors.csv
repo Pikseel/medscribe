@@ -1,0 +1,235 @@
+encounter,gold,pred,p_doctor,words,category,text
+D2N088,Doctor,Patient,0.0463,8,doctor speaks in first person (no 'you'),"i'm doing well , i'm doing well ."
+D2N088,Doctor,Patient,0.197,18,doctor speaks in first person (no 'you'),"i'd like to see that a little bit better , around six or seven , if possible ."
+D2N088,Patient,Doctor,0.6841,21,other / content overlap,"u- u- um , maybe not necessarily . maybe in a , uh , few months we'll check on that ."
+D2N088,Doctor,Patient,0.2971,5,other / content overlap,okay . all right .
+D2N088,Doctor,Patient,0.3563,15,doctor speaks in first person (no 'you'),"and i'm gon na get an- another hemoglobin a1c in four months , okay ?"
+D2N090,Patient,Doctor,0.5472,6,other / content overlap,"uh , s- stop eating ."
+D2N090,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N091,Doctor,Patient,0.2971,5,other / content overlap,okay . all right .
+D2N091,Doctor,Patient,0.31,6,other / content overlap,"no , nothing like that ?"
+D2N091,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N092,Patient,Doctor,0.9558,6,other / content overlap,"hey , dr . gomez ."
+D2N092,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N092,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N092,Doctor,Patient,0.4346,12,other / content overlap,i was wondering where you were going to go with that .
+D2N092,Doctor,Patient,0.1001,9,doctor speaks in first person (no 'you'),how about when i go backwards like that ?
+D2N092,Doctor,Patient,0.1058,9,doctor speaks in first person (no 'you'),and how about when i flex like this ?
+D2N092,Doctor,Patient,0.061,10,doctor speaks in first person (no 'you'),but mostly when i do that type of motion ?
+D2N093,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N093,Patient,Doctor,0.5548,7,other / content overlap,. i'm open to some suggestions .
+D2N093,Doctor,Patient,0.1853,7,other / content overlap,okay . we'll talk about that .
+D2N094,Patient,Doctor,0.9469,12,patient asks a question,"nice to meet you , dr. cooper . how are you ?"
+D2N094,Doctor,Patient,0.2566,4,other / content overlap,good for you .
+D2N094,Doctor,Patient,0.1317,11,doctor speaks in first person (no 'you'),does it hurt when i squeeze over this joint here ?
+D2N094,Doctor,Patient,0.1958,9,doctor speaks in first person (no 'you'),does it hurt when i squeeze over this ?
+D2N095,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N095,Doctor,Patient,0.2971,5,other / content overlap,okay . all right .
+D2N096,Doctor,Patient,0.1098,3,short backchannel (<=3 words),a week .
+D2N096,Doctor,Patient,0.0943,2,short backchannel (<=3 words),yeah .
+D2N096,Doctor,Patient,0.2373,4,other / content overlap,"yeah , okay ."
+D2N096,Patient,Doctor,0.7006,8,other / content overlap,"uh , that also hurts , doctor ."
+D2N096,Doctor,Patient,0.2373,4,other / content overlap,"yeah , okay ."
+D2N096,Patient,Doctor,0.917,2,short backchannel (<=3 words),uh- .
+D2N096,Doctor,Patient,0.2852,5,other / content overlap,. a little bit .
+D2N096,Doctor,Patient,0.0787,4,other / content overlap,for a week .
+D2N096,Doctor,Patient,0.0685,2,short backchannel (<=3 words),mm-hmm .
+D2N096,Patient,Doctor,0.9605,14,patient asks a question,". so , um , i hope that should n't matter , right ?"
+D2N096,Doctor,Patient,0.0462,7,other / content overlap,"no , no . definitely not ."
+D2N096,Patient,Doctor,0.9457,5,patient asks a question,. anything like that ?
+D2N096,Doctor,Patient,0.0581,3,short backchannel (<=3 words),definitely not .
+D2N096,Doctor,Patient,0.4953,15,other / content overlap,". for the next , uh , at least just three to four weeks ."
+D2N096,Doctor,Patient,0.0943,2,short backchannel (<=3 words),yeah .
+D2N096,Doctor,Patient,0.0943,2,short backchannel (<=3 words),yeah .
+D2N096,Patient,Doctor,0.8435,10,patient addresses the doctor ('you'),"i see . okay , thank you , doctor ."
+D2N096,Doctor,Patient,0.0875,3,short backchannel (<=3 words),thank you .
+D2N098,Patient,Doctor,0.6655,7,patient asks a question,so what are the possible treatments ?
+D2N098,Doctor,Patient,0.4583,8,other / content overlap,you're welcome . have a great day .
+D2N099,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N099,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N099,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N099,Doctor,Patient,0.0875,3,short backchannel (<=3 words),thank you .
+D2N099,Doctor,Patient,0.1862,9,other / content overlap,"good , good . that's a good choice ."
+D2N099,Doctor,Patient,0.2624,5,other / content overlap,okay . that's good .
+D2N099,Doctor,Patient,0.121,4,other / content overlap,"yes , zarbee's ."
+D2N099,Doctor,Patient,0.2493,22,other / content overlap,"yeah , that's the only thing it wo n't say is , "" as needed , "" or anything like that ."
+D2N099,Doctor,Patient,0.4055,3,short backchannel (<=3 words),you're welcome .
+D2N100,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N100,Patient,Doctor,0.9067,13,patient asks a question,"okay , so is there anything we can do to help it ?"
+D2N101,Patient,Doctor,0.9358,11,patient asks a question,"nice to meet you , ma'am . how are you ?"
+D2N101,Doctor,Patient,0.0581,24,doctor speaks in first person (no 'you'),"well , i perform a lot of breast reduction surgeries , pretty much every week , so it is a very common procedure ."
+D2N102,Patient,Doctor,0.8879,3,short backchannel (<=3 words),what's oxalate ?
+D2N102,Patient,Doctor,0.9208,23,patient addresses the doctor ('you'),"all right . well , let's hope we do n't have to do either of those and i see you next year ."
+D2N103,Patient,Doctor,0.9466,17,patient addresses the doctor ('you'),"yeah , it's good seeing you too dr. hughes . you look like you're doing well ."
+D2N103,Patient,Doctor,0.5088,8,other / content overlap,"yeah , also lasix and the atenolol ."
+D2N103,Doctor,Patient,0.0808,22,other / content overlap,you're going to hear me describe things in detail or repeat things as i go to reference later for my notes .
+D2N103,Patient,Doctor,0.9373,16,patient addresses the doctor ('you'),"all right , thank you . it was good to see you again dr. hughes ."
+D2N104,Doctor,Patient,0.2421,7,other / content overlap,"aw , that's great to hear ."
+D2N104,Doctor,Patient,0.4895,6,other / content overlap,okay . and what happened ?
+D2N104,Patient,Doctor,0.8517,19,patient addresses the doctor ('you'),"all right . it sounds good . thank you so much , it was great to see you ."
+D2N104,Doctor,Patient,0.2432,10,other / content overlap,it was great seeing you too . thank you .
+D2N105,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N105,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N105,Doctor,Patient,0.2556,6,other / content overlap,got it . all right .
+D2N105,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N105,Doctor,Patient,0.0823,2,short backchannel (<=3 words),okay .
+D2N105,Doctor,Patient,0.326,4,other / content overlap,mm-hmm . okay .
+D2N105,Doctor,Patient,0.0785,7,doctor speaks in first person (no 'you'),"okay , i'll make that adjustment ."
+D2N105,Patient,Doctor,0.5644,11,other / content overlap,"yeah , so heart problems kinda run in the family ."
+D2N105,Patient,Doctor,0.9681,26,patient addresses the doctor ('you'),"i see . okay . well , i guess we'll see , um , what you see from , from the , um , test ."
+D2N105,Patient,Doctor,0.9153,2,short backchannel (<=3 words),really ?
+D2N106,Doctor,Patient,0.3709,20,other / content overlap,hey charles i'm using this cool new recording device to help me with my documentation is that okay with you
+D2N106,Doctor,Patient,0.1352,10,other / content overlap,about two years ago bought this big plot of land
+D2N106,Patient,Doctor,0.5289,1,short backchannel (<=3 words),oh
+D2N106,Doctor,Patient,0.1702,8,doctor speaks in first person (no 'you'),i love it lots of deer round awesome
+D2N106,Doctor,Patient,0.3333,6,doctor speaks in first person (no 'you'),huge hunter i love hunter yeah
+D2N106,Doctor,Patient,0.4383,2,short backchannel (<=3 words),do you
+D2N106,Patient,Doctor,0.5551,1,short backchannel (<=3 words),mm-hmm
+D2N106,Doctor,Patient,0.256,7,other / content overlap,is n't what it used to be
+D2N106,Doctor,Patient,0.0576,26,other / content overlap,yeah it's you know i i seem to catch my breath a lot more than i used to and i consider myself to be pretty healthy
+D2N106,Doctor,Patient,0.1571,11,doctor speaks in first person (no 'you'),eyes they're water does n't make very much sense to me
+D2N106,Patient,Doctor,0.5551,1,short backchannel (<=3 words),mm-hmm
+D2N106,Doctor,Patient,0.0749,5,doctor speaks in first person (no 'you'),i always think it's allergies
+D2N106,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N106,Doctor,Patient,0.1508,3,short backchannel (<=3 words),mostly could be
+D2N106,Doctor,Patient,0.09,5,doctor speaks in first person (no 'you'),yeah i get eyebugers too
+D2N106,Patient,Doctor,0.6189,1,short backchannel (<=3 words),uh
+D2N106,Doctor,Patient,0.0648,21,doctor speaks in first person (no 'you'),crazy uh the last time it happened i went to the urgent care and they gave me a nebulizer that helped
+D2N106,Doctor,Patient,0.2313,3,short backchannel (<=3 words),i understand that
+D2N106,Doctor,Patient,0.3276,1,short backchannel (<=3 words),hmmm
+D2N106,Doctor,Patient,0.0778,8,doctor speaks in first person (no 'you'),hmmm yeah i'm not a big cat person
+D2N106,Doctor,Patient,0.1562,8,other / content overlap,no no travels and no symptoms right now
+D2N106,Patient,Doctor,0.5551,1,short backchannel (<=3 words),mm-hmm
+D2N106,Doctor,Patient,0.1659,1,short backchannel (<=3 words),yes
+D2N107,Patient,Doctor,0.5713,16,patient addresses the doctor ('you'),i do n't want to take this away you better go back to talking to him
+D2N107,Patient,Doctor,0.9,4,patient asks a question,can you repeat that
+D2N108,Patient,Doctor,0.6358,15,patient addresses the doctor ('you'),they did n't they mentioned that you may be able to give it to me
+D2N109,Doctor,Patient,0.2182,1,short backchannel (<=3 words),good
+D2N109,Doctor,Patient,0.2978,10,other / content overlap,sounds good sounds good good great seeing you thanks stephanie
+D2N110,Doctor,Patient,0.0923,8,doctor speaks in first person (no 'you'),i'm so upset too i love those shoes
+D2N110,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N110,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N110,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N111,Patient,Doctor,0.5781,6,other / content overlap,try to not consistent with it
+D2N111,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N111,Patient,Doctor,0.9135,42,patient addresses the doctor ('you'),ra i'm not suspicious but we're just gon na go with that okay because looking at your vitals it it is of still a bit high i'm not really comfortable i see like a hundred and eighty over you know eighty and
+D2N111,Doctor,Patient,0.2366,12,doctor speaks in first person (no 'you'),okay and then when i press on the inside does it hurt
+D2N112,Patient,Doctor,0.6656,195,patient addresses the doctor ('you'),you know it it's my back that's weak and my legs are weak both of them you know coughing sneezing seem to make it worse so sorry i'm just trying to be like a typical patient because most patients they do n't answer the darn questions so you you know all this time i still have n't gotten a chief complaint out of them so i love the way that you're trying to redirect and so you know what your doctor said you had back pain and leg pain but for me the most important thing for me to capture is that it's in the hip side of the leg side of the calf goes to the big toe and so i need them to be able to give me a perfect sort of root signature so i can hone in is that four five disk seen on the mri really significant or is it on the opposite side but again i'm sorry i'm purposely trying to be in a difficult patient because some of these patients he asked them fifty different questions they wo n't answer any of them so anyway sorry about well
+D2N112,Doctor,Patient,0.2137,2,short backchannel (<=3 words),that's okay
+D2N112,Doctor,Patient,0.2592,1,short backchannel (<=3 words),absolutely
+D2N113,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N113,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N113,Patient,Doctor,0.7572,18,other / content overlap,okay alright so i'll make sure i'll have them set up an appointment with our our family doctor
+D2N113,Patient,Doctor,0.5215,2,short backchannel (<=3 words),alright perfect
+D2N113,Patient,Doctor,0.5321,2,short backchannel (<=3 words),okay bye
+D2N113,Doctor,Patient,0.3464,1,short backchannel (<=3 words),bye
+D2N114,Patient,Doctor,0.932,8,patient addresses the doctor ('you'),good morning Julie how are you doing today
+D2N114,Doctor,Patient,0.0543,16,doctor speaks in first person (no 'you'),i'm doing okay i'm just a little nervous about what's been going on with my headaches
+D2N114,Patient,Doctor,0.9203,22,patient addresses the doctor ('you'),okay so i know you were sent here by your your pcp what was your understanding of why you were sent here
+D2N114,Doctor,Patient,0.0757,90,doctor speaks in first person (no 'you'),yeah so i actually have been someone who been struggling with headaches for years now ever since i was a teenager and they used to be around my when i would have my menstrual my menses but as i got older i noticed that it has been with that and also i can get it when i'm really stressed but recently and why i went to her is because my headaches have been getting a lot more they've just been happening a lot more frequently and a lot more severe
+D2N114,Patient,Doctor,0.8349,22,patient addresses the doctor ('you'),okay can you tell me a little bit about them what how do they how do they feel when they come on
+D2N114,Doctor,Patient,0.0698,30,doctor speaks in first person (no 'you'),so they say mostly on my right side and it even seems like it's like behind my eye and it just like this pulsing like this really bad pulsing sensation
+D2N114,Patient,Doctor,0.9269,43,patient addresses the doctor ('you'),okay do you notice these any activities or time of the day that makes them worse i know you said they they seem to get worse around your menstrual periods but is there any time of the day or that makes them worse
+D2N114,Doctor,Patient,0.0704,57,other / content overlap,i i have noticed that you know i've been trying to exercise more in order to lose weight but i ca n't even really exercise for very long because i start of as soon as i start to jog i my headaches the headaches come back on a lot worse so i notice it when i'm exercising
+D2N114,Doctor,Patient,0.1034,8,doctor speaks in first person (no 'you'),in my on the side of my vision
+D2N114,Patient,Doctor,0.9616,18,patient addresses the doctor ('you'),okay okay and have you experienced any numbness or tingling to your hands or feet or your face
+D2N114,Doctor,Patient,0.0682,4,doctor speaks in first person (no 'you'),no i have n't
+D2N114,Patient,Doctor,0.8766,33,patient addresses the doctor ('you'),okay so you you like to run a lot what kind of do you do you use a a good shoe you know what kind of shoes do you use for your running
+D2N114,Doctor,Patient,0.1544,37,doctor speaks in first person (no 'you'),yeah i yeah i i'm starting to get back into it i'm a big new balance person in asics so yeah those are the two brands i like to wear yeah so right now i'm using asics
+D2N114,Doctor,Patient,0.3276,1,short backchannel (<=3 words),hmmm
+D2N114,Doctor,Patient,0.1262,2,short backchannel (<=3 words),it is
+D2N114,Patient,Doctor,0.9437,42,patient addresses the doctor ('you'),so have you had any let's get back to the exam here have you had a recent mri of your brain i saw one from a few years ago but as doctor white said anything about getting a more a recent mri
+D2N114,Doctor,Patient,0.4505,28,other / content overlap,yeah she was gon na put one in but she wanted me to see you first and urgently so they have n't called me yet for the mri
+D2N114,Patient,Doctor,0.9239,66,patient addresses the doctor ('you'),okay so that's good we i think we'll we will follow up with that mri but let's go ahead and take a do a quick physical exam here i reviewed your vitals that the the assistant collected when you came in and everything there looks good including your blood pressure you know with symptoms like that that's one of those things that i'd be concerned about
+D2N114,Patient,Doctor,0.9656,106,patient addresses the doctor ('you'),now on your heart exam it sounds like it's normal sinus rhythm with no murmurs rubs or gallops so that's good as i listen i'm gon na go ahead and look here in your eyes the funduscopic exam shows papilledema and that's just some of swelling behind there in the eye and this let me do a a neurological exam this will take a few minutes you get up to follow my instructions as we go through that okay on neurological exam your cranial nerves one through twelve are intact including a normal cranial reflex and just went to watch you walk across the room here
+D2N114,Patient,Doctor,0.9473,262,patient addresses the doctor ('you'),that's okay for your first problem your headaches your symptoms are concerning for what we call idiopathic intracranial hypertension and this is a condition that that you have increased pressure in the in your head in your brain without any known cause for it now patient also presents with often present with symptoms such as yours you know headaches worsening with activity ringing in the ears changes in your vision so i'm i'm pretty confident that that's what we're having here now why we get concerned is if the pressure continues to increase this can lead to some permanent changes in your vision so i i do wan na get a a few more tests just so we can confirm that diagnosis and the first one that we just talked about is an mri i think it's really important to get that to check for any other condition that could be contributing to your symptoms now once i have that result i'm gon na be doing also doing a spinal tap which will help me evaluate the pressure in the brain and it can also help you feel better if you do have an increased pressure by taking the decreasing the amount of that pressure just by taking a a a little bit of fluid off of that and lastly i want you to be seen by a neuro-ophthalmologist for a complete eye exam now i i know that sounds like a lot of information but i think it's really important we get that accomplished do you have any questions for me
+D2N114,Doctor,Patient,0.3951,46,other / content overlap,yeah that is a lot and so i i'm sure i'll have more that comes up but so let's say we do all this test and it confirms what you're saying does that mean was i referred to you because that means i will need surgery
+D2N114,Patient,Doctor,0.9306,50,patient addresses the doctor ('you'),not necessarily if you have idiopathic intracranial hypertension there are number of medications that we can try to help decrease that pressure in your brain and this will also help you have less headaches when you exercise as exercise and weight loss are also an important part of the treatment
+D2N114,Doctor,Patient,0.3645,26,doctor speaks in first person (no 'you'),okay alright alright and i'll probably add something about so is this something i'll be doing soon is this all things i'll be doing this week
+D2N114,Patient,Doctor,0.9067,59,patient addresses the doctor ('you'),yeah that's a great question here i i'm gon na go ahead and we're gon na for the mri i'll have to get a preapproval from your insurance company i will work on that my my my team in the front office will get that preapproved and then once that's done we'll call you to help schedule that mri
+D2N115,Patient,Doctor,0.5551,1,short backchannel (<=3 words),mm-hmm
+D2N115,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N116,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N117,Patient,Doctor,0.5953,8,other / content overlap,all of the above shooting stabbing very sharp
+D2N117,Doctor,Patient,0.2354,1,short backchannel (<=3 words),now
+D2N117,Patient,Doctor,0.8683,14,patient addresses the doctor ('you'),kind of a tennis guy too right did you see the the australia open
+D2N117,Patient,Doctor,0.7261,12,patient addresses the doctor ('you'),yeah hey did you see the masters i know you're a golfer
+D2N117,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N117,Doctor,Patient,0.4721,1,short backchannel (<=3 words),right
+D2N117,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.5551,1,short backchannel (<=3 words),mm-hmm
+D2N118,Patient,Doctor,0.5551,1,short backchannel (<=3 words),mm-hmm
+D2N118,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Doctor,Patient,0.455,26,other / content overlap,because you do keep having these all the time and so maybe there's something else going wrong and so they can help get that under control
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Doctor,Patient,0.362,7,other / content overlap,just to help you with that diet
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N118,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N118,Patient,Doctor,0.5551,1,short backchannel (<=3 words),mm-hmm
+D2N119,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N119,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N119,Patient,Doctor,0.5072,3,short backchannel (<=3 words),alright thank you
+D2N119,Doctor,Patient,0.3376,2,short backchannel (<=3 words),you're welcome
+D2N119,Doctor,Patient,0.4452,8,other / content overlap,you're welcome i'll see you in a month
+D2N119,Patient,Doctor,0.5615,2,short backchannel (<=3 words),alright thanks
+D2N120,Patient,Doctor,0.7656,4,other / content overlap,let me separate these
+D2N120,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N120,Patient,Doctor,0.5391,3,short backchannel (<=3 words),okay that's painful
+D2N120,Patient,Doctor,0.6196,2,short backchannel (<=3 words),okay okay
+D2N120,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N120,Patient,Doctor,0.5072,3,short backchannel (<=3 words),alright thank you
+D2N121,Doctor,Patient,0.4583,2,short backchannel (<=3 words),okay and
+D2N121,Patient,Doctor,0.5838,6,other / content overlap,yeah do n't do that anymore
+D2N122,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N122,Doctor,Patient,0.4417,15,other / content overlap,i i know you're scared but we'll be right here with you the whole way
+D2N122,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N123,Patient,Doctor,0.7971,17,patient addresses the doctor ('you'),they're looking you know okay they are all within you know the range that we are targeting
+D2N124,Doctor,Patient,0.3052,8,other / content overlap,sure so it does n't quite feel stable
+D2N124,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N124,Doctor,Patient,0.2795,1,short backchannel (<=3 words),great
+D2N124,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N124,Patient,Doctor,0.5997,4,patient addresses the doctor ('you'),alright thank you doctor
+D2N125,Patient,Doctor,0.9594,15,other / content overlap,miss edwards is here for evaluation of facial pain this is a 54 -year-old male
+D2N125,Patient,Doctor,0.7742,8,patient addresses the doctor ('you'),good to see you mister edwards i'm doctor
+D2N125,Doctor,Patient,0.0748,69,other / content overlap,tell me what's been going on yeah so i've got this stabbing shooting pain i've had for a while you know and it it especially right here in my right face right in that cheek bone area it's sometimes it gets super hot i've had it for i think a couple of months now and i went to my family doctor and they said i should come see you
+D2N125,Patient,Doctor,0.7798,14,patient addresses the doctor ('you'),okay great i would like to ask you a little bit more about that
+D2N125,Doctor,Patient,0.1939,51,other / content overlap,had in your face do you remember how long that you had it probably for about two or three months just just came on slowly i started noticing it but now it's i have episodes where just shooting stabbing kind of a pain in my right cheek bone right face area
+D2N125,Patient,Doctor,0.9564,18,patient addresses the doctor ('you'),mm-hmm do you have any sensory loss meaning like numbness or tingling in that part of your face
+D2N125,Doctor,Patient,0.3624,89,other / content overlap,have you noticed any weakness on that side of the face like when you smile or while you're doing other things any weakness there not really i mean i've i've i've tried to you know when i smile my smile seems equal on both sides my eyes i do n't have any weakness there my vision seems to be unchanged but just this stabbing severe pain it's just like excruciating pain that i get sometimes does it happen on its own or there are certain things that trigger it
+D2N125,Doctor,Patient,0.1059,19,other / content overlap,sometimes certain kind of sensory outside of the wind sometimes that seems to trigger it but that's about it
+D2N125,Patient,Doctor,0.6874,16,patient addresses the doctor ('you'),okay and anything that you've done to to that helps for a little bit when you
+D2N125,Doctor,Patient,0.376,2,short backchannel (<=3 words),pain excess
+D2N125,Doctor,Patient,0.072,24,other / content overlap,but that's you know so i i went to my family doctor and he said you know i really need to see a neurosurgeon
+D2N125,Patient,Doctor,0.8408,10,other / content overlap,got it how long do these episodes last these pain
+D2N125,Doctor,Patient,0.2008,22,other / content overlap,you know it can last for anywhere from a few minutes to sometimes about an hour but generally generally a few minutes
+D2N125,Patient,Doctor,0.9352,14,patient addresses the doctor ('you'),any history of something like multiple sclerosis or any brain tumors that you know
+D2N125,Doctor,Patient,0.2956,60,other / content overlap,no nothing like that alright any other kinda headache symptoms that have anything like you had migraines or anything related to the headaches i mean i get occasional headaches but not really i do n't have a history of migraines but i occasionally get headaches like everybody else i take some tylenol that usually goes away but this is different
+D2N125,Patient,Doctor,0.6951,12,patient asks a question,how severe is the pain on a scale of one to ten
+D2N125,Patient,Doctor,0.9057,19,patient addresses the doctor ('you'),that looks nice and symmetric i'm gon na rub my fingers next to your ear can you hear that
+D2N125,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N125,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N125,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N125,Patient,Doctor,0.734,19,other / content overlap,well the first line would be to try some medications usually we start with medications that are called gabapentin
+D2N125,Patient,Doctor,0.5544,1,short backchannel (<=3 words),okay
+D2N125,Patient,Doctor,0.9252,24,other / content overlap,for considering a surgery to decompress the nerve the root cause of the problem is the compression of the blood vessel against the nerve
+D2N125,Patient,Doctor,0.9317,31,patient addresses the doctor ('you'),skin reaction to this medication and particularly people who have eustachian descent so that we may do some genetic testing just to make sure that it will be safe for you
+D2N125,Doctor,Patient,0.4074,6,other / content overlap,okay sounds good let's do it
+D2N125,Patient,Doctor,0.8842,32,patient addresses the doctor ('you'),okay so i will prescribe that for you and then we will see how that goes and if your pain continues we can talk about different surgical options to treat the pain
+D2N125,Doctor,Patient,0.2633,52,other / content overlap,yeah i think i would like to try the tegretol first and if that does n't work then i can come back and so once should i come back and just to kinda check back with you and see if you know if it's had enough time for a fact or not
+D2N126,Doctor,Patient,0.3861,3,short backchannel (<=3 words),nice that's great
+D2N126,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah
+D2N126,Patient,Doctor,0.5551,1,short backchannel (<=3 words),mm-hmm
+D2N127,Doctor,Patient,0.207,3,short backchannel (<=3 words),all of them
+D2N127,Doctor,Patient,0.4163,37,other / content overlap,no there's no judgment here whatsoever i want to make sure that i'm giving you the best advise possible and in order to do that i need the most information that you can provide me makes sense
+D2N127,Doctor,Patient,0.4306,1,short backchannel (<=3 words),where
+D2N127,Doctor,Patient,0.0853,8,doctor speaks in first person (no 'you'),no not by any means i am saying
+D2N127,Patient,Doctor,0.7077,1,short backchannel (<=3 words),yeah

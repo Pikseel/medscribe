@@ -1,0 +1,647 @@
+{
+  "dialogue_id": "D2N106",
+  "source": "aci-bench-test1",
+  "reference_note": "CHIEF COMPLAINT\n\nShortness of breath.\n\nHISTORY OF PRESENT ILLNESS\nCharles Sullivan is a pleasant 45-year-old male who presents to the clinic today for the evaluation of shortness of breath. The onset of his symptoms began 2 years ago. He has noticed that his breathing is not what it used to be. He describes an increased need to catch his breath. The patient also reports he gets “mid-shortness of breath” without reason. He has been seen at an urgent care where he received a nebulizer treatment and was prescribed an inhaler, which he uses when his symptoms are present. The patient states his symptoms are aggravated by living with a cat in his house and are present even when the cat is not around or is outside. He has experienced epiphora with rheum present that he attributes to allergies. He has had diarrhea after consuming large amounts of alcohol. He denies any symptoms at this time including shortness of breath, rash, nausea, vomiting, and lip or throat swelling. The patient denies any previous issues with allergies.\n\nHe enjoys hunting.\n\nVITALS\n\nOxygen Saturation: Normal on room air.\n\nPHYSICAL EXAM\n\nCONSTITUTIONAL: In no apparent distress.\nHEAD: No angioedema.\nRESPIRATORY: No audible stridor. I do appreciate some faint expiratory wheezing bilaterally in all lung fields.\nSKIN: No rash.\n\nRESULTS\n\nA chest x-ray, obtained and reviewed today is normal.\nPulmonary function test, obtained and reviewed today is normal.\n\nASSESSMENT\n\nNewly diagnosed allergic asthma.\n\nPLAN\n\nAfter reviewing the patient's examination, radiographic findings, and pulmonary function test results today, I have had a lengthy discussion with him regarding his current symptoms. He will continue to use the albuterol inhaler; however, he should limit its use to when he is experiencing a severe flare-up of symptoms. I advised he should take it as soon as he starts to feel any symptoms at all. I have also prescribed the patient Singulair 10 mg to be taken once daily. This should help to decrease the occurrences of his asthma. I have also recommended we proceed with an allergy skin test to target what his triggers are in the hope that we can avoid any other management. If we unable to determine his allergens, then we may consider further testing or immunotherapy.\n\nINSTRUCTIONS\n\nThe patient will follow up with me in 1 week for skin testing.",
+  "segments": [
+    {
+      "id": 0,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "hey charles i'm using this cool new recording device to help me with my documentation is that okay with you"
+    },
+    {
+      "id": 1,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "sure"
+    },
+    {
+      "id": 2,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "awesome how are you doing today"
+    },
+    {
+      "id": 3,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "well i could be better you know i moved out in the city"
+    },
+    {
+      "id": 4,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "about two years ago bought this big plot of land"
+    },
+    {
+      "id": 5,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "oh"
+    },
+    {
+      "id": 6,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "i love it lots of deer round awesome"
+    },
+    {
+      "id": 7,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "you be hunter"
+    },
+    {
+      "id": 8,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "huge hunter i love hunter yeah"
+    },
+    {
+      "id": 9,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "i have a refrigerator full of venison at home"
+    },
+    {
+      "id": 10,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "do you"
+    },
+    {
+      "id": 11,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "mm-hmm"
+    },
+    {
+      "id": 12,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "you want to carry share sure yeah we can switch"
+    },
+    {
+      "id": 13,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "nice but so the thing is i have noticed that for some reason my breathing"
+    },
+    {
+      "id": 14,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "is n't what it used to be"
+    },
+    {
+      "id": 15,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "sure"
+    },
+    {
+      "id": 16,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "yeah it's you know i i seem to catch my breath a lot more than i used to and i consider myself to be pretty healthy"
+    },
+    {
+      "id": 17,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "you look pretty healthy"
+    },
+    {
+      "id": 18,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "thanks so do you thank you you you're feeling short of breath"
+    },
+    {
+      "id": 19,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "yes"
+    },
+    {
+      "id": 20,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "okay is there you know is there any other symptoms that you have with that i get like you know mid shortness of breath suddenly for some reason i'm not quite sure why"
+    },
+    {
+      "id": 21,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "hmmm"
+    },
+    {
+      "id": 22,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "eyes they're water does n't make very much sense to me"
+    },
+    {
+      "id": 23,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "mm-hmm"
+    },
+    {
+      "id": 24,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "i always think it's allergies"
+    },
+    {
+      "id": 25,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "okay"
+    },
+    {
+      "id": 26,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "mostly could be"
+    },
+    {
+      "id": 27,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "i have a dog that eyes water like that she always gets eyebugers"
+    },
+    {
+      "id": 28,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "yeah i get eyebugers too"
+    },
+    {
+      "id": 29,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "uh"
+    },
+    {
+      "id": 30,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "crazy uh the last time it happened i went to the urgent care and they gave me a nebulizer that helped"
+    },
+    {
+      "id": 31,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "they prescribed me an inhaler that i use now when i feel the symptoms coming on"
+    },
+    {
+      "id": 32,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "okay great do you ever notice a rash with any of this"
+    },
+    {
+      "id": 33,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "no"
+    },
+    {
+      "id": 34,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "do you have any nausea vomiting"
+    },
+    {
+      "id": 35,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "no"
+    },
+    {
+      "id": 36,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "besides when you go out heavy drinking right"
+    },
+    {
+      "id": 37,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "i mean i diarrhea quite a bit once i go out"
+    },
+    {
+      "id": 38,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "i understand that"
+    },
+    {
+      "id": 39,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "heavy drinking"
+    },
+    {
+      "id": 40,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "yeah do you ever get lip or throat swelling"
+    },
+    {
+      "id": 41,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "no"
+    },
+    {
+      "id": 42,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "have you ever had any issues with allergies in the past"
+    },
+    {
+      "id": 43,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "no"
+    },
+    {
+      "id": 44,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "hmmm what situations do you notice the symptoms come on when is it when you're near your cat or outside the house"
+    },
+    {
+      "id": 45,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "i have noticed them in all three situations"
+    },
+    {
+      "id": 46,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "hmmm"
+    },
+    {
+      "id": 47,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "in the house when the cat is n't around and outside as well"
+    },
+    {
+      "id": 48,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "hmmm yeah i'm not a big cat person"
+    },
+    {
+      "id": 49,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "no neither"
+    },
+    {
+      "id": 50,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "do you do you have any symptoms now well which is"
+    },
+    {
+      "id": 51,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "no"
+    },
+    {
+      "id": 52,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "no no travels and no symptoms right now"
+    },
+    {
+      "id": 53,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "mm-hmm"
+    },
+    {
+      "id": 54,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "okay"
+    },
+    {
+      "id": 55,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "okay alright so i'm gon na do a physical exam for you right now your vital signs look good your pulse is okay and yeah your pulse ox is normal so that's good you do n't appear in any distress you may be might be a little bit nervous to come in and see me but looks pretty good i do not appreciate any rash on your body there is no angioedema which is just swelling of your lips like you mentioned no audible stridor which is a bad noise in your airway when it gets swollen so that's good news if you just want to take a deep breath listening to your lungs on your lungs exam i do appreciate some faint expiratory wheezing bilaterally in all lung fields so i know you had a chest x-ray when you came in i'm looking at that chest x-ray right now and your pulmonary function test and they were both normal so let's talk a little bit about what i think is going on for your first problem you have newly diagnosed allergic asthma so i want you to continue the albuterol inhaler i do n't want you to wait until your symptoms flare up or are bad take it as soon as you start to feel any symptoms at all i'm gon na prescribe something else called singulair ten milligrams you might have seen some commercials for it"
+    },
+    {
+      "id": 56,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "hmmm"
+    },
+    {
+      "id": 57,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "you take that once daily and that's gon na help decrease the occurrences of your asthma"
+    },
+    {
+      "id": 58,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "hmmm"
+    },
+    {
+      "id": 59,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "i also am gon na proceed with allergy testing have you ever had an allergy test before"
+    },
+    {
+      "id": 60,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "no"
+    },
+    {
+      "id": 61,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "okay we'll start with skin testing and we'll see if we can target what the triggers in hopes in hopes that we can avoid any any other management and this can be successful if we ca n't figure out what it is from that we'll have to discuss more testing in your blood and do immunotherapy so i wan na see you next week to schedule the skin testing do you have any questions for me"
+    },
+    {
+      "id": 62,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.152658,
+      "text": "should i come my cats"
+    },
+    {
+      "id": 63,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.847342,
+      "text": "yes"
+    }
+  ]
+}

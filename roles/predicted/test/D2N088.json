@@ -1,0 +1,807 @@
+{
+  "dialogue_id": "D2N088",
+  "source": "aci-bench-test1",
+  "reference_note": "CHIEF COMPLAINT\n\nUpper respiratory infection.\n\nHISTORY OF PRESENT ILLNESS\n\nAndrew Campbell is a 59-year-old male with a past medical history significant for depression, type 2 diabetes, and hypertension. He presents today with an upper respiratory infection.\n\nThe patient reports that he has been doing a bit of work out in the yard in the last week or so. He started to feel really tired and short of breath. The patient denies coughing up anything, but he feels like he will soon be coughing up phlegm. He denies having a fever, but he felt a little warm. He attributed this to exerting himself. He reports that his elbows hurt quite a bit. He notes his knees were pretty tired and he felt some tension around his knees. The patient attributes these symptoms to lifting heavy bags. He has not been wearing a mask as much recently. He believes that he caught his first cold and his symptoms have worsened. He has had both of his COVID vaccinations.\n\nHe denies any history of seasonal allergies.\n\nRegarding his depression, he states it has been a crazy year and a half. He was a little concerned about that, but for the most part, he has been doing well with it. His wife got him into barre classes and this has been relaxing.\n\nRegarding his diabetes, he has been monitoring his sugar levels while he is at work, but is not as consistent on Saturdays and Sundays. His diet has been pretty good for the most part, except for some house parties. They have not been elevated since his respiratory symptoms began.\n\nThe patient has been monitoring his blood pressure at home. He reports that he is very regular with monitoring his blood pressure during the week, though less consistently on weekends. He reports his blood pressure has been under control. He has continued to utilize lisinopril 20 mg, daily.\n\nThe patient denies nausea, vomiting, diarrhea.\n\nREVIEW OF SYSTEMS\n\n• Constitutional: Denies fever.\n• Cardiovascular: Endorses dyspnea on exertion.\n• Respiratory: Endorses shortness of breath and cough.\n• Gastrointestinal: Denies nausea or diarrhea.\n• Musculoskeletal: Endorses bilateral elbow and knee pain.\n• Psychiatric: Endorses depression.\n\nPHYSICAL EXAMINATION\n\n• Respiratory: Scattered rhonchi bilaterally, clears with cough.\n• Cardiovascular: No murmurs, gallops, or rubs. No extra heart sounds.\n• Musculoskeletal: Edema in the bilateral lower extremities. Pain to palpation of the bilateral elbows.\n\nRESULTS\n\nX-ray of the chest is unremarkable. No airspace disease. No signs of pneumonia.\n\nHemoglobin A1c is elevated at 8.\n\nASSESSMENT AND PLAN\n\nAndrew Campbell is a 59-year-old male with a past medical history significant for depression, type 2 diabetes, and hypertension. He presents today with an upper respiratory infection.\n\nUpper respiratory infection.\n• Medical Reasoning: I believe he has contracted a viral syndrome. His chest x-ray was unremarkable and he has received both doses of the COVID-19 vaccination.\n• Additional Testing: We will obtain a COVID-19 test to rule this out.\n• Medical Treatment: I recommend he use Robitussin for cough, as well as ibuprofen or Tylenol if he develops a fever.\n\nDepression.\n• Medical Reasoning: He has been practicing barre classes and is doing well overall.\n• Medical Treatment: I offered medication or psychotherapy, but the patient opted to defer at this time.\n\nDiabetes type 2.\n• Medical Reasoning: His blood glucose levels have been well controlled based on home monitoring, but his recent hemoglobin A1c was elevated.\n• Additional Testing: We will repeat a hemoglobin A1c in 4 months.\n• Medical Treatment: We will increase his metformin to 1000 mg twice daily.\n\nHypertension.\n• Medical Reasoning: He has been compliant with lisinopril and his blood pressures have been well controlled based on home monitoring.\n• Additional Testing: We will order a lipid panel.\n• Medical Treatment: He will continue on lisinopril 20 mg once daily. This was refilled today.\n\nFollow up: I would like to see him back in approximately 4 months.\n\nPatient Agreements: The patient understands and agrees with the recommended medical treatment plan.",
+  "segments": [
+    {
+      "id": 0,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "hi , andrew . how are you ?"
+    },
+    {
+      "id": 1,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "hey , good to see you ."
+    },
+    {
+      "id": 2,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "i'm doing well , i'm doing well ."
+    },
+    {
+      "id": 3,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "good ."
+    },
+    {
+      "id": 4,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "so , i know the nurse told you about dax . i'd like to tell dax a little bit about you ."
+    },
+    {
+      "id": 5,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "sure ."
+    },
+    {
+      "id": 6,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "uh , so , andrew is a 59-year-old male with a past medical history , significant for depression , type two diabetes , and hypertension who presents today with an upper respiratory infection . so , andrew , what's going on ?"
+    },
+    {
+      "id": 7,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "yeah . we were doing a bit of work out in the yard in the last week or so and i started to feel really tired , was short of breath . um , we- we're not wearing masks as much at the end of the summer and i think i caught my first cold and i think it just got worse ."
+    },
+    {
+      "id": 8,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right . um , now , have you had your covid vaccines ?"
+    },
+    {
+      "id": 9,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "yeah , both ."
+    },
+    {
+      "id": 10,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right . and , um , do you have any history of any seasonal allergies at all ?"
+    },
+    {
+      "id": 11,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "none whatsoever ."
+    },
+    {
+      "id": 12,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right . and when you say you're having some shortness of breath , did you feel short of breath walking around or at rest ?"
+    },
+    {
+      "id": 13,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "uh , usually , it was lifting or carrying something . we were doing some landscaping , so i was carrying some heavy bags of soil and i , i got really winded . it really surprised me ."
+    },
+    {
+      "id": 14,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . and are you coughing up anything ?"
+    },
+    {
+      "id": 15,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "not yet , but i feel like that's next ."
+    },
+    {
+      "id": 16,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . and fevers ?"
+    },
+    {
+      "id": 17,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "uh , i felt a little warm , but i , i just thought it was because i was exerting myself ."
+    },
+    {
+      "id": 18,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right . and any other symptoms like muscle aches , joint pain , fatigue ?"
+    },
+    {
+      "id": 19,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "my elbows hurt quite a bit and my knees were pretty tired . l- like i said , i really felt some tension around my knees , but , uh , i think that was a lot to do with , uh , lifting the bags ."
+    },
+    {
+      "id": 20,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right . um , so , you know , how about , how are you doing in terms of your other medical problems , like your depression ? how are you doing with that ? i know we've , you know , talked about not putting you on medication for it because you're on medication for other things . what's going on ?"
+    },
+    {
+      "id": 21,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "i- it's been kind of a crazy year and a half . i was a little concerned about that but , for the most part , i've been , been doing well with it . my , my wife got me into barre classes , to help me relax and i think it's working ."
+    },
+    {
+      "id": 22,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right , great . and , and in terms of your diabetes , how are you doing watching your , your diet and your sugar intake ?"
+    },
+    {
+      "id": 23,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "uh , i've been monitoring my sugar levels while i am going to work during the week . uh , not so , uh , if its saturday or sunday i usually don't remember . uh , the diet's been pretty good for the most part , except for , you know , some house parties and things like that . but , uh , been good for the most part ."
+    },
+    {
+      "id": 24,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay and have they been elevated at all since this episode of your-"
+    },
+    {
+      "id": 25,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "no ."
+    },
+    {
+      "id": 26,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . and then , how , lastly , for your high blood pressure , have you been monitoring your blood pressures at home ? did you buy the cuff like i suggested ?"
+    },
+    {
+      "id": 27,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "uh , same thing . during the while i'm going to work, i'm regular about monitoring it, but if its a saturday or sunday, not so much . but , uh , it's , it's been under control ."
+    },
+    {
+      "id": 28,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "but you're taking your medication ?"
+    },
+    {
+      "id": 29,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "yes ."
+    },
+    {
+      "id": 30,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right . well , you know , i know that , you know , you've endorsed , you know , the shortness of breath and some joint pain . um , how about any other symptoms ? nausea or vomiting ? diarrhea ?"
+    },
+    {
+      "id": 31,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "no ."
+    },
+    {
+      "id": 32,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "anything like that ?"
+    },
+    {
+      "id": 33,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "no ."
+    },
+    {
+      "id": 34,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right . well , i wan na go ahead and do a quick physical exam , all right ? hey , dragon , show me the vital signs . so , your vital signs here in the office look quite good ."
+    },
+    {
+      "id": 35,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 36,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "you know , everything's looking normal , you do n't have a fever , which is really good . um , i'm just gon na go ahead and listen to your heart and your lungs and , kind of , i'll let you know what i hear , okay ?"
+    },
+    {
+      "id": 37,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "sure ."
+    },
+    {
+      "id": 38,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . so , on your physical exam , you know , your heart sounds nice and strong . your lungs , you do have scattered ronchi bilaterally on your lung exam . uh , it clears with cough . um , i do notice a little bit of , um , some edema of your lower extremities and you do have some pain to palpation of your elbows bilaterally . um , so , let's go ahead , i want to look at some of your results , okay ?"
+    },
+    {
+      "id": 39,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 40,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "hey , dragon . show me the chest x-ray ."
+    },
+    {
+      "id": 41,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "so , i reviewed the results of your chest x-ray and everything looks good . there's no airspace disease , there's no pneumonia , so that's all very , very good , okay ?"
+    },
+    {
+      "id": 42,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "good ."
+    },
+    {
+      "id": 43,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "hey , dragon . show me the diabetic labs ."
+    },
+    {
+      "id": 44,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "and here , looking at your diabetic labs , you know , your hemoglobin a1c is a little elevated at eight ."
+    },
+    {
+      "id": 45,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 46,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "i'd like to see that a little bit better , around six or seven , if possible ."
+    },
+    {
+      "id": 47,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 48,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "um , so let's talk a little bit about my assessment and my plan for you ."
+    },
+    {
+      "id": 49,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 50,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "so , for your first problem , this upper respiratory infection , i believe you , you have a viral syndrome , okay ? we'll go ahead and we'll send a covid test , just to make sure that you do n't have covid ."
+    },
+    {
+      "id": 51,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 52,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "uh , but overall , i think that , um , you know , this will resolve in a couple of days . i do n't think you have covid , you do n't have any exposures , that type of thing ."
+    },
+    {
+      "id": 53,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 54,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "so , i think that this will improve . i'll give you some robitussin for your cough and i would encourage you take some ibuprofen , tylenol for any fever , okay ?"
+    },
+    {
+      "id": 55,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "you got it ."
+    },
+    {
+      "id": 56,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "for your next problem , your depression , you know , it sounds like you're doing well with that , but again , i'm happy to start on a med- , a medical regiment or ..."
+    },
+    {
+      "id": 57,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 58,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": ". refer you to psychotherapy , if you think that that would be helpful ."
+    },
+    {
+      "id": 59,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 60,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "would you like that ?"
+    },
+    {
+      "id": 61,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "u- u- um , maybe not necessarily . maybe in a , uh , few months we'll check on that ."
+    },
+    {
+      "id": 62,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . all right ."
+    },
+    {
+      "id": 63,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "for your third problem , your type two diabetes , i want to go ahead and increase your metformin to 1000 milligrams , twice daily ."
+    },
+    {
+      "id": 64,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 65,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "and i'm gon na get an- another hemoglobin a1c in four months , okay ?"
+    },
+    {
+      "id": 66,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "okay , sure ."
+    },
+    {
+      "id": 67,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "hey , dragon . order a hemoglobin a1c ."
+    },
+    {
+      "id": 68,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "and lastly , for your high blood pressure , it looks like you're doing a really good job managing that . i want to go ahead and continue you on the , um , lisinopril , 20 milligrams a day ."
+    },
+    {
+      "id": 69,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 70,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "and i'm gon na go ahead and order a lipid panel , okay ?"
+    },
+    {
+      "id": 71,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "sure ."
+    },
+    {
+      "id": 72,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "do you need a refill of the lisinopril ?"
+    },
+    {
+      "id": 73,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "actually , i do ."
+    },
+    {
+      "id": 74,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "okay . hey , dragon . order lisinopril , 20 milligrams daily ."
+    },
+    {
+      "id": 75,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "so , the nurse will be in , she'll help you , uh , make a follow-up appointment with me . i want to see you again in about four months ."
+    },
+    {
+      "id": 76,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "okay ."
+    },
+    {
+      "id": 77,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "let me know if your symptoms worsen and we can talk more about it , okay ?"
+    },
+    {
+      "id": 78,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.024122,
+      "text": "you got it ."
+    },
+    {
+      "id": 79,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.975878,
+      "text": "all right . hey , dragon . finalize the note ."
+    }
+  ]
+}

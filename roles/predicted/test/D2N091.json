@@ -1,0 +1,447 @@
+{
+  "dialogue_id": "D2N091",
+  "source": "aci-bench-test1",
+  "reference_note": "CHIEF COMPLAINT\n\nAnnual exam.\n\nHISTORY OF PRESENT ILLNESS\n\nJerry Nguyen a 54-year-old male with a past medical history significant for osteoporosis, and multiple sclerosis, who presents for an annual exam.\n\nThe patient states he has been traveling all over the country. He notes it has been a stressful summer and adjusting to everything in the fall.\n\nThe patient reports a lack of sleep. He has tried melatonin, meditation, and stretching every morning, but nothing has helped.\n\nFor treatment of his osteoporosis, he is on Fosamax. He denies any issues with his joints. He denies any recent broken bones.\n\nRegarding his multiple sclerosis, he last saw the neurologist 6 months ago. He is taking his medication and denies any issues with this. Previously, he experienced right leg weakness, however, this has resolved.\n\nHe does have some lingering issues with his right knee after previous surgery, but nothing out of the ordinary.\n\nThe patient denies any chest pain or shortness of breath.\n\nREVIEW OF SYSTEMS\n\n• Cardiovascular: Denies chest pain or dyspnea.\n• Respiratory: Denies shortness of breath.\n• Musculoskeletal: Endorses right knee discomfort.\n• Neurological: Endorses insomnia.\n\nPHYSICAL EXAMINATION\n\n• Respiratory: Lungs are clear to auscultation bilaterally. No wheezes, rales, or rhonchi.\n• Musculoskeletal: Weakness in the lower extremities, 4/5 on the right and 3/5 on the left. Reflexes are good. Arthritic changes in the right knee.\n\nRESULTS\n\nX-ray of the right knee demonstrates some arthritic changes.\n\nASSESSMENT\n\nJerry Nguyen a 54-year-old male with a past medical history significant for osteoporosis, and multiple sclerosis, who presents for an annual exam.\n\nPLAN\n\nOsteoporosis.\n• Medical Reasoning: The patient is doing well with Fosamax.\n• Medical Treatment: Continue Fosamax 1 tab per week. Eleven refills were ordered today.\n\nMultiple Sclerosis.\n• Medical Reasoning: The patient is experiencing weakness of the bilateral lower extremities. He has been seeing his neurologist on a consistent basis and has been compliant with medication.\n• Medical Treatment: He will continue to follow up with his neurologist and comply with his medication regimen.\n\nRight knee arthritis.\n• Medical Reasoning: The patient recently underwent knee surgery. A recent right knee x-ray demonstrated some arthritic changes.\n\nPatient Agreements: The patient understands and agrees with the recommended medical treatment plan.\n",
+  "segments": [
+    {
+      "id": 0,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "hi jerry , how are you doing ?"
+    },
+    {
+      "id": 1,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "hi , good to see you ."
+    },
+    {
+      "id": 2,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "good to see you as well . um , so i know that the nurse told you about dax . i'd like to tell dax about you ."
+    },
+    {
+      "id": 3,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "sure ."
+    },
+    {
+      "id": 4,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "jerry is a 54 year old male with a past medical history , significant for osteoporosis and multiple sclerosis who presents for an annual exam . so jerry , what's been going on since the last time i saw you ?"
+    },
+    {
+      "id": 5,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "uh , we have been traveling all over the country . it's been kind of a stressful summer . kinda adjusting to everything in the fall and so far it's been good , but ah , lack of sleep , it's been really getting to me ."
+    },
+    {
+      "id": 6,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay . all right . and have you taken anything for the insomnia . have you tried any strategies for it ."
+    },
+    {
+      "id": 7,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "i've tried everything from melatonin to meditation to , uh , t- stretching out every morning when i get up . nothing really seems to help though ."
+    },
+    {
+      "id": 8,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay . all right ."
+    },
+    {
+      "id": 9,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "in terms of your osteoporosis , i know we have you on fosamax , any issues with your joints , any issues like-"
+    },
+    {
+      "id": 10,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "no ."
+    },
+    {
+      "id": 11,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "no broken bones recently ?"
+    },
+    {
+      "id": 12,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "no ."
+    },
+    {
+      "id": 13,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "no , nothing like that ?"
+    },
+    {
+      "id": 14,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "no ."
+    },
+    {
+      "id": 15,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay . and then in terms of your multiple sclerosis , when was the last time you saw the neurologist ?"
+    },
+    {
+      "id": 16,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "uh , about six months ago ."
+    },
+    {
+      "id": 17,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay and you're taking the medication ?"
+    },
+    {
+      "id": 18,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "yes ."
+    },
+    {
+      "id": 19,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay . and any issues with that ?"
+    },
+    {
+      "id": 20,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "none whatsoever ."
+    },
+    {
+      "id": 21,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "and any additional weakness ? i know you were having some issues with your right leg , but that seems to have improved or ?"
+    },
+    {
+      "id": 22,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "yes a lingering issue with my knee surgery . but other than that it's been fine ."
+    },
+    {
+      "id": 23,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay ."
+    },
+    {
+      "id": 24,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "pretty , pretty strong , n- nothing , nothing out of the ordinary ."
+    },
+    {
+      "id": 25,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay . all right , well i know you did a review of systems sheet when you checked in ."
+    },
+    {
+      "id": 26,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 27,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "and you were endorsing that insomnia . any other issues , chest pain , shortness of breath , anything ?"
+    },
+    {
+      "id": 28,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "no ."
+    },
+    {
+      "id": 29,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "all right . well lets go ahead and do a quick physical exam ."
+    },
+    {
+      "id": 30,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 31,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "hey dragon , show me the vital signs . so your vital signs here in the office they look really good . i'm just going to listen to your heart and lungs and let you know what i find ."
+    },
+    {
+      "id": 32,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "sure ."
+    },
+    {
+      "id": 33,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay . on physical examination everything looks good . you know your lungs are nice and clear . your heart sounds good . you know you do have some weakness of your lower extremities . the right is about 4 out of 5 , the left is about 3 out of 5 . but you reflexes are really good so i'm , i'm encouraged by that . and you do have some , you know , arthritic changes of the right knee ."
+    },
+    {
+      "id": 34,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 35,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "um , so let's go over some of your results , okay ?"
+    },
+    {
+      "id": 36,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "sure ."
+    },
+    {
+      "id": 37,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "hey dragon , show me the right knee x-ray . and here's the x-ray of your right knee , which shows some changes from arthritis , but otherwise that looks good . so let's talk a little bit about my assessment and plan . from an osteoporosis standpoint , we'll go ahead and order , you know , re- continue on the fosamax . do you need a refill on that ?"
+    },
+    {
+      "id": 38,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "actually i do ."
+    },
+    {
+      "id": 39,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "hey dragon , order a refill of fosamax 1 tab per week , 11 refills . and then in t- , for your second problem , your multiple sclerosis i want you to go ahead and continue to see the neurologist and continue on those medications . and let me know if you need anything from that standpoint , okay ?"
+    },
+    {
+      "id": 40,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "you got it ."
+    },
+    {
+      "id": 41,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "any questions ?"
+    },
+    {
+      "id": 42,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.038733,
+      "text": "not at this point , no ."
+    },
+    {
+      "id": 43,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.961267,
+      "text": "okay , great . hey dragon , finalize the note ."
+    }
+  ]
+}

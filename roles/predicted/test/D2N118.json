@@ -1,0 +1,1087 @@
+{
+  "dialogue_id": "D2N118",
+  "source": "aci-bench-test1",
+  "reference_note": "CHIEF COMPLAINT\n\nKidney stone.\n\nMEDICAL HISTORY\n\nPatient reports history of hypertension, diabetes, and kidney stones.\n\nMEDICATIONS\n\nPatient reports taking Norvasc 2.5 mg and metformin 500 mg.\n\nREVIEW OF SYSTEMS\n\nConstitutional: Reports insomnia.\nCardiovascular: Denies chest pain.\nGastrointestinal: Denies abdominal pain.\nGenitourinary: Denies hematuria.\n\nVITALS\n\nBlood pressure: 150/90 mm Hg\n\nPHYSICAL EXAM\n\nRespiratory\n- Auscultation of Lungs: Clear bilaterally. No wheezes, rales, or rhonchi.\n\nCardiovascular\n- Auscultation of Heart: Grade 2/6 systolic ejection murmur, unchanged.\n\nGastrointestinal\n- Examination of Abdomen: No masses or tenderness. No tenderness of the CVA.\n\nRESULTS\n\nA1c: 6.7\n\nASSESSMENT AND PLAN\n\n1. Kidney stones.\n- Medical Reasoning: Patient recently experience an episode of kidney stones which is her 7th or 8th episode. Based on the patient's symptoms and exam today, I think she has likely passed her kidney stones.\n- Patient Education and Counseling: I advised the patient that we will obtain further testing, however, based on her recurrent episodes a referral to urology is necessary.\n- Medical Treatment: Urine culture and urinalysis were ordered. She will be referred to Dr. Harris in urology.\n\n2. Hypertension.\n- Medical Reasoning: Patient is currently stable and doing well on Norvasc 2.5 mg.\n- Medical Treatment: Continue Norvasc 2.5 mg. Referral to nutrition provided.\n\n3. Diabetes.\n- Medical Reasoning: Patient is currently stable and compliant with her metformin.\n- Patient Education and Counseling: She was advised to start checking her blood sugar prior to every meal.\n- Medical Treatment: Continue metformin 500 mg daily. Start daily blood sugar monitoring before each meal.\n\n4. Insomnia.\n- Medical Reasoning: The patient has a history of insomnia.\n- Patient Education and Counseling: We discussed proper sleep hygiene.\n- Medical Treatment: I have recommended she take 10 mg of melatonin as needed.\n\nPatient Agreements: The patient understands and agrees with the recommended medical treatment plan.\n\nINSTRUCTIONS\n\nPatient will return for follow-up in 3 months.",
+  "segments": [
+    {
+      "id": 0,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright so how're you doing today angela"
+    },
+    {
+      "id": 1,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i'm doing pretty well"
+    },
+    {
+      "id": 2,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright so looking here at your appointment notes it says you're you're here you think you have a kidney stone you had some in the past so we're gon na take a look at that and then you also have a past medical history of hypertension and diabetes we want to take a look at those as well so first thing what's going on with your kidneys you as what how long ago have you been feeling pain and and how's all that"
+    },
+    {
+      "id": 3,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "pain's been up and down i went to the emergency room last week but now i think i'm doing a little bit better"
+    },
+    {
+      "id": 4,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay so the case of kidney stones so have you had you said you've had them in the past and how often would you say"
+    },
+    {
+      "id": 5,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i do n't know i this is probably like my seventh or eighth kidney stone"
+    },
+    {
+      "id": 6,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "seven or eight kidney stones so do you think you passed it yet or is it still in the"
+    },
+    {
+      "id": 7,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i think this one passed yeah"
+    },
+    {
+      "id": 8,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "this one passed how long would you say it took to"
+    },
+    {
+      "id": 9,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "well i went last week and then i think it passed about three days ago"
+    },
+    {
+      "id": 10,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay so are you still noticing any blood in your urine"
+    },
+    {
+      "id": 11,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "no no more blood"
+    },
+    {
+      "id": 12,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright are you still having pain"
+    },
+    {
+      "id": 13,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "nope"
+    },
+    {
+      "id": 14,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "yeah"
+    },
+    {
+      "id": 15,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "the pain's gone"
+    },
+    {
+      "id": 16,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay that that's that's that's really good did they do anything for you at the hospital giving you any medications"
+    },
+    {
+      "id": 17,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "they gave me some pain medicine"
+    },
+    {
+      "id": 18,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay do you remember what it was"
+    },
+    {
+      "id": 19,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i think it was percocet"
+    },
+    {
+      "id": 20,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay well that's good i'm very glad to see that you were able to pass that stone have you seen a urologist before about this"
+    },
+    {
+      "id": 21,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i have n't seen one in a while but yes i saw someone maybe a year ago"
+    },
+    {
+      "id": 22,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay so yeah i know you keep having these recurrent kidney stones so i definitely think we can get you a referral to urology just to check up on that and also wan na do some labs as well"
+    },
+    {
+      "id": 23,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 24,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "so i also see you're here for you have a past medical history of of hypertension and when you came in today your blood pressure was a little bit high it was a one fifty over ninety i'm reading here in your chart you're on two point five of norvasc"
+    },
+    {
+      "id": 25,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "hmmm"
+    },
+    {
+      "id": 26,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "now have you been taking that regularly"
+    },
+    {
+      "id": 27,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i have but at home my blood pressure is always great"
+    },
+    {
+      "id": 28,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay maybe you have a little white coat syndrome some of my patients do have it i have it myself and i'm a provider so i definitely understand yeah i know we we talked about last time you getting a blood pressure cuff and taking those about two to three times a week so what have those readings been i'm usually like one thirty to one forty over sixty to seventy"
+    },
+    {
+      "id": 29,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 30,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "that's that's that's not too bad i think when you first came in you were around like one eighty so it seems to be that that norvasc is is working for you how about your diet i know you were having a little issue eating some fast food and and cakes and cookies and have you been able to get that under control"
+    },
+    {
+      "id": 31,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "yeah it's hard to give up the fast food altogether because it's a lot of on the go you know"
+    },
+    {
+      "id": 32,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay so do you think you would be able to get that under control by yourself or would you do you think you would need help with that maybe a dietitian be able to help you out"
+    },
+    {
+      "id": 33,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "yeah i do n't know i do n't know if i can make another appointment i just add to the extra"
+    },
+    {
+      "id": 34,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay"
+    },
+    {
+      "id": 35,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "less time to make food so"
+    },
+    {
+      "id": 36,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "yeah yeah definitely understand"
+    },
+    {
+      "id": 37,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "mm-hmm"
+    },
+    {
+      "id": 38,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright yeah so i mean that's one thing we just got ta work one is your diet we try to keep you at least just twenty three hundred milligrams or less of sodium per day i know that's hard for a lot of salads and stuff i know it's hard for lot of people especially with all like the the prepackage foods we have around today so that's definitely something we we should work on"
+    },
+    {
+      "id": 39,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "mm-hmm"
+    },
+    {
+      "id": 40,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "so let's also look here you have a history of diabetes and so you're on that five hundred milligrams of metformin daily now have you been taking that as well"
+    },
+    {
+      "id": 41,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "yeah i take my metformin"
+    },
+    {
+      "id": 42,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay"
+    },
+    {
+      "id": 43,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "yeah"
+    },
+    {
+      "id": 44,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "so what have your blood sugars been running daily"
+    },
+    {
+      "id": 45,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "well i do n't check it very often"
+    },
+    {
+      "id": 46,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay"
+    },
+    {
+      "id": 47,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "but i think they've been pretty good"
+    },
+    {
+      "id": 48,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay so i'm looking here i think last after your last visit you got a1c now was six . seven so it's a little bit high it's gone down a little bit since you were first diagnosed with the type two diabetes a year ago so i'm glad we're making progress with that as well alright so i'm just gon na do a quick physical exam on you before i do just wan na make sure are you having any chest pain today"
+    },
+    {
+      "id": 49,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "no"
+    },
+    {
+      "id": 50,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright any any belly pain"
+    },
+    {
+      "id": 51,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "no"
+    },
+    {
+      "id": 52,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright so i'm gon na listen to your lungs your lungs are clear bilaterally i do n't hear any crackles listen to your heart so on your heart exam i do hear that grade two out of six systolic ejection murmur and we already knew about that previously so it has n't gotten any worse so that's good so i'm gon na just press here in your abdomen because that you did have those kidney stones does that hurt"
+    },
+    {
+      "id": 53,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "no"
+    },
+    {
+      "id": 54,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright i'm gon na press here on your back"
+    },
+    {
+      "id": 55,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "no pain"
+    },
+    {
+      "id": 56,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay so on your abdomen exam of your abdomen i'm showing no tenderness to palpation of the abdomen or tenderness of the the cva either on the right side so that that's good i think that's pretty much cleared up so let's we'll talk a little bit about my assessment and plan for you and so my assessment you you did have the those kidney stones but i i think they are passed this time but i do want to get a couple of labs so we'll get a urinalysis"
+    },
+    {
+      "id": 57,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 58,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright we'll get a urine culture just to make sure everything is is cleared up i also want to give you a referral to referral referral to urology"
+    },
+    {
+      "id": 59,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 60,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "because you do keep having these all the time and so maybe there's something else going wrong and so they can help get that under control"
+    },
+    {
+      "id": 61,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "can i see doctor harris"
+    },
+    {
+      "id": 62,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "of course yeah we can we can get you that road to doctor harris and"
+    },
+    {
+      "id": 63,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "he's not like"
+    },
+    {
+      "id": 64,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "he's great he's he's he he he's great i've heard he does really good work so that'll be good so for the hypertension you seem to be doing well on the two . five of norvasc so we are not gon na make any changes to that do you need any refills right now"
+    },
+    {
+      "id": 65,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "no usually the pharmacy just sends them through when i call"
+    },
+    {
+      "id": 66,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay great so we we wo n't we gave you refills with that i do wan na give you a consult to nutrition"
+    },
+    {
+      "id": 67,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 68,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "just to help you with that diet"
+    },
+    {
+      "id": 69,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 70,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "because i think that's a major factor of us eventually getting you off of all medications"
+    },
+    {
+      "id": 71,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "hmmm"
+    },
+    {
+      "id": 72,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "and then for your diabetes i'm just keep you on that on that five hundred of metformin okay i think you're doing well with that as well also but i do want you to start taking your blood sugars if you can take them before every meal"
+    },
+    {
+      "id": 73,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 74,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "just to gauge where you are so you can tell how much food you should actually be be eating"
+    },
+    {
+      "id": 75,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 76,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright"
+    },
+    {
+      "id": 77,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i can try that"
+    },
+    {
+      "id": 78,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "so how does that that sound"
+    },
+    {
+      "id": 79,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "that sounds like a plan when should i come back and see you"
+    },
+    {
+      "id": 80,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "so you can you can come back in three months and we'll check up again i forgot you did tell me last time that you were having some issues with insomnia"
+    },
+    {
+      "id": 81,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "hmmm"
+    },
+    {
+      "id": 82,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "how is that going for you is it still happening"
+    },
+    {
+      "id": 83,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i mean sometimes i stay awake just kinda worrying about things but but i've tried some meditation apps and that helps"
+    },
+    {
+      "id": 84,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay alright and i know we talked a little bit before about practicing proper sleep hygiene you know just making sure that all of your electronics are off you know dark room"
+    },
+    {
+      "id": 85,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "yeah"
+    },
+    {
+      "id": 86,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "cool room have you been doing that"
+    },
+    {
+      "id": 87,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "well i do like to sleep with the tv on and my phone is right by my bed because i never know if someone's gon na call me you know"
+    },
+    {
+      "id": 88,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "yeah i i know i'm like apple i do n't know if you have an iphone or not but i know apple has this the the sleep mode now do that disturbance so you put that on"
+    },
+    {
+      "id": 89,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "it's a good idea"
+    },
+    {
+      "id": 90,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "interrupt you"
+    },
+    {
+      "id": 91,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "yeah"
+    },
+    {
+      "id": 92,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay have you tried taking melatonin to sleep"
+    },
+    {
+      "id": 93,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "i used it a couple times but but it did n't seem to help that much"
+    },
+    {
+      "id": 94,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay how about i do n't think i've prescribed you anything yet do you think you would need anything"
+    },
+    {
+      "id": 95,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "hmmm i do n't really wan na take any sleeping pills"
+    },
+    {
+      "id": 96,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "okay that's understandable alright so for the last issue for the insomnia i'm just gon na have you take ten milligrams of melatonin as needed"
+    },
+    {
+      "id": 97,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 98,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "and just try i guess the best as possible to practice the proper sleep hygiene so you can get to sleep at night and and feel pretty rested"
+    },
+    {
+      "id": 99,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay"
+    },
+    {
+      "id": 100,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright"
+    },
+    {
+      "id": 101,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "mm-hmm"
+    },
+    {
+      "id": 102,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "so do you have anything any other questions for me"
+    },
+    {
+      "id": 103,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "no that's all"
+    },
+    {
+      "id": 104,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright so we will see you in three months"
+    },
+    {
+      "id": 105,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "okay sounds good"
+    },
+    {
+      "id": 106,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.922154,
+      "text": "alright"
+    },
+    {
+      "id": 107,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.077846,
+      "text": "like"
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "dialogue_id": "D2N093",
+  "source": "aci-bench-test1",
+  "reference_note": "CHIEF COMPLAINT\n\nShortness of breath.\n\nHISTORY OF PRESENT ILLNESS\n\nLawrence Walker is a 62-year-old male with a past medical history significant for type 1 diabetes, congestive heart failure, depression, and reflux, who presents with complaints of shortness of breath.\n\nThe patient states he has had some shortness of breath and mild leg swelling which he thinks has to do with eating some salty foods at some house parties recently. His shortness of breath is primarily with exertion such as walking up the stairs. This has been going on for about 10 days now. He woke from sleep once with shortness of breath about a week ago. He also notes discomfort lying flat in bed and musculoskeletal stiffness in the morning. He states that it takes him a little while to get up.\n\nRegarding his type 1 diabetes, he is using his insulin pump. He has been consistently monitoring his blood sugars during the working week, but notes that he checks less on the weekends, due to being busy. He is trying to avoid sugar but admits to an affinity for chocolate bars.\n\nRegarding his depression, he states that it has been a crazy year and a half. He has tried some natural solutions. In the summer, he did daily outdoor stretching, which was great; but now that the weather has changed, he needs to find some alternatives. He is not ready to try any medications. He denies suicidal and homicidal ideation.\n\nRegarding his GERD, he is taking his omeprazole. He has made some lifestyle modifications like cutting back on his red bull intake and other caffeine. Reducing his alcohol intake has been tough during the holiday season, but he is getting better about this.\n\nThe patient denies chest pain, fever, chills, cough, and abdominal pain.\n\nREVIEW OF SYSTEMS\n\n• Constitutional: Denies fevers, chills.  Endorses fatigue.\n• Cardiovascular: Denies chest pain. Endorses dyspnea on exertion.\n• Respiratory: Denies coughor wheezing. Endorses shortness of breath..\n• Musculoskeletal: Endorses lower extremity edema.\n• Psychiatric: Endorses depression.\n\nPHYSICAL EXAMINATION\n\n• Neck: No carotid bruits appreciable. No jugular venous distention.\n• Respiratory: Rales are heard bilaterally at lung bases.\n• Cardiovascular: 3/6 systolic ejection murmur.\n• Musculoskeletal: 1+ pitting bilateral lower extremity edema.\n\nRESULTS\n\nChest x-ray did not show any evidence of airspace disease.\n\nLabs were all within normal limits, including the WBC.\n\nASSESSMENT\n\nLawrence Walker is a 62-year-old male with a past medical history significant for type 1 diabetes, congestive heart failure, depression, and reflux, who presents with complaints of shortness of breath.\n\nPLAN\n\nAcute heart failure exacerbation.\n• Medical Reasoning: The patient is retaining fluid. He has noticed increased fluid retention following dietary indiscretion. He has experienced dyspnea on exertion for the past 10 days.\n• Medical Treatment: Initiate Lasix 40 mg a day.\n• Patient Education and Counseling: I advised the patient to monitor and log his daily weights. He will contact me if these continue to increase. He was instructed to call me or 911 if he experiences dyspnea at rest.\n\nType 1 diabetes.\n• Medical Treatment: This is currently stable with use of an insulin pump.\n• Additional Testing: I will order a hemoglobin A1c in 1 month.\n• Medical Treatment: He will continue the insulin pump. The patient will follow up with his endocrinologist.\n• Patient Education and Counseling: I encouraged the patient to have an eye exam.\n\nDepression.\n• Medical Reasoning: The patient has been doing well with outdoor stretching. He continues to decline the use of medications for this issue.\n• Medical Treatment: I will refer him to psychiatry as his current management strategy is unsustainable due to the change in season.\n• Patient Education and Counseling: We will defer initiating medication at this time.\n\nAcid reflux.\n• Medical Reasoning: His symptoms are stable with medication.\n• Medical Treatment: Continue omeprazole 20 mg a day.\n\nPatient Agreements: The patient understands and agrees with the recommended medical treatment plan. his endo",
+  "segments": [
+    {
+      "id": 0,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "hey lawrence . how are you ?"
+    },
+    {
+      "id": 1,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "hey , good to see you ."
+    },
+    {
+      "id": 2,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "it's good to see you too . so , i know the nurse told you about dax ."
+    },
+    {
+      "id": 3,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 4,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "i'd like to tell dax a little bit about you ."
+    },
+    {
+      "id": 5,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "sure ."
+    },
+    {
+      "id": 6,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "so , lawrence is a 62-year-old male , with a past medical history significant for type i diabetes , congestive heart failure , depression , and reflux , who presents with complaints of shortness of breath . so lawrence , what's been going on ? wh- what's wrong with your breathing ?"
+    },
+    {
+      "id": 7,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "uh , i , i've noticed that i've been swelling up a little bit . i think a lot of it has to do with going to some house parties , eating some salty foods . i feel really lethargic ."
+    },
+    {
+      "id": 8,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . all right . and when you get short of breath , are you short of breath when you're just sitting here ? do you feel short of breath when you're walking ?"
+    },
+    {
+      "id": 9,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "it's something like walking up a flight of stairs i'll actually feel it ."
+    },
+    {
+      "id": 10,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . all right . now , um , how long has this been going on for ?"
+    },
+    {
+      "id": 11,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "probably about 10 days ."
+    },
+    {
+      "id": 12,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . all right . and you said you're noticed some swelling in your legs ?"
+    },
+    {
+      "id": 13,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "a little bit ."
+    },
+    {
+      "id": 14,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . do you have problems lying flat in bed ?"
+    },
+    {
+      "id": 15,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "um , i'm a little uncomfortable when i wake up in the morning and i feel pretty stiff . and , and , like , it takes me a little while to adjust to walking when i get up ."
+    },
+    {
+      "id": 16,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . all right . do you ever wake up acutely short of breath at night ?"
+    },
+    {
+      "id": 17,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "um , it happened once , probably about a week ago , but it has n't happened since . so i have n't been that concerned about it ."
+    },
+    {
+      "id": 18,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . all right . in terms of your , your diabetes , how are you doing with that ? i know you're on the insulin pump ."
+    },
+    {
+      "id": 19,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 20,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "um , are your blood sugars okay ? have you noticed a spike in them recently ?"
+    },
+    {
+      "id": 21,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "um , i have n't . i've been pretty good about monitoring it so i ... during the working week , i stay on top of that . but on saturdays or sundays we're so busy i forget to monitor it . but i have n't seen anything spike ."
+    },
+    {
+      "id": 22,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . and i remember your affinity for chocolate bars , so ..."
+    },
+    {
+      "id": 23,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "guilty as charged . i love chocolate bars ."
+    },
+    {
+      "id": 24,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . all right . so , in terms of your depression , how are you doing with that ?"
+    },
+    {
+      "id": 25,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "uh , it's been a crazy year and a half . um , i've tried some natural solutions . in the summer i did stretches outdoors every morning , which was great , but now the weather changed and , uh , you know , i've got ta find some alternatives . i'm not ready to try any medications just yet , so-"
+    },
+    {
+      "id": 26,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay ."
+    },
+    {
+      "id": 27,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": ". i'm open to some suggestions ."
+    },
+    {
+      "id": 28,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . we'll talk about that ."
+    },
+    {
+      "id": 29,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "sure ."
+    },
+    {
+      "id": 30,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "and then in terms of your reflux , how are you doing ? i know we had you on the omeprazole ."
+    },
+    {
+      "id": 31,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 32,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "you were making some lifestyle modifications , cutting back on your red bull and caffeine ."
+    },
+    {
+      "id": 33,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "yeah ."
+    },
+    {
+      "id": 34,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "alcohol intake has been ... how's that been ?"
+    },
+    {
+      "id": 35,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "tough during the holiday season , but i'm , i'm better ."
+    },
+    {
+      "id": 36,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . all right . and no issues with your depression ? you do n't want to hurt yourself or anyone else ?"
+    },
+    {
+      "id": 37,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "no . no . absolutely not ."
+    },
+    {
+      "id": 38,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay , all right . well , let's go ahead . i know you did a review of system sheet when you checked in and you endorsed the shortness of breath ."
+    },
+    {
+      "id": 39,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 40,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "any other symptoms ? chest pain , fever , chills , cough ?"
+    },
+    {
+      "id": 41,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "no ."
+    },
+    {
+      "id": 42,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "um , belly pain ?"
+    },
+    {
+      "id": 43,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "no ."
+    },
+    {
+      "id": 44,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . let's go ahead . i want to move on to a physical exam ."
+    },
+    {
+      "id": 45,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 46,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "hey , dragon ? show me the vital signs . so here in the office , you know , your vital signs look good . your , your pulse ox ... that's your oxygenation level ... looks good . so i'm encouraged by that with you just sitting here , okay ? i'm gon na go ahead and do another , uh , just check you over . i'll let you know what i find ."
+    },
+    {
+      "id": 47,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 48,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . all right . so , on your exam things look okay . so , i do n't appreciate any jugular venous distension or any carotid bruits on your neck exam . on your heart exam , i do appreciate a slight 3 out of 6 systolic ejection murmur . on your lung exam , i do appreciate some crackles , bilaterally , at the bases . and on your lower extremity exam i do appreciate 1+ pitting edema . so what does all that mean ? so , i do think that you're retaining some fluid . it's probably from some of the dietary indiscretion ."
+    },
+    {
+      "id": 49,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 50,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "but i wan na go ahead and look at some of the results , okay ? i had the nurse do a chest x-ray on you before we came in , okay ? hey , dragon ? show me the test x-ray . so i reviewed the results of your chest x-ray and it looks good . there's no e- evidence of any airspace disease , but that does n't mean that you still ca n't be retaining some fluid , okay ?"
+    },
+    {
+      "id": 51,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "okay ."
+    },
+    {
+      "id": 52,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "hey , dragon ? show me the labs . and your labs look okay . you know , you do n't have an elevated white blood cell count so i'm not really concerned about infection . we saw the chest x-ray , there's no pneumonia , so that's good ."
+    },
+    {
+      "id": 53,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 54,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "so , let's talk a little bit about , you know , my assessment and my plan for you . okay ? so , for your first problem of your shortness of breath i think that you are in an acute heart failure exacerbation . i want to go ahead and , uh , put you on some lasix , 40 milligrams a day . i want you to weigh yourself every day ."
+    },
+    {
+      "id": 55,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 56,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "if your weight is n't going down , uh , or if it's going up i want you to call me . certainly , if you get more short of breath at rest i want you to go ahead and call me or call 911-"
+    },
+    {
+      "id": 57,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 58,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": ". and go into the emergency room . you might need some intravenous diuretics ."
+    },
+    {
+      "id": 59,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 60,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay ? for your second problem of your type i diabetes , um , let's go ahead ... i wan na order a hemoglobin a1c for , um , uh , just in a , like a month or so , just to see if we have to make any adjustments . and i want you to follow up with your endocrinologist . okay ? and i also want to make sure that you have a recent eye exam . all right ? uh , for your third problem of your depression , let's go ahead and refer you to psychiatry , just for some , um , like , talk therapy to help you through that . okay ?"
+    },
+    {
+      "id": 61,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "sure ."
+    },
+    {
+      "id": 62,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "no medications . and for your fourth problem of your reflux , let's go ahead and continue you on the omeprazole , 20 milligrams a day . do you have any questions , lawrence ?"
+    },
+    {
+      "id": 63,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "not at this point ."
+    },
+    {
+      "id": 64,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "okay . um , uh , again , i want you to call me if you have any problems with your breathing , okay ?"
+    },
+    {
+      "id": 65,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.036778,
+      "text": "you got it ."
+    },
+    {
+      "id": 66,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.963222,
+      "text": "hey , dragon ? finalize the notes ..."
+    }
+  ]
+}

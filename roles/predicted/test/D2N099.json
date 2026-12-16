@@ -1,0 +1,527 @@
+{
+  "dialogue_id": "D2N099",
+  "source": "aci-bench-test1",
+  "reference_note": "CHIEF COMPLAINT\n\nCough, nasal congestion, and rhinorrhea.\n\nHISTORY OF PRESENT ILLNESS\n\nRandy Gutierrez is a 9-month-old male who is being evaluated today for a cough, nasal congestion, and rhinorrhea. He is accompanied by his mother.\n\nSymptoms began yesterday around dinnertime with clear nasal drainage, pulling on his ears bilaterally, and rubbing his nose frequently. He does not have a barky cough or a sore throat. His rectal temperature was 100.3 degrees. The patient did consume a 7 ounce bottle this morning, but mostly denied the next offered bottle and declined cereal. He is irritable and having trouble falling asleep, described “like he is fighting it”.\n\nThe patient has been exposed to an older sister who is sick and a cousin who has a sinus infection.\n\nTreatment has included saline nasal spray, Tylenol, baby Vick's, and a humidifier. When the patient aroused this morning, he was warm to the touch. When his sleeper was removed, he was quite sweaty despite the air conditioner being on.\n\nThe patient's dandruff is also worsening. The only tried treatment is Aveeno shampoo.\n\nSOCIAL HISTORY\n\nOlder sister.\n\nCURRENT MEDICATIONS\n\nTylenol PRN.\n\nPHYSICAL EXAM\n\nTemperature 100.3 degrees.\n\nEars, Eyes, Nose, Throat\nNasal congestion, clear mucus, rhinorrhea. Bilateral pulling of ears, no sore throat or hoarseness.\n\nRespiratory\nPositive for cough.\n\nASSESSMENT\n\n• Viral infection\n• Dandruff\n\nPLAN\n\nViral infection\nThe patient presents with a viral infection and does not need antibiotics currently. I advised continuation of fluids, rest. Additionally, I suggested trying Zarbee’s for children under 1 years old. If a croup cough develops, the patient will receive a 0.5 teaspoon.\n\nI also provided counseling to the mother to avoid giving honey to the patient for his first year of life due to botulism spores.\n\nDandruff\nThe patient is experiencing worsening symptoms of dandruff. I recommended Head and Shoulders shampoo, Selsun Blue, or Nizoral A-D 2 times per week, combined with his usual shampoo. I counseled the mother that she should be careful not to get the shampoo in the patient eyes and to not use the extra strength shampoos. Additionally, he may also use baby oil and a soft brush on the area.\n\nINSTRUCTIONS\n\nReturn in one week for a re-check.\n",
+  "segments": [
+    {
+      "id": 0,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "next patient is randy gutierrez . date of birth , 8/10/2020 . please use review of symptoms . all text to write . physical exam , auto text uri ."
+    },
+    {
+      "id": 1,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "hello , how are you doing today ?"
+    },
+    {
+      "id": 2,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "that's good to hear . so , how many days has randy been feeling sick ?"
+    },
+    {
+      "id": 3,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "last night , okay , and what's been going on ?"
+    },
+    {
+      "id": 4,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay , and is he stuffy too ?"
+    },
+    {
+      "id": 5,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay , and have you noticed , is his mucous clear right now ?"
+    },
+    {
+      "id": 6,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay . and , does he also have a cough ?"
+    },
+    {
+      "id": 7,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "and does he act like he has a sore throat or is he pulling on his ears ?"
+    },
+    {
+      "id": 8,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay ."
+    },
+    {
+      "id": 9,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay . and , any fever you've noticed ?"
+    },
+    {
+      "id": 10,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay . so , a little bit of a low-grade fever there , definitely . and , how was his appetite ? did he eat last night ?"
+    },
+    {
+      "id": 11,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "and how about this morning ? did he eat his breakfast ?"
+    },
+    {
+      "id": 12,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay ."
+    },
+    {
+      "id": 13,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay ."
+    },
+    {
+      "id": 14,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "how is his energy ? does he seem like he wants to take more naps , or does he have pretty good energy ?"
+    },
+    {
+      "id": 15,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "irritable because he is n't feeling good ?"
+    },
+    {
+      "id": 16,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay , and just for the chart , is there anyone , anybody else exposed to him who has been sick ?"
+    },
+    {
+      "id": 17,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "thank you ."
+    },
+    {
+      "id": 18,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "and what medication have you tried for him ? anything at all ?"
+    },
+    {
+      "id": 19,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "good , good . that's a good choice ."
+    },
+    {
+      "id": 20,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "i see . and , any other medications ?"
+    },
+    {
+      "id": 21,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay . that's good ."
+    },
+    {
+      "id": 22,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "so , there was another thing i wanted to bring up since we're here . it appears that his cradle cap has gotten a little worse . what are you using on it ?"
+    },
+    {
+      "id": 23,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "is it a dandruff shampoo ?"
+    },
+    {
+      "id": 24,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay , thank you . well , let's complete his exam and then we'll talk about the next steps ."
+    },
+    {
+      "id": 25,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "can you take a big breath randy ."
+    },
+    {
+      "id": 26,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "do n't forget to breathe little one . okay . let's try the front too ."
+    },
+    {
+      "id": 27,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "excellent . he's doing excellent . next let's- let's check out those ears ."
+    },
+    {
+      "id": 28,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "let's try to make sure you do n't tip all the way over ."
+    },
+    {
+      "id": 29,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "all right . ears look okay . we're going to slide you forward so you do n't bump your head when i lay you down ."
+    },
+    {
+      "id": 30,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay , you can go ahead and sit him back up if you like ."
+    },
+    {
+      "id": 31,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "all right . so , he's just kind of getting started with this , and i think we're seeing something viral right now . often sinus infections will start out as a virus and then will become bacterial infections if left alone and does n't go away . but , i do n't think he needs any antibiotics , at least not at this point in time . um , keep up with the fluids , rest , and i would watch him very carefully for a barking cough . if he does get a barky cough , then that tends to be a little bit more significant and a little more severe . so , if he develops a barky cough , i want you to give him a half a teaspoon of his sister's medicine ."
+    },
+    {
+      "id": 32,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "you know , i'm almost tempted to give you some of the medicine because they're probably sharing the same virus ."
+    },
+    {
+      "id": 33,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "actually , i will . i'll go ahead and just give you some as well ."
+    },
+    {
+      "id": 34,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "but , if he does n't become barky , you do n't have to use it . it only works for the barky cough ."
+    },
+    {
+      "id": 35,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay . we'll do the same thing with him , as long as nothing gets worse , and we'll see him back in one week . so , it wo n't get rid of a regular cough . he can use zarbee's , but use the dose for kids under a year of age . so , if you wan na get some of that , you can definitely try that for him , it can help out a little bit with the regular cough ."
+    },
+    {
+      "id": 36,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "yes , that's a great question . you do n't give honey to kids under a year , instead , you can give them agave , which is a different type of nectar . um , now you can give honey to his older sister , that is okay , but for him , it would not be very good because his stomach acid's not good enough to break down the botulism spores . so , it'd cause him harm . um , you should look at the package of say , honey nut cheerios . it says right on there to not give it to a baby ."
+    },
+    {
+      "id": 37,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "now , whether that would really hurt a baby , i am unsure , but it has real honey in it . so , no honey for him , but agave is definitely fine ."
+    },
+    {
+      "id": 38,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "yes , zarbee's ."
+    },
+    {
+      "id": 39,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "i'm gon na give him the same medicine as his sister , and just hang onto it , um , just to watch and see . if this was a monday and we had a whole week to watch , i would say to just call us if things got worse , um , but since , um , if it's gon na be the weekend , and things might worsen tonight or tomorrow night , i'd rather you have just what you need on hand ."
+    },
+    {
+      "id": 40,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "right , does that make sense ?"
+    },
+    {
+      "id": 41,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "okay , great . and that way you do n't have to share , um , with his sister ."
+    },
+    {
+      "id": 42,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "and since he's about half her size , we'll do half the dose , which is a half a teaspoon ."
+    },
+    {
+      "id": 43,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "yes . and so , if he ends up starting the medicine , just give him a half a teaspoon for five days ."
+    },
+    {
+      "id": 44,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "yeah , that's the only thing it wo n't say is , \" as needed , \" or anything like that ."
+    },
+    {
+      "id": 45,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "you're welcome ."
+    },
+    {
+      "id": 46,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "what i would do is use something like either head & shoulder's , or selsun blue , or nizoral ad . now , do n't get the extra strength stuff , just use the regular strength . um , cradle cap , it's just basically a fancy way of saying dandruff . so , those shampoos will help get rid of it . it's not an immediate thing 'cause they , um , they are all dead scales , and you still have to brush them off . so , continue to use the soft brush and some baby oil , or something that will help get the scales out , and those shampoos will actually help to prevent it as well . use it two times per week , not every day , but maybe twice a week ."
+    },
+    {
+      "id": 47,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "so , two days between shampooing , use what you normally use any other time . and then , often , within six weeks or so , you'll notice that the-the cradle cap is just , um , not coming back anymore . but , he has to be careful because it's not ph balanced for eyes . so , just make sure when you're rinsing his hair you avoid his eyes ."
+    },
+    {
+      "id": 48,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "all right . and , if it keeps getting worse , definitely let us know ."
+    },
+    {
+      "id": 49,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "good . and , since they do n't have covid-19 , you can go right ahead and check out ."
+    },
+    {
+      "id": 50,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "correct . we'll see you all then . bye randy , feel better ."
+    },
+    {
+      "id": 51,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.597443,
+      "text": "you are welcome , and have a good rest of your day ."
+    }
+  ]
+}

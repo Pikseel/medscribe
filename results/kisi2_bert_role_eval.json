@@ -1,0 +1,271 @@
+{
+  "model": "bert-base-uncased",
+  "device": "mps",
+  "hyperparameters": {
+    "max_len": 128,
+    "batch": 16,
+    "lr": 2e-05,
+    "epochs": 2,
+    "warmup": 0.1,
+    "weight_decay": 0.01,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "train_utterances": 3733,
+  "bert_per_seed": {
+    "0": {
+      "dev": {
+        "utterance": {
+          "accuracy": 0.8843873517786561,
+          "ci95": [
+            0.8077689243027888,
+            0.9355895196506551
+          ],
+          "n_utterances": 1012
+        },
+        "speaker_mean": {
+          "accuracy": 0.9,
+          "ci95": [
+            0.75,
+            1.0
+          ],
+          "n_encounters": 20,
+          "errors": [
+            "D2N076",
+            "D2N082"
+          ]
+        }
+      },
+      "test": {
+        "utterance": {
+          "accuracy": 0.8848425196850394,
+          "ci95": [
+            0.8449144008056395,
+            0.9180778032036613
+          ],
+          "n_utterances": 2032
+        },
+        "speaker_mean": {
+          "accuracy": 0.95,
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "n_encounters": 40,
+          "errors": [
+            "D2N099",
+            "D2N114"
+          ]
+        }
+      }
+    },
+    "1": {
+      "dev": {
+        "utterance": {
+          "accuracy": 0.883399209486166,
+          "ci95": [
+            0.8061538461538461,
+            0.9357429718875502
+          ],
+          "n_utterances": 1012
+        },
+        "speaker_mean": {
+          "accuracy": 0.9,
+          "ci95": [
+            0.75,
+            1.0
+          ],
+          "n_encounters": 20,
+          "errors": [
+            "D2N076",
+            "D2N082"
+          ]
+        }
+      },
+      "test": {
+        "utterance": {
+          "accuracy": 0.8769685039370079,
+          "ci95": [
+            0.8367123287671233,
+            0.9110371075166508
+          ],
+          "n_utterances": 2032
+        },
+        "speaker_mean": {
+          "accuracy": 0.95,
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "n_encounters": 40,
+          "errors": [
+            "D2N099",
+            "D2N114"
+          ]
+        }
+      }
+    },
+    "2": {
+      "dev": {
+        "utterance": {
+          "accuracy": 0.8843873517786561,
+          "ci95": [
+            0.8057742782152231,
+            0.9383730484798686
+          ],
+          "n_utterances": 1012
+        },
+        "speaker_mean": {
+          "accuracy": 0.9,
+          "ci95": [
+            0.75,
+            1.0
+          ],
+          "n_encounters": 20,
+          "errors": [
+            "D2N076",
+            "D2N082"
+          ]
+        }
+      },
+      "test": {
+        "utterance": {
+          "accuracy": 0.8813976377952756,
+          "ci95": [
+            0.8426017874875869,
+            0.9161834475487612
+          ],
+          "n_utterances": 2032
+        },
+        "speaker_mean": {
+          "accuracy": 0.95,
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "n_encounters": 40,
+          "errors": [
+            "D2N099",
+            "D2N114"
+          ]
+        }
+      }
+    }
+  },
+  "bert_summary": {
+    "dev": {
+      "utterance": {
+        "mean": 0.8840579710144928,
+        "min": 0.883399209486166,
+        "max": 0.8843873517786561
+      },
+      "speaker_mean": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      }
+    },
+    "test": {
+      "utterance": {
+        "mean": 0.8810695538057742,
+        "min": 0.8769685039370079,
+        "max": 0.8848425196850394
+      },
+      "speaker_mean": {
+        "mean": 0.9499999999999998,
+        "min": 0.95,
+        "max": 0.95
+      }
+    }
+  },
+  "tfidf_reference": {
+    "speaker_aggregated_tfidf_lr": {
+      "dev": {
+        "accuracy": 0.95,
+        "ci95": [
+          0.85,
+          1.0
+        ],
+        "n_encounters": 20,
+        "errors": [
+          "D2N082"
+        ]
+      },
+      "test": {
+        "accuracy": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n_encounters": 40,
+        "errors": [
+          "D2N114"
+        ]
+      }
+    },
+    "utterance_tfidf_lr": {
+      "dev": {
+        "accuracy": 0.8537549407114624,
+        "ci95": [
+          0.7632075471698113,
+          0.9166666666666666
+        ],
+        "n_utterances": 1012,
+        "unit": "utterance; encounter-cluster bootstrap"
+      },
+      "test": {
+        "accuracy": 0.8676181102362205,
+        "ci95": [
+          0.8268493150684931,
+          0.9042612064194798
+        ],
+        "n_utterances": 2032,
+        "unit": "utterance; encounter-cluster bootstrap"
+      }
+    },
+    "utterance_tfidf_speaker_mean": {
+      "dev": {
+        "accuracy": 0.95,
+        "ci95": [
+          0.85,
+          1.0
+        ],
+        "n_encounters": 20,
+        "errors": [
+          "D2N082"
+        ]
+      },
+      "test": {
+        "accuracy": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n_encounters": 40,
+        "errors": [
+          "D2N114"
+        ]
+      }
+    }
+  },
+  "utterance_errors_test_seed0": {
+    "bert_total": 234,
+    "bert_by_category": {
+      "short backchannel (<=3 words)": 101,
+      "other / content overlap": 64,
+      "patient addresses the doctor ('you')": 34,
+      "doctor speaks in first person (no 'you')": 27,
+      "patient asks a question": 8
+    },
+    "tfidf_by_category": {
+      "short backchannel (<=3 words)": 97,
+      "other / content overlap": 85,
+      "patient addresses the doctor ('you')": 42,
+      "doctor speaks in first person (no 'you')": 27,
+      "patient asks a question": 18
+    }
+  }
+}

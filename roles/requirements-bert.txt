@@ -1,0 +1,4 @@
+# Only for eval/bert_role_eval.py (BERT comparison). The main role model needs requirements.txt only.
+-r ../requirements.txt
+torch>=2.2
+transformers>=4.40

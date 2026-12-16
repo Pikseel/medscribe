@@ -1,0 +1,407 @@
+{
+  "dialogue_id": "D2N092",
+  "source": "aci-bench-test1",
+  "reference_note": "CC:\n\nRight arm pain.\n\nHPI:\n\nMs. Martinez is a 43-year-old female who presents today for an evaluation of right arm pain after she hitting her arm on a pole while playing tennis. She had mild swelling at the time. There is pain with motion. She denies any numbness or tingling in her hand. She has a past medical history of allergies and takes Flonase.\n\nEXAM\n\nExamination of the left wrist shows tenderness over the distal radius and pain with flexion of the wrist and thumb.\n\nRESULTS\n\nX-rays of the left wrist show no obvious signs of acute fracture or other abnormality.\n\nIMPRESSION\n\nRight wrist sprain.\n\nPLAN\n\nAt this point, I discussed the diagnosis and treatment options with the patient. I have recommended ice and anti-inflammatory medications. I am prescribing Motrin, 800 mg to take 3 times a day with food. She will follow up with me in 1 week or as needed.\n",
+  "segments": [
+    {
+      "id": 0,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "hello , mrs . martinez . good to see you today ."
+    },
+    {
+      "id": 1,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "hey , dr . gomez ."
+    },
+    {
+      "id": 2,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "hey , dragon , i'm here seeing mrs . martinez . she's a 43-year-old female . why are we seeing you today ?"
+    },
+    {
+      "id": 3,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "um , my arm hurts right here . kind of toward my wrist . this part of my arm ."
+    },
+    {
+      "id": 4,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "so you have pain in your distal radius ?"
+    },
+    {
+      "id": 5,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "yes ."
+    },
+    {
+      "id": 6,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "how did that happen ?"
+    },
+    {
+      "id": 7,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "um , i was playing tennis , and when i went to hit , um , i was given a , a backhand , and when i did , i m- totally missed the ball , hit the top of the net but the pole part . and , and it just jarred my arm ."
+    },
+    {
+      "id": 8,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay . and did it swell up at all ? or-"
+    },
+    {
+      "id": 9,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "it did . it got a ... it had a little bit of swelling . not a lot ."
+    },
+    {
+      "id": 10,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay . and , um , did , uh , do you have any numbness in your hand at all ? or any pain when you move your wrist ?"
+    },
+    {
+      "id": 11,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "a little bit when i move my wrist . um , no numbness in my hand ."
+    },
+    {
+      "id": 12,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay . do you have any past medical history of anything ?"
+    },
+    {
+      "id": 13,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "um , yes . allergic , um , l- i have allergies . and so i take flonase ."
+    },
+    {
+      "id": 14,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay . and any surgeries in the past ?"
+    },
+    {
+      "id": 15,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "yes . i actually had a trauma of , um , a stabbing of , um ... i actually fell doing lawn work-"
+    },
+    {
+      "id": 16,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay ."
+    },
+    {
+      "id": 17,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "on my rake ."
+    },
+    {
+      "id": 18,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay ."
+    },
+    {
+      "id": 19,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "yeah ."
+    },
+    {
+      "id": 20,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "i was wondering where you were going to go with that ."
+    },
+    {
+      "id": 21,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "yeah ."
+    },
+    {
+      "id": 22,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay . great . so , let's take a look at , uh , the x-ray of your arm . hey dragon , let's see the x-ray . okay , looking at your x-ray , i do n't see any fractures , uh , do n't really see any abnormalities at all . it looks essentially normal . great . let me examine you ."
+    },
+    {
+      "id": 23,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "okay ."
+    },
+    {
+      "id": 24,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "does it hurt when i press on your arm here ?"
+    },
+    {
+      "id": 25,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "yes ."
+    },
+    {
+      "id": 26,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay . how about when i bend your arm ?"
+    },
+    {
+      "id": 27,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "yes ."
+    },
+    {
+      "id": 28,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay . that's pretty tender , ?"
+    },
+    {
+      "id": 29,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 30,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "how about when i go backwards like that ?"
+    },
+    {
+      "id": 31,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "not as much ."
+    },
+    {
+      "id": 32,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "and how about when i flex like this ?"
+    },
+    {
+      "id": 33,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "a little ."
+    },
+    {
+      "id": 34,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "but mostly when i do that type of motion ?"
+    },
+    {
+      "id": 35,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "yes ."
+    },
+    {
+      "id": 36,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay , great . so , um , you have pain following hitting your arm on the net . on your exam , you definitely have some tenderness over your distal radius , um , on your arm . you have pain when i stress especially your thumb , and , and flex your thumb . so , i think what you have is basically just a strain and maybe a contusion to that muscle , from hitting it . um , you certainly do n't have a fracture . i think at this point , we're really going to treat it actually conservatively . we'll have you use ice , um , uh , for the , the pain and swelling . and some anti inflammatory . um , what we'll do is give you some motrin , 800 milligrams three times a day , with food . um , if it does n't get any better in the next week or so , let me know , and we'll take a look at you again ."
+    },
+    {
+      "id": 37,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "okay ."
+    },
+    {
+      "id": 38,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.927803,
+      "text": "okay , great . hey dragon , go ahead and order the procedures , and the medications as discussed . why do n't you come with me . dragon you can finalize the note ."
+    },
+    {
+      "id": 39,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.072197,
+      "text": "thank you ."
+    }
+  ]
+}

@@ -11,10 +11,10 @@ Doktor–hasta konuşmasından konuşmacı rolü tespiti ve otomatik SOAP notu (
 | Klasör | Modül | İçerik |
 |---|---|---|
 | `asr/` | 1 · Ses → metin | `transcribe()` (WhisperX + pyannote), deney notebook'u, örnek çıktı |
-| `roles/` | 2 · Rol ataması | `assign_roles()` (TF-IDF + LR), eğitim, testler |
+| `roles/` | 2 · Rol ataması | `assign_roles()` (TF-IDF + LR), eğitim, testler, not deneyi için tahmini rollü diyaloglar (`roles/predicted/`) |
 | `notes/` | 3 · SOAP notu | `generate_note()` (Qwen2.5-7B, dondurulmuş istem), 3×2 deney, bulgular |
 | `app/` | 4 · Demo | Gradio arayüzü, Colab demo notebook'u, sunum üretici |
-| `eval/` | Değerlendirme | ACI-Bench dondurulmuş test seti üzerinde rol değerlendirmesi |
+| `eval/` | Değerlendirme | ACI-Bench dondurulmuş test seti üzerinde rol değerlendirmesi, BERT karşılaştırması (`bert_role_eval.py`), PriMock57 / ASR üzerinde rol testi (`primock_role_eval.py`) |
 | `common/` | Ortak | JSON format kontrolü, örnek diyalog, sahte (mock) fonksiyonlar |
 | `results/` | Sonuçlar | Metrik tabloları, hata listesi, ara sunum |
 
@@ -47,6 +47,6 @@ Gerçek modüller yoksa demo otomatik olarak `common/mocks.py`'ye düşer; aray�
 
 ## Veri
 - ACI-Bench (CC BY 4.0): train 67 / dev 20 / test 40 görüşme (`clinicalnlp_taskB_test1`, dondurulmuş). `eval/` ve `roles/` ilk çalıştırmada indirir.
-- PriMock57 (CC BY 4.0; resmi `LICENSE.md` doğrulandı): 20 görüşme, sadece konuşmacı ayırma ölçümü için.
+- PriMock57 (CC BY 4.0; resmi `LICENSE.md` doğrulandı): 20 görüşme konuşmacı ayırma ölçümü için; 57 görüşmenin transkriptleri rol modelinin alan dışı testi için (`eval/primock_role_eval.py`, ilk çalıştırmada indirir).
 
 Tam kaynakça, DOI/URL'ler ve veri lisansı bağlantıları için [`REFERENCES.md`](REFERENCES.md) dosyasına bakın.

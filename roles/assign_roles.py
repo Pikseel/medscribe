@@ -1,7 +1,11 @@
 """Assign Doctor/Patient roles to every speaker in a shared dialogue JSON.
 
 ``role_prob`` is the model's probability that the speaker is the Doctor.  All
-segments from one speaker receive the same role and probability.
+segments from one speaker receive the same role and probability.  Exactly one
+Doctor is assigned whenever there are two or more speakers.
+
+The model is trained on English ACI-Bench transcripts; Turkish or other
+languages are not supported and will give meaningless roles.
 """
 
 from __future__ import annotations
@@ -9,6 +13,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import warnings
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -17,6 +22,8 @@ from typing import Any
 HERE = Path(__file__).resolve().parent
 DEFAULT_MODEL = HERE / "models" / "role_classifier.joblib"
 MODEL_ENV = "MEDSCRIBE_ROLE_MODEL"
+# Below this many segments speaker-level accuracy drops (eval/primock_role_eval.py, B2).
+MIN_RELIABLE_SEGMENTS = 10
 _BUNDLE_CACHE: dict[Path, dict[str, Any]] = {}
 
 
@@ -86,15 +93,49 @@ def assign_roles(dialogue: dict, model_path: str | os.PathLike[str] | None = Non
     bundle = _load_bundle(model_path)
     probabilities = _doctor_probabilities(bundle["model"], documents)
     probabilities = _pairwise_probabilities(probabilities)
+    roles = _decide_roles(probabilities)
 
-    # In a two-speaker clinical dialogue, the pairwise transform makes the
-    # probabilities complementary and therefore guarantees one of each role.
-    by_speaker = dict(zip(speakers, probabilities))
+    if len(segments) < MIN_RELIABLE_SEGMENTS:
+        warnings.warn(
+            f"Konuşma {len(segments)} cümle; {MIN_RELIABLE_SEGMENTS} cümleden kısa "
+            "konuşmalarda rol kararı güvenilir değil (PriMock57: 4 cümlede %70, "
+            "10 cümlede %98 doğruluk).",
+            RuntimeWarning,
+            stacklevel=2,
+        )
+    if len(speakers) == 1:
+        warnings.warn(
+            "Konuşmada tek konuşmacı var (diarization iki kişiyi ayıramamış "
+            "olabilir); tüm cümleler aynı rolü alır.",
+            RuntimeWarning,
+            stacklevel=2,
+        )
+
+    by_speaker = {
+        speaker: (role, probability)
+        for speaker, role, probability in zip(speakers, roles, probabilities)
+    }
     for segment in segments:
-        probability = by_speaker[segment["speaker"]]
-        segment["role"] = "Doctor" if probability >= 0.5 else "Patient"
+        role, probability = by_speaker[segment["speaker"]]
+        segment["role"] = role
         segment["role_prob"] = round(probability, 6)
     return dialogue
+
+
+def _decide_roles(probabilities: list[float]) -> list[str]:
+    """Map P(Doctor) per speaker to roles.
+
+    * 1 speaker: plain 0.5 threshold (nothing to compare against).
+    * 2 speakers: probabilities are already complementary (pairwise odds), so
+      the 0.5 threshold yields exactly one Doctor and one Patient.
+    * 3+ speakers (diarization split a person, or a relative joined): exactly
+      one Doctor, the speaker with the highest P(Doctor); everyone else is
+      Patient-side. The shared format has no third role.
+    """
+    if len(probabilities) <= 2:
+        return ["Doctor" if p >= 0.5 else "Patient" for p in probabilities]
+    doctor = max(range(len(probabilities)), key=probabilities.__getitem__)
+    return ["Doctor" if i == doctor else "Patient" for i in range(len(probabilities))]
 
 
 def main() -> None:

@@ -1,0 +1,857 @@
+{
+  "dialogue_id": "D2N096",
+  "source": "aci-bench-test1",
+  "reference_note": "CC:\n\nLeft shoulder pain.\n\nHPI:\n\nMs. Anderson is a 44-year-old female who presents today for an evaluation of the left shoulder. She states that she was in gymnastics 1 week ago. The pain has been present since that time. She has pain with any type of movement of her left shoulder. She had taken Tylenol for 2 to 3 days with no improvement in her symptoms.\n\nShe has a surgical history significant for prior left upper extremity surgery.\n\nEXAM\n\nExamination of the left shoulder shows pain with range of motion.\n\nRESULTS\n\nX-rays of the left shoulder, 3 views obtained on today's visit show no obvious signs of fracture.\n\nPLAN\n\nAt this point, I discussed the diagnosis and treatment options with the patient. I have recommended taking ibuprofen 600 mg three times per day for one week. If the patient does not have relief from the ibuprofen she will take Aleve. The patient may also utilize ice or heat packs. She should rest her left arm and may not lift or carry heavy objects with her left arm. The patient should follow up in three to four weeks if the pain persists. We may repeat the left shoulder x-ray at that time.\n",
+  "segments": [
+    {
+      "id": 0,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "um , hi mrs. anderson . right ?"
+    },
+    {
+      "id": 1,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "yeah . yes , doctor ."
+    },
+    {
+      "id": 2,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "what brings you here today ?"
+    },
+    {
+      "id": 3,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "hi , doctor . um , i'm having this left shoulder pain lately , uh , and it's paining a lot ."
+    },
+    {
+      "id": 4,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "okay . all right . hey , dragon . i am seeing mrs. anderson , a 44-years-old female , uh , complaining to check the left shoulder pain . um , so how long how has this lasted ?"
+    },
+    {
+      "id": 5,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "it's been a week , doctor . yeah ."
+    },
+    {
+      "id": 6,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "a week ."
+    },
+    {
+      "id": 7,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "yeah ."
+    },
+    {
+      "id": 8,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "um , did you take any medication yourself ?"
+    },
+    {
+      "id": 9,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "no , i did not take any pain medications . actually , i did . i did take a tylenol for two or three days , but then that did n't help at all . so , uh , the reason why it started or when it started to happen is-"
+    },
+    {
+      "id": 10,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "yeah ."
+    },
+    {
+      "id": 11,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": ". i was actually in gymnastics class ."
+    },
+    {
+      "id": 12,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "yeah , okay ."
+    },
+    {
+      "id": 13,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "and , uh , i do n't know . maybe i must have toppled over into some weird position , so it started to pain since then , uh , because of a certain move ."
+    },
+    {
+      "id": 14,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "okay , uh-"
+    },
+    {
+      "id": 15,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "i went overboard , i think . yeah ."
+    },
+    {
+      "id": 16,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "all right , lem me , uh , take a quick look . uh , can you move up a little bit ? yeah ."
+    },
+    {
+      "id": 17,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "uh , yeah . in fact , that's hurts ."
+    },
+    {
+      "id": 18,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "does that- does it hurt ?"
+    },
+    {
+      "id": 19,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "yeah , it does ."
+    },
+    {
+      "id": 20,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "what if you move back a little bit ?"
+    },
+    {
+      "id": 21,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "uh , that also hurts , doctor ."
+    },
+    {
+      "id": 22,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "yeah , okay ."
+    },
+    {
+      "id": 23,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "any kind of movement on my left shoulder actually hurts ."
+    },
+    {
+      "id": 24,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "okay . all right , um , so let's ... hey , dragon . show me the last x-ray . all right , from the x-ray , it does n't look like there is any , uh , broken bone or fracture . my guess is you probably , um , hurt your joint , uh-"
+    },
+    {
+      "id": 25,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "uh- ."
+    },
+    {
+      "id": 26,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": ". a little bit ."
+    },
+    {
+      "id": 27,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 28,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "so i would , uh , suggest you continue using the pain reliever , maybe just like 600 milligram of ibuprofen three times a day and use it for a week ."
+    },
+    {
+      "id": 29,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "and for how long ? yes ."
+    },
+    {
+      "id": 30,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "for a week ."
+    },
+    {
+      "id": 31,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "a week , okay ."
+    },
+    {
+      "id": 32,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "and then if you ... if it's still painful , you can use , uh , ice or , um , heat pad-"
+    },
+    {
+      "id": 33,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay ."
+    },
+    {
+      "id": 34,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": ". 'cause that might help relieve your pain ."
+    },
+    {
+      "id": 35,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay ."
+    },
+    {
+      "id": 36,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "um ..."
+    },
+    {
+      "id": 37,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "but i wanted you to know that i did have past surgery on my , um , left arm-"
+    },
+    {
+      "id": 38,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 39,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": ". so , um , i hope that should n't matter , right ?"
+    },
+    {
+      "id": 40,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "um , that does n't seem related to your pain ."
+    },
+    {
+      "id": 41,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay ."
+    },
+    {
+      "id": 42,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "so ... but i would try to rest my , your left arm-"
+    },
+    {
+      "id": 43,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay ."
+    },
+    {
+      "id": 44,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": ". while it's healing ."
+    },
+    {
+      "id": 45,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay ."
+    },
+    {
+      "id": 46,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "so , um-"
+    },
+    {
+      "id": 47,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "can i , uh , carry any heavy weights or-"
+    },
+    {
+      "id": 48,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "no , no . definitely not ."
+    },
+    {
+      "id": 49,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": ". anything like that ?"
+    },
+    {
+      "id": 50,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "definitely not ."
+    },
+    {
+      "id": 51,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay . okay ."
+    },
+    {
+      "id": 52,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "yeah , use , um , right hand-"
+    },
+    {
+      "id": 53,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay ."
+    },
+    {
+      "id": 54,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": ". instead-"
+    },
+    {
+      "id": 55,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 56,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": ". for the next , uh , at least just three to four weeks ."
+    },
+    {
+      "id": 57,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "mm-hmm ."
+    },
+    {
+      "id": 58,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "uh , come back to see me if the pain , you know , still there after maybe three weeks-"
+    },
+    {
+      "id": 59,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "sure ."
+    },
+    {
+      "id": 60,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": ". so we can take a further look ."
+    },
+    {
+      "id": 61,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay . sure ."
+    },
+    {
+      "id": 62,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "but you should be fine-"
+    },
+    {
+      "id": 63,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "yeah ."
+    },
+    {
+      "id": 64,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": ". after just resting and regular pain reliever ."
+    },
+    {
+      "id": 65,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay . all right ."
+    },
+    {
+      "id": 66,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "um-"
+    },
+    {
+      "id": 67,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "should we take another x-ray when i come back , if the pain does n't improve ?"
+    },
+    {
+      "id": 68,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "um , maybe . let's see how you're doing in the next three weeks ."
+    },
+    {
+      "id": 69,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "uh ."
+    },
+    {
+      "id": 70,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "hey , dragon . um , order medications and procedures as discussed . all right ."
+    },
+    {
+      "id": 71,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay ."
+    },
+    {
+      "id": 72,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "um , i think that's good for today . hope you feel better soon ."
+    },
+    {
+      "id": 73,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay . thank you , doctor ."
+    },
+    {
+      "id": 74,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "yeah ."
+    },
+    {
+      "id": 75,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "hopefully , the pain reliever , uh , ibuprofen actually helps ."
+    },
+    {
+      "id": 76,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "yeah ."
+    },
+    {
+      "id": 77,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "yeah , and if i have more pain , can i call you ? can i fix up another appointment earlier than three weeks ?"
+    },
+    {
+      "id": 78,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "um , you can also try advil ."
+    },
+    {
+      "id": 79,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "okay ."
+    },
+    {
+      "id": 80,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "yeah , so , um ..."
+    },
+    {
+      "id": 81,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "yeah ."
+    },
+    {
+      "id": 82,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "ale- , aleve . i mean , aleve ."
+    },
+    {
+      "id": 83,
+      "start": null,
+      "end": null,
+      "speaker": "B",
+      "gold_role": "Patient",
+      "role": "Patient",
+      "role_prob": 0.227269,
+      "text": "i see . okay , thank you , doctor ."
+    },
+    {
+      "id": 84,
+      "start": null,
+      "end": null,
+      "speaker": "A",
+      "gold_role": "Doctor",
+      "role": "Doctor",
+      "role_prob": 0.772731,
+      "text": "thank you ."
+    }
+  ]
+}
