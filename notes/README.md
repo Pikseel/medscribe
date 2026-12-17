@@ -109,3 +109,27 @@ note = generate_note(dialogue, "role")
 - In `data/*.json`, `start/end`, `role` and `role_prob` are `null`; Person 2 fills those in.
 - `aci_002` has a 1154-character reference note, `aci_003` has 3008 — if we move on to
   ROUGE/BERTScore, that length difference needs to be taken into account.
+
+## Final ablation on the frozen test set (40 dialogues)
+
+`notes/colab_final.ipynb` runs the final experiment on `roles/predicted/test/*.json` (40 ACI-Bench
+test dialogues; conditions `rollu` = gold labels, `rolsuz` = no labels, `predicted` = classifier labels)
+with two models:
+
+| Model key | Model | Note |
+|---|---|---|
+| `qwen2.5` | `Qwen/Qwen2.5-7B-Instruct`, 4-bit | the model of the six exploratory notes |
+| `qwen3.5` | `Qwen/Qwen3.5-9B`, 4-bit, text-only path, thinking off | latest Qwen that fits a T4 (Qwen3.6 is 27B / 35B-A3B) |
+
+```bash
+python -m notes.run_final --model qwen2.5     # -> notes/final_outputs/
+python -m notes.run_final --model qwen3.5     # -> notes/final_outputs_qwen35/   (transformers >= 5.27)
+python -m notes.eval_final --notes-dir notes/final_outputs notes/final_outputs_qwen35
+                                              # -> results/kisi3_final_notes.md and .csv
+```
+
+`run_final.py` imports the frozen prompt and parser from `generate_note.py` (no prompt copy) and is
+resumable: existing notes are skipped. `eval_final.py` reports ROUGE-1/2/L against the reference note,
+the structural measures of `compare_notes.py`, and paired bootstrap 95% CIs over dialogues
+(2,000 resamples, seed 0) for each model. The six exploratory notes can be scored with
+`--notes-dir notes/outputs --dialogues-dir notes/data`.
