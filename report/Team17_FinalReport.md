@@ -31,7 +31,9 @@ The project was narrowed after the proposal on the instructor's feedback: clinic
 
 ## 2 Related Work
 
-**Note generation from conversations.** Krishna et al. (2021) generate SOAP notes from doctor–patient conversations with a modular approach: they first extract the utterances relevant to each section and then summarise them, showing that structure in the input helps. Ben Abacha et al. (2023a) compare a range of models for clinical note generation from encounters, and the MEDIQA-Chat 2023 shared tasks (Ben Abacha et al., 2023b) benchmarked many systems on the same problem. Our note module differs in that it trains nothing: it uses a frozen prompt with an open 7B instruction-tuned model, which lets us isolate one input variable, the speaker labels.
+**Clinical note generation.** Krishna et al. (2021) generate SOAP notes from doctor–patient conversations with a modular approach: they first extract the utterances relevant to each section and then summarise them. Ben Abacha et al. (2023a) compare a range of models for clinical note generation from encounters, and the MEDIQA-Chat 2023 shared tasks (Ben Abacha et al., 2023b) benchmarked many systems on the same problem. Recent work adapts open models to the task. Brake and Schaaf (2024) compare a single model that writes the whole note with three models that write one section each, on 9,800 training encounters; the two designs differ by less than 1% ROUGE, while human reviewers judge the whole-note model more consistent on age, gender and body part, and an LLM judge agrees with them on age and gender but not on body part or coherence. Wang, H. et al. (2025) adapt LLaMA-2 13B with continued pre-training, supervised fine-tuning, reinforcement learning from AI feedback and RLHF until physicians rate the notes acceptable; their ROUGE is measured against notes written by the same model that teaches the policy, and the note format is fixed by clinicians beforehand. Our note module trains nothing: it uses a frozen prompt with an open 7B instruction-tuned model, which lets us isolate one input variable — whether speaker labels are shown — without an adaptation confound. The with/without-roles comparison is our ablation: prompt, model, decoding and dialogues are held fixed and only the input representation changes.
+
+**Role-aware generation.** Roles have also been used on the generation side: NoteChat (Wang, J. et al., 2024) generates synthetic patient–physician dialogues from clinical notes with separate physician and patient role-play agents, and reports that role-specific prompts make the dialogue more realistic than a single LLM. That work varies the role of the generator; we vary whether the roles are visible to a note generator, holding its prompt fixed.
 
 **Datasets.** ACI-Bench (Yim et al., 2023) provides full visit transcripts with `[doctor]` / `[patient]` tags and reference notes; we use it to train and test the role classifier and as input to the note experiment. PriMock57 (Papadopoulos Korfiatis et al., 2022) contains 57 mock primary-care consultations with separate doctor and patient audio channels and transcripts; we use it to measure diarization and to test the role classifier out of domain.
 
@@ -79,13 +81,49 @@ text  ────────────────────────�
 > - Out of domain: PriMock57 (57 consultations), first-N-utterance curve (4 → 70%, 10 → 98%), simulated diarization noise, real ASR output.
 > - Error analysis: the 30-error review (`results/kisi2_error_review.md`), including the two encounters whose ACI-Bench tags are swapped.
 
-## 6 SOAP Note Generation and the Role Experiment
+## 6 SOAP Note Generation and the Role-Label Ablation
 
-> **TODO (Kişi 3):** write this section (about 1–1.5 pages; this answers the research question). Suggested content:
-> - Model and frozen prompt (`notes/istem_v1.txt`), temperature 0, backends.
-> - Experiment design: conditions *rollu* (gold roles), *rolsuz* (no speaker information) and, if run, predicted roles from `roles/predicted/` (40 frozen test dialogues prepared by Kişi 2).
-> - Results: ROUGE / BERTScore table over all dialogues, plus the manual reading (`notes/findings.md`: negation scope, transcript echo, shared number and fact errors).
-> - Answer to the research question in one paragraph.
+**Model and frozen prompt.** The note module (`notes/generate_note.py`) turns a transcript into a SOAP note with an open instruction-tuned LLM, Qwen2.5-7B-Instruct in 4-bit precision. Nothing is fine-tuned: the behaviour comes entirely from one prompt, `notes/istem_v1.txt`, which tells the model to use only information stated in the transcript, to record denied symptoms as denied, not to turn a doctor's question into a patient complaint, to place the patient's own reports in S and the clinician's findings in O, and to answer with JSON of four strings, `S`, `O`, `A`, `P`. The prompt is frozen: there is no copy of it in the code, and it was not edited after the first note was generated. Decoding is greedy (temperature 0), so one input produces one note.
+
+**Design of the ablation.** The experiment is an ablation on the input representation. Two conditions are compared:
+
+- **rollu (with roles):** every transcript line is prefixed with its speaker role, `Doctor:` or `Patient:`, taken from the gold ACI-Bench tags.
+- **rolsuz (without roles):** the same utterances in the same order with no label — the model has to infer who is speaking from content alone.
+
+Model, prompt, decoding and the utterances themselves are identical; only the role prefix changes. Gold roles measure the effect of the labels at their best. The final test set also allows a third condition, **predicted**, in which the prefixes come from our role classifier (Section 5) rather than from the gold tags, so that classifier errors can propagate into the note; an anonymous `A:` / `B:` condition would separate knowing the turns from knowing the roles. The exploratory run reported here covers three ACI-Bench training dialogues — `D2N050` (kidney stones), `D2N053` (itchy scalp) and `D2N060` (left foot pain), 25–26 utterances each and all containing negation.
+
+**Evaluation.** Every note is scored against the clinician-written reference note with ROUGE-1, ROUGE-2 and ROUGE-L F-measure (stemmed), and measured structurally: note length relative to the transcript, first-person sentences in S, and speech-recognition artefacts carried into the note. These numbers are supplemented by reading all six notes side by side with the transcript and the reference (`notes/findings.md`). The reading is essential: ROUGE counts shared n-grams, so it barely moves when a negation flips, when a complaint is moved from S to O, or when the model copies a sentence instead of summarising it.
+
+**Results.** ROUGE is flat: on three dialogues the mean R-1 is 0.479 with labels and 0.481 without, R-L 0.316 and 0.317, R-2 0.217 and 0.212.
+
+| Dialogue | rollu R-1 | rolsuz R-1 | rollu R-L | rolsuz R-L |
+|---|---|---|---|---|
+| `aci_001` | 0.503 | 0.516 | 0.310 | 0.327 |
+| `aci_002` | 0.418 | 0.467 | 0.330 | 0.329 |
+| `aci_003` | 0.516 | 0.460 | 0.308 | 0.295 |
+| **Mean** | **0.479** | **0.481** | **0.316** | **0.317** |
+
+The structural measurements and the reading show that labels changed *what* the model wrote even though they did not change how much it overlapped the reference:
+
+| Dialogue | rollu chars | rolsuz chars | rollu / rolsuz of transcript | first-person S (rollu / rolsuz) | ASR artefacts (rollu / rolsuz) |
+|---|---|---|---|---|---|
+| `aci_001` | 1,178 | 1,173 | 29% / 29% | 0/6 / 0/6 | 1 / 0 |
+| `aci_002` | 627 | 797 | 13% / 17% | 0/3 / 0/4 | 0 / 0 |
+| `aci_003` | 3,229 | 1,329 | 65% / 27% | 7/9 / 0/4 | 7 / 0 |
+
+Three findings follow.
+
+*The labels fixed a negation-scope error on a short dialogue.* On `aci_002` the labelled note writes “no joint pain, no fever, no weight loss”, repeating “no” before each item; without labels the note writes “no joint pain, fever, weight loss”, so fever and weight loss read as present. The plan predicted exactly this failure — negation in a doctor's question — and it occurred only in the unlabelled condition.
+
+*On the longest dialogue the labels caused a transcript echo.* `aci_003` has the longest transcript (4,998 characters). With `Doctor:` / `Patient:` prefixes the model wrote 3,229 characters, 65% of the transcript, opened S with “i’m doing alright aside from this foot pain that i have”, kept speech-recognition artefacts such as “gon na” and “do n’t”, and placed 7 of 9 S sentences in the first person; the Assessment section copied the doctor's explanation almost verbatim. Without labels the same model wrote a 1,329-character third-person summary. The prefixes appear to turn the input into a dialogue to continue rather than a transcript to summarise.
+
+*Some errors are common to both conditions.* In `aci_001` both notes turn the spoken “one eighteen over seventy two” into 180/72, and both add “push fluids” although neither the transcript nor the reference mentions it. In `aci_003` both notes carry “right foot” from the patient's wording although the doctor, the examination, the X-ray and the reference note say left foot; this is an ambiguity in the source transcript, not a role error.
+
+**Answer to the research question.** Doctor/Patient speaker labels are not uniformly better. In this exploratory ablation they improved scope on a short negation-heavy dialogue but made the model echo the longest transcript; the effect is conditional on the conversation, and the average ROUGE difference (0.002) is far below what the per-dialogue changes would matter for. The practical fix is visible in the failure: the prompt never says “summarise in the third person; do not copy utterances”, so the role prefixes are an invitation to continue the dialogue. With three dialogues, one deterministic run per condition and no confidence interval, the finding is directional, not significant.
+
+**Relation to recent work.** Brake and Schaaf (2024) compare a single model that writes the whole SOAP note with three section models and find the same gap between metrics and clinical judgement: the ROUGE difference is under 1%, while human reviewers prefer the whole-note model on consistency, and an LLM judge agrees with humans on age and gender but not on body part or coherence. Our ROUGE-flat / errors-moved pattern is the input-side version of that result. Wang, H. et al. (2025) show that reaching physician-acceptable notes with an open 13B model takes four adaptation stages — continued pre-training, supervised fine-tuning, reinforcement learning from AI feedback and RLHF — and a reference format fixed by clinicians; our frozen prompt is the no-adaptation end of that scale. NoteChat (Wang, J. et al., 2024) uses role-specific prompts on the generation side, where physician and patient agents write dialogue from a note; we vary whether the roles are visible to the model doing the opposite transformation.
+
+> **TODO (Kişi 3):** add the frozen-test table (40 dialogues, n = 120 notes; ROUGE and paired bootstrap) and confirm the direction before the final submission. Runner: `notes/colab_final.ipynb`; metrics: `python -m notes.eval_final` → `results/kisi3_final_notes.md`.
 
 ## 7 Demo
 
@@ -148,6 +186,9 @@ Code: https://github.com/Pikseel/medscribe
 6. Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, and Ilya Sutskever. 2023. “Robust Speech Recognition via Large-Scale Weak Supervision.” *Proceedings of ICML 2023*, PMLR 202, 28492–28518. https://proceedings.mlr.press/v202/radford23a.html
 7. Max Bain, Jaesung Huh, Tengda Han, and Andrew Zisserman. 2023. “WhisperX: Time-Accurate Speech Transcription of Long-Form Audio.” *Proceedings of Interspeech 2023*. https://doi.org/10.21437/Interspeech.2023-78
 8. Hervé Bredin, Ruiqing Yin, Juan Manuel Coria, Gregory Gelly, Pavel Korshunov, Marvin Lavechin, Diego Fustes, Hadrien Titeux, Wassim Bouaziz, and Marie-Philippe Gill. 2020. “pyannote.audio: Neural Building Blocks for Speaker Diarization.” *Proceedings of ICASSP 2020*, 7124–7128. https://doi.org/10.1109/ICASSP40776.2020.9052974
+9. Nathan Brake and Thomas Schaaf. 2024. “Comparing Two Model Designs for Clinical Note Generation; Is an LLM a Useful Evaluator of Consistency?” *Findings of the Association for Computational Linguistics: NAACL 2024*, 352–363. https://doi.org/10.18653/v1/2024.findings-naacl.25
+10. Hanyin Wang, Chufan Gao, Bolun Liu, Qiping Xu, Guleid Hussein, Mohamad El Labban, Kingsley Iheasirim, Hariprasad Korsapati, Chuck Outcalt, and Jimeng Sun. 2025. “Towards Adapting Open-Source Large Language Models for Expert-Level Clinical Note Generation.” *Findings of the Association for Computational Linguistics: ACL 2025*, 12084–12117. https://doi.org/10.18653/v1/2025.findings-acl.626
+11. Junda Wang, Zonghai Yao, Zhichao Yang, Huixue Zhou, Rumeng Li, Xun Wang, Yucheng Xu, and Hong Yu. 2024. “NoteChat: A Dataset of Synthetic Patient-Physician Conversations Conditioned on Clinical Notes.” *Findings of the Association for Computational Linguistics: ACL 2024*, 15183–15201. https://doi.org/10.18653/v1/2024.findings-acl.901
 
 ### Dataset licences
 

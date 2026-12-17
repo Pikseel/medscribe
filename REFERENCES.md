@@ -10,6 +10,9 @@ The Project Card uses the following complete references. Links point to the pape
 6. Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, and Ilya Sutskever. 2023. “Robust Speech Recognition via Large-Scale Weak Supervision.” *Proceedings of ICML 2023*, PMLR 202, 28492–28518. https://proceedings.mlr.press/v202/radford23a.html
 7. Max Bain, Jaesung Huh, Tengda Han, and Andrew Zisserman. 2023. “WhisperX: Time-Accurate Speech Transcription of Long-Form Audio.” *Proceedings of Interspeech 2023*. https://doi.org/10.21437/Interspeech.2023-78
 8. Hervé Bredin, Ruiqing Yin, Juan Manuel Coria, Gregory Gelly, Pavel Korshunov, Marvin Lavechin, Diego Fustes, Hadrien Titeux, Wassim Bouaziz, and Marie-Philippe Gill. 2020. “pyannote.audio: Neural Building Blocks for Speaker Diarization.” *Proceedings of ICASSP 2020*, 7124–7128. https://doi.org/10.1109/ICASSP40776.2020.9052974
+9. Nathan Brake and Thomas Schaaf. 2024. “Comparing Two Model Designs for Clinical Note Generation; Is an LLM a Useful Evaluator of Consistency?” *Findings of the Association for Computational Linguistics: NAACL 2024*, 352–363. https://doi.org/10.18653/v1/2024.findings-naacl.25
+10. Hanyin Wang, Chufan Gao, Bolun Liu, Qiping Xu, Guleid Hussein, Mohamad El Labban, Kingsley Iheasirim, Hariprasad Korsapati, Chuck Outcalt, and Jimeng Sun. 2025. “Towards Adapting Open-Source Large Language Models for Expert-Level Clinical Note Generation.” *Findings of the Association for Computational Linguistics: ACL 2025*, 12084–12117. https://doi.org/10.18653/v1/2025.findings-acl.626
+11. Junda Wang, Zonghai Yao, Zhichao Yang, Huixue Zhou, Rumeng Li, Xun Wang, Yucheng Xu, and Hong Yu. 2024. “NoteChat: A Dataset of Synthetic Patient-Physician Conversations Conditioned on Clinical Notes.” *Findings of the Association for Computational Linguistics: ACL 2024*, 15183–15201. https://doi.org/10.18653/v1/2024.findings-acl.901
 
 ## Dataset licences
 
