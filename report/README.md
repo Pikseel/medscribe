@@ -18,7 +18,7 @@ python report/build_report.py      # repo kökünden
 | `sections/03_system.md` | 3 System Overview | Kişi 4 | yazıldı |
 | `sections/04_asr.md` | 4 ASR + diarization | **Kişi 1 (Alp Enes)** | bekliyor |
 | `sections/05_roles.md` | 5 Role classification | **Kişi 2 (Yusuf)** | bekliyor |
-| `sections/06_notes.md` | 6 Notes + role experiment | **Kişi 3 (Ali)** | yazıldı (3 keşif diyaloğu); 40 diyalogluk dondurulmuş test tablosu bekliyor |
+| `sections/06_notes.md` | 6 Notes + role experiment | **Kişi 3 (Ali)** | tamamlandı (40 test diyaloğu × 3 koşul × 2 model) |
 | `sections/07_demo.md` | 7 Demo | Kişi 4 | yazıldı; Colab ekran görüntüsü eklenecek |
 | `sections/08_discussion.md` | 8 Discussion, limitations, conclusion | Kişi 4 | yazıldı; Kişi 3'ün sonucu gelince 2 cümle |
 | `sections/09_contributions.md` | Team contributions | Kişi 4 | yazıldı; herkes kendi satırını kontrol eder |

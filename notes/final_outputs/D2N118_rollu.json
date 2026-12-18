@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N118",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "patient is doing well; pain from kidney stones has passed; no longer experiencing blood in urine or pain; hypertension and diabetes are part of her medical history; blood pressure was 150/90; takes 2.5 mg of Norvasc; diet includes fast food and cakes/cookies; takes 500 mg of Metformin daily; A1C was 6.7; no chest pain or belly pain; lungs are clear; grade two systolic ejection murmur; no tenderness on abdominal palpation; no pain on back press; passed kidney stones; no current symptoms of kidney stones; wants to see Dr. Harris; no current insomnia issues; tried meditation apps; sometimes stays awake due to worry; trying to practice proper sleep hygiene; tried melatonin but it didn't help",
+  "O": "pain from kidney stones has passed; no longer experiencing blood in urine or pain; blood pressure was 150/90; takes 2.5 mg of Norvasc; diet includes fast food and cakes/cookies; takes 500 mg of Metformin daily; A1C was 6.7; no chest pain; lungs are clear; grade two systolic ejection murmur; no tenderness on abdominal palpation; no pain on back press",
+  "A": "kidney stones have passed; need urinalysis and urine culture; referral to urology; continue 2.5 mg of Norvasc; consult to nutrition; start taking blood sugars before every meal; take 10 mg of melatonin as needed for insomnia; practice proper sleep hygiene",
+  "P": "get urinalysis and urine culture; refer to urology; continue 2.5 mg of Norvasc; consult to nutrition; start taking blood sugars before every meal; take 10 mg of melatonin as needed for insomnia; practice proper sleep hygiene; follow up in three months"
+}

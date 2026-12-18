@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N098",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "constant pain in left shoulder and left elbow for five months, started after falling on stairs five months ago; pain worse with lifting, no numbness or tingling; enjoys walking 30 minutes daily; stopped working due to retirement last year.",
+  "O": "tender space in left shoulder and elbow, no warmth, erythema, or deformity; positive Hawkins-Kennedy and Neer's test; normal proximal and distal upper extremity strength; intact median, radial, and ulnar sensation; normal empty tan test; abduction to 90 degrees normal.",
+  "A": "impingement syndrome of left shoulder; no additional injury or issue with wrist, but pain in wrist due to shoulder; fall likely cause of symptoms.",
+  "P": "start with physical therapy, two sessions per week, and home exercises; if no improvement, consider cortisone injection; refer to Dr. Martha Rivera for physical therapy; continue icing, especially shoulder, and rest; call or email if symptoms worsen or do not improve with therapy."
+}

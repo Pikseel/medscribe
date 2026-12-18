@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N124",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Ankle injury from landing awkwardly during basketball practice. Pain on the outside of the ankle, bruising, swelling, and instability while walking. Patient had been working out regularly and wanted to avoid disrupting his routine. X-ray showed a displaced lateral malleolus at Weber C level without medial or posterior malleolar fractures. Patient also volunteered to coach starting in April.",
+  "O": "Swelling on the lateral side of the ankle with tenderness on palpation. Displaced lateral malleolus at Weber C level on x-ray. No evidence of medial or posterior malleolar fractures. No epidermolysis, brisk capillary refill, no malalignment. Patient can stand on the ankle but cannot walk on it due to pain and instability.",
+  "A": "Lateral malleolar fracture. Surgery recommended due to the displaced lateral malleolus. Patient will be out for about three months. Prescribed meloxicam to reduce swelling. Advised to ice and elevate the ankle. Will provide crutches. Continue working from home to elevate the ankle. Coaching duties to continue during recovery.",
+  "P": "Prescribed meloxicam. Provided crutches. Advised to ice and elevate the ankle. Instructed to continue working from home. Scheduled follow-up in three months. Continued coaching duties during recovery. Dog walking assistance arranged for the patient."
+}

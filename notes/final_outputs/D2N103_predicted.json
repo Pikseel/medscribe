@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N103",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "pretty good, definitely feeling better, no new symptoms, occasional chest pains, shallow breathing, taking medications regularly, side effects from atenolol include irritability but less noticeable now, history of mitral regurgitation, atrial fibrillation, diabetes, asthma, recurrent chest discomfort, negative cardiac workup for coronary artery disease",
+  "O": "head and neck no jvd detected, reduced breath, lungs clear on auscultation and percussion, heart rhythm irregularly irregular, s1 slightly accentuated, no s3, trace peripheral edema on extremities, taking coumadin 4 mg, lasix 4 mg, atenolol 50 mg daily, atrial fibrillation well controlled with medications",
+  "A": "status post mitral valve repair, recovering well, atrial fibrillation under control, no significant changes on ECG, well on the mend, active as tolerated, followup in 6 to 9 months",
+  "P": "continue current medications, encourage activity, follow up in 6 to 9 months"
+}

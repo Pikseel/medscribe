@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N121",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports knee pain in the right knee after skiing. Pain started 5 days ago, feels like something stretched, followed by swelling. No popping sensation, able to get out of the water but sore to climb up and squat. No previous knee injuries. No history of surgeries except for tonsil removal. No numbness or tingling in the foot. Takes Aleve twice daily and uses a cold pack. Blood pressure is 125/80 mmHg, managed with Lisinopril 20 mg daily. No side effects noted.",
+  "O": "Vital signs: Blood pressure 125/77 mmHg. Neck exam: No lymphadenopathy. Heart exam: Regular rate and rhythm, no murmur. Lung exam: Clear to auscultation bilaterally. Musculoskeletal exam: Right knee shows ecchymosis, edema, effusion, pain to palpation, decreased range of motion, negative varus and valgus test, negative lachman sign, palpable dorsalis pedis and posterior tibial pulse, no lower extremity edema.",
+  "A": "Medial collateral ligament strain in the right knee with effusion. X-ray ordered to rule out fractures. Prescribed Meloxicam 15 mg once daily for swelling and pain. Advised to rest the knee to avoid further injury. Continue Lisinopril 20 mg daily for hypertension. Order lipid panel and tetanus shot. Follow-up in 2 weeks.",
+  "P": "Order x-ray of the right knee, prescribe Meloxicam 15 mg once daily, advise rest, continue Lisinopril 20 mg daily, order lipid panel, give tetanus shot, follow-up in 2 weeks."
+}

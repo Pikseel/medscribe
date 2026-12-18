@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N126",
+  "condition": "rollu",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient injured right knee while skiing in Vermont last weekend, caught ski coming off lift, fell, and knee popped. Unable to bear weight immediately after injury, had to be taken down by ski patrol. Pain is on the outside of the knee. Knee feels like it will buckle. Able to bend knee immediately after injury but not really now. Able to straighten somewhat but it really hurts when trying to straighten all the way. No numbing or tingling in toes. Patient feels toes okay. Patient chases two four-year-old twins. Husband is home but works away quite a bit. Patient is otherwise generally healthy, denies high blood pressure and diabetes. Taking ibuprofen for pain, reports it is somewhat helping. Patient would like to get back to running but currently not that active.",
+  "O": "Heart sounds in a nice regular rate and rhythm, no murmur. Lungs are nice and clear to auscultation. Right knee examination shows edema and effusion. Pain to palpation of the right lateral knee. Decreased flexion and extension. Positive Lachman sign. Palpable dorsalis pedis and posterior tibial pulse. No leg edema in the ankle. Patient is using crutches.",
+  "A": "Concerned that patient has ruptured the anterior cruciate ligament (ACL).",
+  "P": "Continue with ibuprofen (600 to 800 milligrams every eight hours as needed). Put patient in a brace. Order a knee MRI to be done in the next couple days. Follow up after MRI to discuss what needs to be done."
+}

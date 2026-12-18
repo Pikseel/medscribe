@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N111",
+  "condition": "predicted",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient injured right knee one week ago while at a trampoline park, hearing a snap and experiencing instant pain. Pain is located on the outside (lateral aspect) of the knee. Patient took Tylenol for pain but it did not help much. Patient tried elevating the knee. Patient does not work out regularly and exercise is not consistent. Patient has hypertension and is on 20 mg lisinopril, taking it most days. Patient has diabetes, checks blood sugar 4-5 times a week, and takes 500 mg metformin. Patient's blood sugars are reported as 'little bit better'. Diet is described as 'decent' but could be better; patient is watching carbs but not counting calories or macros and is not on a low salt or keto diet. Patient denies going to the trampoline park often. Patient denies regular exercise regimen. Patient denies using ice or heat. Patient denies measuring blood pressure recently. Patient denies getting a blood pressure cuff. Patient denies having a specific diet plan.",
+  "O": "Blood pressure is 180/80. Heart rate and rhythm are regular with no murmur. Lungs sound clear bilaterally. Right knee exam shows pain with pressure on the outside (lateral aspect), no pain on the inside. Patient can bend and straighten the knee. Patient has a slight limp when walking. Physical exam reveals ecchymosis and edema along the lateral aspect of the right knee. No effusion noted in the right knee. Range of motion is decent. X-ray of the right knee showed no evidence of fracture or bony abnormality.",
+  "A": "Right knee lateral ligament strain. Hypertension. Diabetes.",
+  "P": "Prescribe meloxicam 15 mg daily for pain and swelling. Refer to physical therapy to strengthen muscles around the knee and prevent further injury. Continue lisinopril 20 mg. Order echocardiogram (echo). Order A1C. Order lipid panel. Order further imaging if pain persists."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N118",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports feeling pretty well. Patient states pain from kidney stone has been up and down, went to the ER last week, and the stone passed about three days ago. Patient denies current blood in urine. Patient denies current pain. Patient reports past medical history of hypertension and diabetes. Patient reports taking 2.5 mg of Norvasc regularly, noting home blood pressures are usually around 130-140/60-70. Patient admits to difficulty giving up fast food, cakes, and cookies. Patient reports taking 500 mg of Metformin daily. Patient reports A1C was 6.7 at last visit. Patient reports sometimes staying awake worrying about things, using meditation apps, sleeping with TV on, and phone by bed. Patient tried melatonin a couple of times but it did not seem to help much. Patient does not want to take sleeping pills.",
+  "O": "Blood pressure at visit was 150/90. Physical exam: Lungs are clear bilaterally with no crackles. Heart exam reveals a grade 2 out of 6 systolic ejection murmur (previously known, not worse). Abdomen exam shows no tenderness to palpation of the abdomen or CVA tenderness on the right side. Back exam shows no pain.",
+  "A": "Patient had kidney stones which have passed. Patient has recurrent kidney stones requiring urology referral. Patient has hypertension, currently well-controlled on Norvasc (despite elevated reading today). Patient has type 2 diabetes, showing progress with A1C down to 6.7. Patient has insomnia.",
+  "P": "Order urinalysis and urine culture. Provide referral to urology. Provide referral to nutrition. Continue Norvasc 2.5 mg with refills. Continue Metformin 500 mg daily. Instruct patient to start taking blood sugars before every meal. Prescribe melatonin 10 mg as needed for insomnia. Advise on sleep hygiene (electronics off, dark/cool room). Schedule follow-up in three months."
+}

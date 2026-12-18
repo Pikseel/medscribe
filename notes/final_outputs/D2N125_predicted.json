@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N125",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "miss edwards is here for evaluation of facial pain. The patient reports a 54-year-old male with stabbing and shooting pain in his right cheekbone area for about 2-3 months. The pain is episodic and sometimes gets hot. He denies any sensory loss, weakness, or numbness on the right side of his face. The pain is triggered by temperature changes and occurs on its own. It lasts from a few minutes to an hour. The patient denies a history of multiple sclerosis, brain tumors, or migraines. He takes ibuprofen and tiger balm, but they do not help. The pain is rated a 10 on a scale of 1 to 10.",
+  "O": "The patient follows the doctor's finger and teeth movements symmetrically. The doctor rubs fingers next to the ear and the patient hears equally on both sides. The cotton tape test shows a slight numbness on the right side. The needle test shows a dull sensation on the right side and a sharp sensation on the left side. The MRI shows a small blood vessel abutting and possibly pinching the trigeminal nerve, leading to a diagnosis of trigeminal neuralgia. The patient undergoes a physical examination including finger following, teeth showing, ear hearing test, and nerve sensation test.",
+  "A": "The patient has trigeminal neuralgia due to nerve compression from a blood vessel. Treatment options include medications such as gabapentin or tegretol to reduce nerve excitability. Surgery may be considered if medications are ineffective.",
+  "P": "The doctor prescribes tegretol for the patient and schedules a follow-up in one month to assess the effectiveness of the medication. The patient agrees to the plan and will return in a month for further evaluation."
+}

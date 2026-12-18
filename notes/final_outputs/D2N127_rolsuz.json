@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N127",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports experiencing neck pain following multiple car crashes. The most recent crash occurred in February of this year. Pain is described as sharp, incapacitating, and rated a 12 out of 10. Patient has had previous car crashes and therapy, and was on fentanyl recently. Patient experiences headaches, dizziness, and numbness in the left arm and right leg. Patient has been experiencing fatigue since the accident. Patient mentions seeing Pamela and Dr. Collins's office, and her lawyer suggested coming to this office.",
+  "O": "Patient reports pain on palpation of the neck, both on the bony process and the muscle. Patient has a moderate range of movement but cannot bend the neck forward or backward without significant pain. No bruising or swelling observed. Patient reports occasional bruising. Patient has been experiencing fatigue since the accident.",
+  "A": "Assessment: Neck sprain. No fracture noted on X-ray. Plan: Order MRI for further evaluation. Start patient on Robaxin 1500 mg every 6-8 hours for muscle relaxation and pain relief. Refer to physical therapy. Consider local injections if Robaxin is ineffective. Provide work leave if necessary based on pain level.",
+  "P": "Order MRI for further evaluation. Start patient on Robaxin 1500 mg every 6-8 hours. Refer to physical therapy. Consider local injections if Robaxin is ineffective. Provide work leave if necessary based on pain level."
+}

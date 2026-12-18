@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N094",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "hurt my finger when skiing; pain for 5 days; pain rating 7/10; chronic constipation; appendix surgery at age 7; no other injuries during skiing; no medical problems except constipation.",
+  "O": "right index finger pain; x-ray shows normal right hand with no fractures; pain with pressure, pulling, and squeezing over the joint; sprain of the distal interphalangeal joint of the right index finger.",
+  "A": "sprain of the distal interphalangeal joint of the right index finger; will put a splint on the right finger; prescribe Mobic 15 mg once daily for 14 days; follow-up in two weeks.",
+  "P": "put a splint on the right finger; prescribe Mobic 15 mg once daily for 14 days; follow-up in two weeks."
+}

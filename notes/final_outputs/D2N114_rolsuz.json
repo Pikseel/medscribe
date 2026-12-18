@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N114",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient has been experiencing headaches for years, with increased frequency and severity. Headaches are mostly on the right side and pulsating in nature. They worsen with exercise and stress. She also experiences ringing in her ears and occasional blurred vision. No numbness or tingling in hands, feet, or face. She has been exercising to lose weight but finds that exercise triggers her headaches. She has had a previous MRI but no recent one. She is scheduled to see a neuro-ophthalmologist for a complete eye exam.",
+  "O": "Vitals and blood pressure are within normal range. Heart exam shows normal sinus rhythm with no murmurs, rubs, or gallops. Funduscopic exam shows papilledema. Neurological exam shows intact cranial nerves one through twelve, normal cranial reflexes, and normal gait.",
+  "A": "The patient's symptoms are concerning for idiopathic intracranial hypertension. Additional tests include an MRI to rule out other conditions and a spinal tap to evaluate brain pressure. The patient will also be seen by a neuro-ophthalmologist for a complete eye exam.",
+  "P": "The patient needs to undergo an MRI to confirm the diagnosis. The preapproval for the MRI will be obtained from her insurance company. Once approved, the MRI will be scheduled. The patient will also be referred to a neuro-ophthalmologist for a complete eye exam. Medications may be tried to decrease brain pressure, and exercise and weight loss are recommended as part of the treatment plan."
+}

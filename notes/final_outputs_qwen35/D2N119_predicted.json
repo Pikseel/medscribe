@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N119",
+  "condition": "predicted",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports being frustrated with asthma, stating she is always coughing and wheezing. She identifies triggers as getting sick with a cold and visiting her aunt's house due to a cat. She reports symptoms occur every month or every other month for the past six months. She has visited urgent care frequently and sometimes her primary care doctor, receiving antibiotics or steroids (prednisone taper packs or high doses over 5-10 days). She was hospitalized once for asthma symptoms when she was around eight years old, with no hospitalizations since. She uses two inhalers but only uses the blue one (Ventolin/albuterol) because the other does not work. She uses the albuterol almost everyday and wakes up needing it a couple of times a week. She denies seasonal allergies. She denies smoking cigarettes, tobacco, or marijuana. She admits to going to bars where smoking irritates her, though she does not try to go often. She denies vaping.",
+  "O": "Blood pressure 128/82. Respiratory rate 16. Oxygen saturation 99% on room air. Heart exam: regular rate and rhythm, no ectopic beats, no rubs, murmurs, or gallops. Lung exam: diminished lung sounds throughout with occasional slight expiratory wheeze bilaterally. Neck exam: supple, trachea midline, no lymphadenopathy, no carotid bruit. Hands: strong bilateral pulses, no clubbing, brisk capillary refill. Pulmonary function test results reviewed and consistent with asthma diagnosis.",
+  "A": "Moderate intermittent asthma.",
+  "P": "Patient will be started on Flovent 100 mcg, one puff twice per day. Patient will continue using Ventolin inhaler, two puffs every 4 to 6 hours PRN. An asthma action plan will be put together. Follow-up in one month or sooner if symptoms worsen."
+}

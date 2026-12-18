@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N094",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient hurt her right index finger while skiing on Saturday. She has been experiencing pain for five days, rated as a seven out of ten. She has chronic constipation and takes Miralax. She had her appendix removed at age seven. The pain persists despite taking ibuprofen.",
+  "O": "Patient's right index finger shows no fractures or dislocations on X-ray. Pain is present when pressure is applied to the finger, and the distal interphalangeal joint is tender to palpation. Patient has a sprain of the right index finger's distal interphalangeal joint.",
+  "A": "Sprain of the right index finger's distal interphalangeal joint.",
+  "P": "Prescribed Mobic 15 mg once daily for 14 days. Ordered a splint for the right index finger. Follow-up in two weeks."
+}

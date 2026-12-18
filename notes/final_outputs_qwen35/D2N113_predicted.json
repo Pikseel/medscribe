@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N113",
+  "condition": "predicted",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports feeling fine generally but is anxious about recent blood work indicating hepatitis C. Patient denies prior history of hepatitis C. Patient admits to past IV drug use years ago but states they have been clean for over fifteen years. Patient reports drinking about one beer a day, slightly more on weekends, less than previous usage. Patient smokes one to two cigarettes a day, down from a pack and a half a day previously. Patient reports feeling tired at the end of the day after working despite getting enough sleep. Patient has a family history of hypertension, diabetes, and depression.",
+  "O": "Vitals reviewed and found to be good. General appearance shows no distress. Skin exam shows no jaundice. Heart exam reveals a regular rate and rhythm with a 2/6 systolic murmur, unchanged from last year. Lungs are clear with no wheezes, rales, or rhonchi. Abdomen is soft with bowel sounds present; no hepatosplenomegaly appreciated. Musculoskeletal exam shows no gait disturbance and no edema. Recent blood work shows HCV antibody test positive. Liver panel shows elevated AST at 39; ALT, albumin, and total bilirubin are within normal limits.",
+  "A": "Initial labs are consistent with hepatitis C. Hepatitis C is a viral infection affecting the liver. Patient likely has had the infection for years.",
+  "P": "Order additional blood work to confirm diagnosis including HCV RNA and HCV genotype. Order special ultrasound to determine severity of liver disease by checking for fibrosis. Arrange screening for patient's wife and kids. Schedule follow-up appointment in about three weeks."
+}

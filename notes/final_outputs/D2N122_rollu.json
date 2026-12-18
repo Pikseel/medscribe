@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N122",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "cough for about three months, lung nodule found on chest CT, history of rheumatoid arthritis, previous smoking (stopped about seven years ago), no current pain or shortness of breath, no family history of lung cancer, no history of lung infections or pneumonia.",
+  "O": "blood pressure of 124/76, heart rate of 70, respiration rate of 16, oxygen saturation of 98% on room air, afebrile, lungs clear and equal bilateral, heart regular rate and rhythm, no clicks, rubs, or murmurs, extremities show pink, warm, and dry skin, no edema, slight swelling to knuckles on third digit of each hand, no emphysematous disease, chest CT shows a solitary two centimeter nodule in the lateral aspect of the right upper lobe, nodule is smooth in appearance.",
+  "A": "right upper lobe lung nodule, order pulmonary function test (PFT) to check lung function, schedule PET CT to determine if nodule is metabolically active, suggest removal via video-assisted thoracoscopy with three small incisions on the side of the right chest, under general anesthesia, procedure takes about an hour and a half, admitted overnight with chest tube, discharged the next day, continue rheumatoid arthritis medication therapy, follow up with rheumatologist.",
+  "P": "order PFT, schedule PET CT, suggest video-assisted thoracoscopy, discuss procedure details, continue methotrexate for rheumatoid arthritis, follow up with rheumatologist, sign paperwork for treatment process."
+}

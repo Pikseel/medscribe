@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N089",
+  "condition": "rollu",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a 52-year-old female presenting for an annual exam. She reports doing well and has been walking, exercising, and doing yoga, which has helped her arthritis. She denies joint pain, stiffness, or flare-ups over the last year. She confirms she is taking methotrexate once a week with no issues. She reports ongoing palpitations, with the last episode about a week ago, noting they flare up when stressed despite trying meditation and running with her dog. Regarding reflux, she reports cutting out soda which helped, the medication is helping, and she has not had a flare-up in over five months. She denies chest pain, shortness of breath, nausea, or vomiting. She reports nasal congestion due to allergies.",
+  "O": "Vital signs: Heart rate is controlled. Physical Exam: Heart exam shows a slight 2/6 systolic ejection murmur (heard in the past, not worrisome) with a regular rate and rhythm. Lungs are clear. Right elbow shows edema and erythema with pain to palpation. No lower extremity edema. Event Monitor Results: Shows patient is in and out of atrial fibrillation with conversion pauses (atrial fibrillation, pause, return to regular rhythm). Autoimmune Panel: Everything looks good; rheumatoid arthritis is well controlled on methotrexate.",
+  "A": "1. Rheumatoid arthritis is stable and well controlled. 2. Atrial fibrillation with conversion pauses. 3. Gastroesophageal reflux disease (GERD) controlled with medication and diet.",
+  "P": "1. Continue methotrexate 2.5 mg once weekly; refill ordered. 2. Refer to cardiology for cardiac ablation for atrial fibrillation. 3. Continue protonix 40 mg daily for reflux. 4. Continue dietary modifications avoiding coffee and spicy foods."
+}

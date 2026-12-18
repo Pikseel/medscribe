@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N111",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "right knee pain after trampoline activity; no consistent exercise routine; hypertension; diabetes; not measuring blood pressure or blood sugar regularly; not following up on blood pressure cuff; not counting calories or macronutrients; not on a specific diet; lateral ligament strain in right knee; pain with movement; no fracture or bony abnormality on x-ray; occasional limp; not suspicious of keto diet",
+  "O": "blood pressure: 180/80; heart rate and rhythm regular; no murmurs; lungs clear bilaterally; ecchymosis and edema on lateral aspect of right knee; no effusion; range of motion decent; right knee x-ray shows no evidence of fracture or bony abnormality",
+  "A": "lateral ligament strain in right knee; hypertension; diabetes; consider adjusting lisinopril dosage; order echo; order a1c; order lipid panel",
+  "P": "prescribe meloxicam 15 mg daily for pain and swelling; refer to physical therapy; order x-ray; continue lisinopril 20 mg; order echo; order a1c; order lipid panel"
+}

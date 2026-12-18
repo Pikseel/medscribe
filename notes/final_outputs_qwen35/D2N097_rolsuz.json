@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N097",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a 66-year-old female presenting for an annual exam. She reports feeling well and states it has been fantastic to see her grandkids and attend birthday parties due to vaccination events. She reports attending therapy once a week for the past year, mostly virtually but transitioning to in-person, noting that in-person sessions help more than virtual ones. She has a good support system with her husband and kids living down the street. She denies chest pain, shortness of breath, abdominal pain, nausea, or vomiting. She reports blood pressures have been running okay and normal, using a cuff once a day. She confirms she is taking lisinopril.",
+  "O": "Physical examination reveals no carotid bruits in the neck. Heart exam shows a slight 2/6 systolic ejection murmur, which is stable compared to the past. Lungs are clear. There is trace lower extremity edema bilaterally. Vitals show blood pressure and heart rate are good. EKG performed by nurses is perfectly fine.",
+  "A": "Patient is doing well with depression management strategies and does not require new medication at this time. High blood pressure is currently well-controlled. Annual exam maintenance is complete.",
+  "P": "Continue lisinopril 20 mg daily. Patient to continue monitoring blood pressure daily and contact the provider if readings rise. Schedule a mammogram. Patient advised she can take all medications at the same time but should set an alarm to remind her."
+}

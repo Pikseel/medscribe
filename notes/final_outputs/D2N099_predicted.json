@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N099",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "feeling sick for a few days, stuffy, clear mucous, no cough, no sore throat, no ear pulling, low-grade fever, poor appetite, irritable, no one else in the household is sick, tried ibuprofen, cradle cap has worsened, no other medications, no recent vaccinations, no recent travel",
+  "O": "exam: breathing well, no signs of infection, ears look okay, cradle cap present, no signs of ear infection, no signs of sinus infection",
+  "A": "viral illness, no need for antibiotics at this time, monitor for barking cough, give half a teaspoon of his sister's medicine if barking cough develops, use zarbee's for regular cough, use agave instead of honey for under a year old, use head & shoulder's, selsun blue, or nizoral ad for cradle cap, apply twice a week, avoid eyes, monitor cradle cap and contact if it worsens",
+  "P": "give half a teaspoon of his sister's medicine if barking cough develops, use zarbee's for regular cough, use agave instead of honey for under a year old, use head & shoulder's, selsun blue, or nizoral ad for cradle cap, apply twice a week, avoid eyes, monitor cradle cap and contact if it worsens, follow up in one week"
+}

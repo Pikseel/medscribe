@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N104",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient is doing well, on one prednisone daily due to occasional pain in feet. She took an extra prednisone once a week for a few days. She received her COVID vaccine and was concerned about methotrexate interfering with vaccine efficacy. She experienced side effects after the first dose but felt better after taking the second dose. She is concerned about bruises appearing without pain. She has joint pain in her feet and knees, and ridges in her nails from psoriasis. She is currently on methotrexate which helps with joint pain.",
+  "O": "Patient is on 1 mg prednisone daily. She has bruising without pain. Joint pain in feet and knees. Ridges in nails from psoriasis. Good range of motion in toes. Methotrexate is helping with joint pain.",
+  "A": "Patient is progressing well with treatment. Prednisone will be discontinued and methotrexate will continue. Blood work will be scheduled at the front desk. Follow-up in three months.",
+  "P": "Stop prednisone. Continue methotrexate. Schedule blood work at the front desk. Follow-up in three months."
+}

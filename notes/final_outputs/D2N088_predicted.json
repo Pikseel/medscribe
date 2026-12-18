@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N088",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "feeling tired, short of breath, especially when lifting or carrying something, feeling warm, elbow pain, knee fatigue, no cough, no fever, no muscle aches, no joint pain, no nausea, no vomiting, no diarrhea, doing well with depression, attending barre classes, monitoring sugar levels at work, not always on weekends, blood pressure under control, taking medication, no recent changes in blood pressure, no recent changes in diabetes, no recent changes in high blood pressure, no recent changes in depression",
+  "O": "vital signs normal, heart sounds strong, scattered ronchi bilaterally on lung exam, clears with cough, edema of lower extremities, pain to palpation of elbows, chest x-ray shows no airspace disease, no pneumonia, hemoglobin a1c elevated at 8, metformin currently 500 mg twice daily, lisinopril 20 mg daily",
+  "A": "upper respiratory infection likely viral, no evidence of COVID, will improve in a couple of days, robitussin for cough, ibuprofen or tylenol for fever, depression doing well, may consider starting medication or referral to psychotherapy in the future, type two diabetes hemoglobin a1c elevated, increase metformin to 1000 mg twice daily, get another hemoglobin a1c in four months, high blood pressure well managed, continue lisinopril 20 mg daily, order lipid panel, follow-up in four months",
+  "P": "send a COVID test, order robitussin, order ibuprofen or tylenol, order hemoglobin a1c, increase metformin to 1000 mg twice daily, order lipid panel, order lisinopril 20 mg daily, schedule follow-up in four months, let the doctor know if symptoms worsen"
+}

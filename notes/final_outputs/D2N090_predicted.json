@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N090",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient presented with symptoms of low blood sugar leading to dizziness over the weekend. He has a history of depression, type 2 diabetes, and kidney transplant. He has been non-compliant with his diet due to social engagements. His mother had a recent hip replacement and they have been eating out more frequently. He feels better after returning home and has been following his diet closely since then. He has been consistent with his immunotherapy medications post-kidney transplant. He has been managing his depression through meditation and finds it helpful. He denies chest pain, shortness of breath, lightheadedness, or dizziness. He has a slight 2/6 systolic ejection murmur noted on cardiac exam and 1+ edema in lower extremities.",
+  "O": "Patient's vital signs are within normal limits. Blood sugar is 162 mg/dL. Hemoglobin A1c is 8%. Cardiac exam reveals a slight 2/6 systolic ejection murmur. Lower extremities show 1+ edema.",
+  "A": "Patient has hyperglycemia, depression, and stable kidney function. Plan includes increasing Lantus to 20 units at night, ordering another hemoglobin A1c in a couple of months, and continuing current strategies for depression management including meditation.",
+  "P": "Increase Lantus to 20 units at night. Order another hemoglobin A1c in a couple of months. Continue current strategies for depression management including meditation. Follow up with Dr. Reyes for management of immunosuppression medications. Call if any issues arise."
+}

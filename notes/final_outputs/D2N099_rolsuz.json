@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N099",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "feeling sick for last night, stuffy, clear mucous, cough, irritable, low-grade fever, poor appetite, no vomiting or diarrhea, no ear pain or pulling, no rash or hives, no recent travel or exposure to sick people, no recent antibiotic use, cradle cap worsening, no recent head lice treatment",
+  "O": "breathing well, ears look okay, no otitis media, no signs of infection, no rash or lesions, no enlarged lymph nodes, no abdominal tenderness, no respiratory distress, no stridor, no wheezing, no palpable masses, no skin changes",
+  "A": "viral illness likely, no bacterial infection at this time, monitor for barking cough, use half a teaspoon of his sister's medicine for barking cough, use zarbee's for regular cough, use agave for cough, no honey for under a year old, use head & shoulder's, selsun blue, or nizoral ad for cradle cap, use twice a week, avoid eyes, no immediate improvement expected, re-evaluate in one week",
+  "P": "monitor for barking cough, use half a teaspoon of his sister's medicine for barking cough, use zarbee's for regular cough, use agave for cough, no honey for under a year old, use head & shoulder's, selsun blue, or nizoral ad for cradle cap, use twice a week, avoid eyes, re-evaluate in one week"
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N112",
+  "condition": "rollu",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports back pain for a long time, worsening when sitting in the waiting area, standing, walking, coughing, or sneezing. Patient states they have been bedridden. Pain started getting real bad about a month ago. Patient describes pain location as lower back radiating through the hip, down the left leg, to the calf, and to the big toe. Patient describes the pain quality as 'electrical tooth ache'. Patient rates current pain as 6 out of 10, noting it can reach 13 out of 10 when really bad. Patient reports foot drags when walking and has to use a cane. Patient denies chest pain. Patient mentions a history of falling off a roof 30 years ago with possible fracture. Patient states they have not taken medications prior to this visit.",
+  "O": "Vitals are good. Physical exam shows no bony abnormalities, no redness, and no bruising on the back. Positive for pain to palpation at the L4 vertebrae. Positive for pain with flexion and extension of the back. Motor strength is 4 out of 5 in the left leg and 5 out of 5 on the right. Reflexes are brisk. Motor and sensory are intact in both lower extremities. MRI shows a disk herniation at the level of L4-L5 with nerve root impingement.",
+  "A": "Acute disk herniation at L4-L5 with nerve root impingement causing pain in the lower back and down the left leg.",
+  "P": "Recommend an epidural steroid injection to be performed today. Refer patient back to physical therapy to strengthen the area. Schedule follow-up with the doctor in about a month. Patient agrees to the treatment plan."
+}

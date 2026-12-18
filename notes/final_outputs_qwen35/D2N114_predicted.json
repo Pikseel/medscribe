@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N114",
+  "condition": "predicted",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports struggling with headaches for years, starting in teenage years, associated with menstrual periods and stress. Recently, headaches have become more frequent and severe. Describes headaches as mostly on the right side, behind the eye, with a pulsing sensation. Notes that headaches worsen when exercising (specifically jogging). Reports ringing in the ears for a few months. Reports intermittent blurred vision (comes and goes), specifically on the side of the vision. Denies numbness or tingling to hands, feet, or face. Patient is concerned about needing surgery if the diagnosis is confirmed.",
+  "O": "Vitals reviewed by assistant were good, including blood pressure. Heart exam shows normal sinus rhythm with no murmurs, rubs, or gallops. Funduscopic exam shows papilledema. Neurological exam: cranial nerves one through twelve are intact with normal cranial reflex. Gait is normal.",
+  "A": "Symptoms are concerning for idiopathic intracranial hypertension (increased pressure in the head/brain without known cause).",
+  "P": "Plan to obtain a recent MRI of the brain (insurance preapproval required, team to schedule). Plan to perform a spinal tap to evaluate brain pressure. Referral to a neuro-ophthalmologist for a complete eye exam. Discussion of medications to decrease intracranial pressure. Emphasis on exercise and weight loss as part of treatment."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N118",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports she has had seven or eight kidney stones in the past. She thinks the current one passed about three days ago and denies any blood in her urine or pain. She has a history of hypertension and is on Norvasc 2.5 mg daily, with good home blood pressure readings. She has a history of type 2 diabetes and is on Metformin 500 mg daily, but does not check her blood sugar frequently. She denies any chest pain or belly pain. She has a grade two systolic ejection murmur and no tenderness on abdominal examination. She reports occasional insomnia and has tried meditation apps and sleep hygiene practices.",
+  "O": "Blood pressure: 150/90 mmHg. Urine culture and urinalysis ordered. Grade two systolic ejection murmur noted. Abdomen: No tenderness to palpation. Lungs: Clear bilaterally. No crackles heard on auscultation. Back: No pain on palpation.",
+  "A": "Patient has recurrent kidney stones, hypertension, and type 2 diabetes. Referral to urology recommended. Blood pressure controlled on Norvasc 2.5 mg daily. Dietitian consultation suggested to improve diet. Continue Metformin 500 mg daily and start checking blood sugars before each meal. Ten milligrams of melatonin as needed for insomnia.",
+  "P": "Follow-up in three months. Urology referral and labs ordered. Monitor blood pressure and blood sugars. Practice proper sleep hygiene and consider melatonin for insomnia."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N119",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports being frustrated with asthma, stating they are always coughing and wheezing. Symptoms are triggered when sick with a cold. Patient had a flare after visiting an aunt's house due to a cat and avoids the location since. Frequency of breathing problems is every month or every other month for the past six months. Patient has visited urgent care or primary care frequently, sometimes receiving antibiotics or steroids (prednisone taper packs or high doses over 5-10 days), and was hospitalized once around age 8. Patient uses two inhalers but primarily relies on a blue albuterol inhaler (Ventolin), using it almost everyday and waking up a couple of times a week needing it. Patient takes two puffs of albuterol. Patient denies seasonal allergies. Patient denies smoking cigarettes, tobacco, or marijuana and does not vape. Patient admits to occasionally going to bars where smoking irritates them but avoids them often. Patient enjoys hiking but is cautious due to coughing and wheezing.",
+  "O": "Blood pressure 128/82. Respiratory rate 16. Oxygen saturation 99% on room air. Heart exam: regular rate and rhythm, no ectopic beats, rubs, murmurs, or gallops. Lung exam: diminished lung sounds throughout with occasional slight expiratory wheeze bilaterally. Neck exam: supple, trachea midline, no lymphadenopathy, no carotid bruit. Hand exam: strong bilateral pulses, no clubbing, brisk capillary refill. Pulmonary function test results consistent with asthma diagnosis.",
+  "A": "Moderate intermittent asthma.",
+  "P": "Patient instructed to take Flovent 100 mcg one puff twice daily. Patient to continue using Ventolin inhaler two puffs every 4-6 hours PRN. Provider will put together an asthma action plan. Follow-up scheduled in one month or sooner if symptoms worsen."
+}

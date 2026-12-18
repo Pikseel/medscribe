@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N089",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "i'm doing well. i've been walking like you told me to and, um, exercising and doing yoga, and that's actually helped with my arthritis a lot, just the- the constant movement. so, i have n't had any joint pain recently. no. no issues with any stiffness or pain or flare ups over the last year. yes, i am. no. yeah. i've still been having palpitations. the- the last one i had was about a week ago. i've noticed that when i start to get stressed, um, they start to flare up again. so, i've been trying meditation, trying running with my dog to try and relieve the stress but it has n't really been working. no, nothing like that. just the nasal- nasal congestion because of my allergies. no, nothing like that.",
+  "O": "heart rate's really good today. it's- it's nice and controlled. slight 2/6 systolic- systolic ejection murmur. pain to palpation of the right elbow. lungs are nice and clear. no lower extremity edema. in and out of a-fib, you have what we call a conversion pause. everything looks good, it looks like you're- you know, everything is well controlled with your rheumatoid arthritis on the methotrexate. heart rate is regular and rhythm. lungs are clear. no lower extremity edema.",
+  "A": "rheumatoid arthritis, atrial fibrillation, reflux. continue methotrexate 2.5 mg, once weekly. refer to cardiology for a cardiac ablation. continue protonix, 40 mg a day, continue dietary modifications, avoid coffee and spicy foods.",
+  "P": "order methotrexate, 2.5 mg once weekly. order referral to cardiology. let me know if you have any other issues with the protonix. no questions."
+}

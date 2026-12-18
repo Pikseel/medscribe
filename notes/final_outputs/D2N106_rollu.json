@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N106",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports difficulty breathing, catching his breath more often, and occasional eye irritation. He denies any rash, nausea, vomiting, lip or throat swelling, and has not had any issues with allergies in the past. Symptoms occur in all three situations: in the house when the cat isn't around, outside the house, and when he goes out heavy drinking. He has a dog that also has eye irritation. He was previously treated with a nebulizer and currently uses an inhaler for symptoms.",
+  "O": "Vital signs are good, pulse is okay, pulse ox is normal, no signs of distress, no rash, no angioedema, no stridor, faint expiratory wheezing bilaterally in all lung fields, chest x-ray and pulmonary function test are normal.",
+  "A": "Newly diagnosed allergic asthma. Prescribed albuterol inhaler to be taken as soon as symptoms start and singulair 10 mg once daily. Scheduled for allergy testing including skin testing and potential immunotherapy.",
+  "P": "Patient to return next week for allergy testing. Bring cat for testing."
+}

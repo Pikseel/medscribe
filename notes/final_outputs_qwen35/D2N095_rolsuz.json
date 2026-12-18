@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N095",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient presents with back pain that started about six days ago while walking 30 minutes to an hour a day, describing the sensation as the back 'seizing up' or 'clenching'. Patient reports taking ibuprofen and applying heat, noting the area is still pretty stiff. Patient has been lifting weights (deadlifts) around three times a week prior to the incident. Pain is located in the lower back and affects both sides equally. Patient denies numbing or tingling in legs or feet. Patient denies weakness in lower extremities. Patient denies chest pain, shortness of breath, or chills. Patient reports a little bit of nasal congestion attributed to seasonal allergies. Patient reports blood pressure readings at home have been looking great and is taking lisinopril.",
+  "O": "Vital signs look great; blood pressure is well controlled. Physical exam of the heart reveals a slight 2/6 systolic ejection murmur, which is stable compared to previous exams. Physical exam of the back shows pain to palpation on the right lateral aspect of the lumbar spine and pain with flexion and extension. Straight leg raise is negative. X-ray of the lumbar spine shows good boney alignment with no obvious fracture. Labs show no elevated white blood cell count and no signs of infection.",
+  "A": "Lumbar strain. Hypertension is well controlled.",
+  "P": "Prescribe meloxicam 15 mg once a day. Instruct patient to ice the area and apply heat sometimes. Refer to physical therapy for strengthening exercises of the back. Continue lisinopril 10 mg daily. Order refill for lisinopril 10 mg po daily. Instruct patient to monitor blood pressure readings and report any increases."
+}

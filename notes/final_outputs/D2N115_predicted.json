@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N115",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "neck pain since car accident a week ago, pain on a scale of 7, located in the back of the neck, not constant but worsens with movement, relieved slightly by ibuprofen, no improvement in pain, no other symptoms like headaches, upper back, shoulder pain, no hearing or visual disturbances, no prior neck issues from playing football, no ER visit, no swelling or bruising, pain on palpation of the side of the neck, no pain on back or shoulder palpation, pain on neck flexion, severe pain on neck extension, pain on neck rotation, no pain on lateral bending, x-ray shows no fractures or bony abnormalities, neck strain, plan includes anti-inflammatory medication (Motrin 600 mg every 6-8 hours), muscle relaxant (Flexeril 10 mg every 12 hours as needed), advise to avoid straining the neck, order MRI to rule out concussion or nerve impingement, consider physical rehab or chiropractor based on MRI results",
+  "O": "neck pain, pain on palpation of the side of the neck, no pain on back or shoulder palpation, pain on neck flexion, severe pain on neck extension, pain on neck rotation, no pain on lateral bending, x-ray shows no fractures or bony abnormalities",
+  "A": "neck strain, conservative treatment with anti-inflammatory medication (Motrin 600 mg every 6-8 hours), muscle relaxant (Flexeril 10 mg every 12 hours as needed), advise to avoid straining the neck, order MRI to rule out concussion or nerve impingement, consider physical rehab or chiropractor based on MRI results",
+  "P": "treat with Motrin 600 mg every 6-8 hours, Flexeril 10 mg every 12 hours as needed, advise to avoid straining the neck, order MRI, refer to physical rehab or chiropractor"
+}

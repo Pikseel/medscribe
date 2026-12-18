@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N088",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient presented with fatigue, shortness of breath during exertion, and joint pain. He denies chest pain, fever, nausea, vomiting, and diarrhea. He has a history of depression, type two diabetes, and hypertension. He has received both doses of the COVID vaccine. He does not have a history of seasonal allergies. He feels warm due to exertion. He has elbow and knee pain after lifting heavy bags. He has been monitoring his blood sugar and blood pressure at work but not on weekends. He has not experienced elevated blood sugar or blood pressure readings. He has been attending barre classes to manage his depression. He has been monitoring his blood sugar and blood pressure at work but not on weekends.",
+  "O": "Vital signs are normal. Heart sounds strong. Bilateral scattered ronchi on lung exam that clear with cough. Edema noted in lower extremities. Pain to palpation of elbows bilaterally. Chest X-ray shows no airspace disease or pneumonia. Hemoglobin A1C is elevated at 8.0. Diabetic labs show elevated HbA1C. Blood pressure and blood sugar monitoring is inconsistent on weekends.",
+  "A": "Upper respiratory infection likely viral in nature. No evidence of COVID. Will monitor symptoms. Prescribe Robitussin for cough and ibuprofen/acetaminophen for fever. Depression stable, consider referral to psychotherapy in the future. Increase metformin to 1000 mg twice daily. Order HbA1C in 4 months. Continue lisinopril 20 mg daily. Order lipid panel. Schedule follow-up in 4 months.",
+  "P": "Monitor symptoms. Take Robitussin for cough. Take ibuprofen/acetaminophen for fever. Increase metformin to 1000 mg twice daily. Get HbA1C in 4 months. Continue lisinopril 20 mg daily. Order lipid panel. Schedule follow-up in 4 months. Referral to psychotherapy considered in the future. Follow up if symptoms worsen."
+}

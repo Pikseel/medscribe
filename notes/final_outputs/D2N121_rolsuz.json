@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N121",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "knee pain in the right knee after skiing, no popping sensation, swelling, soreness with squatting and bending, no previous knee injuries, no numbness or tingling, taking Aleve twice daily, no side effects from lisinopril, blood pressure of 125/80 mmHg, no surgeries except for tonsil removal, no other significant complaints.",
+  "O": "blood pressure 120/77 mmHg, no lymphadenopathy, regular heart rate and rhythm, clear lungs, ecchymosis and edema in right knee, effusion present, pain to palpation, decreased range of motion, negative varus and valgus test, negative lachman sign, palpable dorsalis pedis and posterior tibial pulse, no lower extremity edema.",
+  "A": "medial collateral ligament strain in the right knee, x-ray ordered to rule out fractures, referred to physical therapy, prescribed meloxicam 15 mg once daily, continue lisinopril 20 mg daily, order lipid panel, due for tetanus shot.",
+  "P": "rest right knee, no skiing until x-ray results, follow-up with physical therapy, take meloxicam as prescribed, continue lisinopril, order lipid panel, receive tetanus shot, no other significant actions."
+}

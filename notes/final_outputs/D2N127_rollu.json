@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N127",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "neck pain since February car crashes, pain level 12/10, sharp incapacitating pain, stiffness, headaches, dizziness, visual disturbances, numbness in left arm and right leg, spasms, fatigue. Previous car crashes, surgery, fentanyl prescribed, pain clinic visit, therapy, multiple car crashes.",
+  "O": "neck pain, range of motion moderate, no bruising, no swelling, no laceration, no fracture on x-ray, no fatigue.",
+  "A": "neck sprain, pain due to multiple car crashes, no fracture, MRI ordered, conservative treatment starting with robaxin 1500 mg every 6-8 hours, ice application, exercises, physical therapy, potential local injections based on MRI results, work off provided.",
+  "P": "order MRI, prescribe robaxin 1500 mg every 6-8 hours, apply ice, perform exercises, refer to physical therapy, consider local injections based on MRI results, provide work off, wait for MRI results."
+}

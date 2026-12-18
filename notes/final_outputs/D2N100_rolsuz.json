@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N100",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Acne located on the face, started about two years ago and present most every day. No associated symptoms including itching, bleeding, or pain. No additional past medical history. Lives with parents and sister, has a dog, bird, and bunnies. In 7th grade, plays basketball and volleyball, and tap. Wears sunscreen in the summer, SPF 30. No additional family history. Acne is not bad on the chest or back. Uses Persa-gel and washes regularly, which is somewhat helpful. Skin care routine includes washing face with water and a washcloth in the morning, using an Elf facial cleanser, toner, and Persa-gel at night. Acne does not flare with periods, gets a regular period about two years. No other issues noted.",
+  "O": "Multiple benign nevi on the trunk and extremities. Scattered skin-colored papules. Open and closed comedones. Erythematous papules on the face, primarily on the forehead and central cheeks and chin. Chest and back are relatively spared. Mild to moderate acne, mostly comodonal with a small inflammatory component.",
+  "A": "Mild to moderate acne, mostly comodonal with a small inflammatory component.",
+  "P": "Start with a topical therapy. Every morning, wash face with a mild cleanser then use a noncomedogenic moisturizer with SPF 30 or higher. In the evening, wash face with the same cleanser, allow it to dry, and apply adapalene, 0.1% cream, in a thin layer to the areas with acne. Start using this a few nights a week and slowly work up to every night. Follow with Clean & Clear Persa-gel in a thin layer, or where acne is present. Wear sunscreen when outside due to potential sensitivity and dryness or irritation. Follow up in six months."
+}

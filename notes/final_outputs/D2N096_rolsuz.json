@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N096",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "left shoulder pain for a week, started after a gymnastics class where she toppled over into a weird position. No previous pain, no broken bones or fractures on x-ray. Past surgery on left arm.",
+  "O": "Left shoulder pain with movement. X-ray shows no broken bone or fracture. Pain on movement of left shoulder. No broken bone or fracture seen on x-ray.",
+  "A": "Hurt her joint, suggest using 600 mg of ibuprofen three times a day for a week. Rest left arm while it heals. Avoid heavy weights for at least three to four weeks. Come back in three weeks if pain persists. Consider taking another x-ray if pain doesn't improve.",
+  "P": "Prescribed 600 mg of ibuprofen three times a day for a week. Advised to avoid heavy weights and use right hand for the next three to four weeks. Scheduled follow-up in three weeks. Advised to call for an earlier appointment if pain persists."
+}

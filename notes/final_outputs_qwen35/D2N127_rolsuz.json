@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N127",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports experiencing neck pain following multiple car crashes. Most recent crash occurred in February while returning home from a pain clinic, resulting in neck and back pain. Patient states they were fine after the second crash (which involved therapy for a few months) and fine after the third crash (which involved surgery), but this current crash caused issues. Patient rates pain as 12/10, describing it as 'sharp incapacitating pain' that prevents them from working. Patient reports headaches 'of course', dizziness 'just sometimes', and visual disturbances 'not recently'. Patient reports numbness in the left arm and right leg. Patient reports body spasms ('my body hurts'). Patient reports fatigue/tiredness 'since the accident'. Patient previously took fentanyl prescribed by a pain clinic but has not had a prescription for several weeks. Patient mentions seeing Dr. Pamela Collins previously.",
+  "O": "Physical exam reveals pain on palpation of the neck on both the bony process and the muscle. Patient has moderate range of motion moving the neck side to side. Patient reports it really hurts to bend the neck forward and backward. No bruising, swelling, or laceration observed by the clinician during the exam (patient notes they sometimes bruise themselves). X-ray performed prior to visit showed no fracture.",
+  "A": "Diagnosis of neck sprain. Pain is explained by multiple factors but imaging (X-ray) shows no fracture.",
+  "P": "Order an MRI for thorough imaging of the heart and soft tissues. Patient instructed to apply ice to areas of bruising/swelling when they occur. Patient prescribed Robaxin 1500 mg every 6 to 8 hours. Patient referred to physical therapy. Patient advised to use heat pad or Biofreeze if Robaxin is not helpful. Work leave granted pending MRI results to allow for potential local injections if needed."
+}

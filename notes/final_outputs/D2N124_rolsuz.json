@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N124",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Ankle injury from landing awkwardly during basketball practice. Pain on the outside of the ankle, swelling, and difficulty walking. Patient is a 45-year-old male who recently returned to working out and wants to avoid disrupting his routine. He has a son who is a basketball player and enjoys the sport.",
+  "O": "Swelling on the lateral side of the ankle. Exquisite tenderness laterally and some tenderness over the medial deltoid region. Displaced lateral malleolus at Weber C level on X-ray. No evidence of medial or posterior malleolar fractures. Instability when walking. Capillary refill brisk. No epidermolysis skin is intact. Patient can stand on the ankle but cannot walk on it without pain and fear of injuring it further. X-ray shows a lateral malleolar fracture.",
+  "A": "Lateral malleolar fracture. Surgery recommended due to the displaced fracture and instability. Patient will be out for about three months. Prescribed meloxicam to reduce swelling. Instructed to ice and elevate the ankle. Patient works from home and can elevate the ankle regularly. Will provide crutches and resume working out within three months. Patient will continue coaching starting in April.",
+  "P": "Prescribed meloxicam. Instructed to ice and elevate the ankle. Provided crutches. Scheduled to resume working out in three months. Continue coaching starting in April. Follow-up in three months."
+}

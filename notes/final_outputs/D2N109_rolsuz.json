@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N109",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Ankle pain after slipping and falling two days ago. Pain more on the outside of the ankle. Swelling and difficulty walking. Tried ibuprofen, ice, and elevation with minimal relief. No pain above the ankle, no bleeding, and no issues with current medications. History of diabetes and high blood pressure. Metformin stable, A1C 6.8, good diet and exercise habits, due for eye exam in the next couple of weeks, taking Norvasc for hypertension.",
+  "O": "Neck exam: fine, no bruits. Lungs: clear. Heart: normal, two over six systolic ejection murmur unchanged. Belly: good. Ankle: tenderness over lateral malleolus and fifth metatarsal, swelling, redness, pain with valgus stress, normal sensation, normal pulses. X-ray ordered for possible fracture. Air splint applied, crutches given, naprosyn 500 mg twice daily for pain control, elevate, apply ice.",
+  "A": "Ankle sprain suspected, possibility of fracture pending x-ray results. X-ray ordered for further evaluation.",
+  "P": "Follow-up with x-ray results. If no fracture, remove air splint and allow partial weight-bearing. Monitor ankle pain and swelling. Refill Norvasc. Order new A1C and baseline labs. Continue metformin and eye exam. Call if issues arise. Monitor blood pressure and contact if changes occur."
+}

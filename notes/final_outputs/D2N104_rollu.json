@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N104",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "i'm doing good, thank you. there were a couple days there i took an extra one, just because there was a little extra pain in my feet. and i do have a desk job, so when i have a day off where i'm moving around a lot they do tend to hurt a bit more. i felt absolutely horrible until i took it again a week later. i did n't know that. i do n't even feel it when it happens, they just show up. it hurt before we increased the methotrexate, but it's doing pretty good now. they've been like that for a long time now.",
+  "O": "judy gomez is on one prednisone and methotrexate for psoriatic arthritis. she has bruising and joint pain in her feet and knees. she has ridges in her nails from psoriasis. she has a desk job and experiences more pain on days off. she had a bad reaction to the first dose of methotrexate but was advised to take it again. she does not have an appointment for blood work.",
+  "A": "psoriatic arthritis, prednisone and methotrexate treatment, bruising from prednisone, joint pain, psoriasis",
+  "P": "discontinue prednisone, continue methotrexate, make an appointment for blood work, follow up in three months"
+}

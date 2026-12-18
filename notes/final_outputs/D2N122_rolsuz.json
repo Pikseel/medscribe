@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N122",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient presented with a cough for about three months, diagnosed with bronchitis by PCP, found a lung nodule on chest X-ray and CAT scan. Patient has a history of rheumatoid arthritis treated with methotrexate, quit smoking seven years ago. No pain, shortness of breath, or family history of lung cancer. Concerned about the lung nodule.",
+  "O": "Vitals: BP 124/76, HR 70, RR 16, SpO2 98% on room air. Lungs clear bilaterally, heart regular rate and rhythm, no murmurs, edema in lower extremities, knuckle swelling, intact pulses, brisk capillary refill. Chest CT shows a solitary 2 cm nodule in the right upper lobe, smooth appearance, no emphysematous disease.",
+  "A": "Incidentally found right upper lobe lung nodule, plan includes ordering a pulmonary function test (PFT), scheduling a PET-CT, and considering video-assisted thoracoscopy for removal of the nodule. Continue methotrexate for rheumatoid arthritis.",
+  "P": "Order PFT, schedule PET-CT, plan video-assisted thoracoscopy for nodule removal, admit overnight post-procedure, follow up with rheumatologist for RA management. Provide support throughout the process."
+}

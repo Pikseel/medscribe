@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N091",
+  "condition": "rollu",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a 54-year-old male presenting for an annual exam. Reports traveling all over the country and a stressful summer. Reports lack of sleep getting to him. Tried melatonin, meditation, and stretching every morning for insomnia with no help. Denies chest pain, shortness of breath, or other issues. Denies broken bones recently. Last saw neurologist about six months ago. Taking medications for multiple sclerosis with no issues. Reports lingering issue with knee surgery but otherwise strong with nothing out of the ordinary.",
+  "O": "Vital signs look good. Physical examination shows lungs are clear and heart sounds good. Weakness of lower extremities: right is 4/5, left is 3/5. Reflexes are good. Arthritic changes of the right knee noted. Right knee x-ray shows changes from arthritis.",
+  "A": "Osteoporosis and multiple sclerosis.",
+  "P": "Continue fosamax 1 tab per week, 11 refills. Continue to see neurologist and continue on those medications for multiple sclerosis."
+}

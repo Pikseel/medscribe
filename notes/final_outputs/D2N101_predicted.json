@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N101",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient is a 25-year-old female with symptomatic macromastia, considering a breast reduction for six to seven years. She experiences back and neck pain, bra strap indentations, and occasional numbness or tingling in the hands and nipple pain. She has a family history of breast cancer and is currently on a propranolol for migraines. She is studying psychology and drinks wine occasionally. She is not planning to have children in the future. She has not had any mammograms yet.",
+  "O": "Patient is wearing a G cup bra. Measurements show one breast is lower than the other. Physical exam reveals asymmetrical breasts with severe ptosis bilaterally. No nipple retraction or discharge, no breast tenderness, masses, or axillary lymphadenopathy on palpation.",
+  "A": "Patient is a good candidate for bilateral breast reduction. The procedure involves removing tissue, lifting the breast, and elevating the nipple position. The surgery typically takes three hours, requires overnight hospital stay, and includes drains for about a week. There is a 30% chance of not being able to breastfeed post-surgery due to the removal of both fat and glands. Nipple sensation is usually fine, but there is a slight chance of altered sensation. The patient will have some activity restrictions for six weeks post-surgery, including no heavy lifting and no driving for two to three weeks.",
+  "P": "Take photos for insurance submission. Wait until the new insurance plan is effective in July. Submit for approval at that time. Work with the office to schedule a surgery date and meet before surgery for last-minute questions and detailed instructions. Notify the office of the insurance information as soon as possible."
+}

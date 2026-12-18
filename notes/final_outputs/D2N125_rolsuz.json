@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N125",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Facial pain in the right cheekbone area, described as stabbing and shooting, lasting from a few minutes to an hour. The pain is triggered by temperature changes and sometimes wind. The patient denies any sensory loss, weakness, or numbness on the left side. The pain is severe (10/10). The patient has had occasional headaches but no history of migraines or neurological conditions like multiple sclerosis or brain tumors. The patient has tried ibuprofen and tiger balm without relief.",
+  "O": "The patient follows the doctor's finger and teeth symmetrically. The doctor notes a slight numbness on the right side of the face and a difference in sensation between the left and right sides during the nerve conduction test. The MRI shows a small blood vessel abutting and possibly pinching the trigeminal nerve, leading to a diagnosis of trigeminal neuralgia. The physical examination is otherwise unremarkable.",
+  "A": "Trigeminal neuralgia diagnosed based on symptoms and MRI findings. Treatment plan includes starting with gabapentin (tegretol) to reduce nerve excitability, with a follow-up in one month if pain persists.",
+  "P": "Prescribed tegretol for the patient to try. Follow-up in one month to assess response to treatment. If pain continues, discuss surgical options for decompression of the nerve."
+}

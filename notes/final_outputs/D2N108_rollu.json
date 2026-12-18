@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N108",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient has had a nonhealing foot ulcer for about two months. It recently became red and started draining. Patient thinks he may have gotten it from walking barefoot on the beach at Dewey Beach. Patient was prescribed antibiotics by his PCP but hasn't picked them up yet. Patient's diabetes is poorly controlled with an A1C of around 10. Patient feels increased pressure when the foot is touched but no distinct pain. Patient is concerned about the infection and drainage.",
+  "O": "Vital signs are normal. There is a one by two inch circular wound on the dorsal aspect of the lateral right foot, proximal to the fifth MTP joint. The wound is red, has drainage, and shows edema. No necrosis, odor, or bony exposure. X-ray shows no evidence of osteomyelitis. Patient has a diabetic foot ulcer with an infection.",
+  "A": "Diabetic foot ulcer with infection. Plan includes ordering an ABI to assess blood supply, performing debridement, and prescribing clindamycin 400 mg twice daily for seven days. Patient will receive a surgical shoe to wear. Follow-up in two weeks for possible additional debridement.",
+  "P": "Call the office if any issues arise. In case of emergency, go to urgent care or ER. Follow-up in two weeks."
+}

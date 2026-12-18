@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N096",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a 44-year-old female presenting with left shoulder pain. The pain has lasted for one week. She reports taking Tylenol for two or three days, but it did not help. She attributes the onset to a gymnastics class where she may have toppled over into a weird position due to a certain move. She has a past surgical history on her left arm, which she hopes is not related to the current pain. She denies carrying heavy weights.",
+  "O": "Physical examination reveals that moving the left shoulder up hurts, moving it back hurts, and any kind of movement on the left shoulder hurts. X-ray shows no broken bone or fracture.",
+  "A": "Left shoulder joint injury without fracture.",
+  "P": "Continue using pain relievers, specifically 600 mg of ibuprofen three times a day for one week. Use ice or heat pad to relieve pain. Rest the left arm for at least three to four weeks. Avoid carrying heavy weights. Patient may call to fix up an appointment earlier than three weeks if pain persists. Consider taking Aleve. Follow-up in three weeks or sooner if pain does not improve; another X-ray may be considered."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N113",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient is anxious about recent hepatitis C diagnosis. She has no history of hepatitis C, IV drug use, or known positive partners. She drinks about a beer a day and smokes one to two cigarettes daily. She feels tired at the end of the day and works a lot. Family history includes hypertension, diabetes, and depression. She appears in no distress, no jaundice, and her heart and lungs are clear. Abdominal exam shows present bowel sounds and no hepatosplenomegaly. Blood work shows HCV antibody positive, AST elevated, and normal ALT, albumin, and total bilirubin.",
+  "O": "General appearance: no distress, no jaundice. Skin: no abnormalities. Heart: regular rate and rhythm, 2/6 systolic murmur. Lungs: clear. Abdomen: soft, bowel sounds present, no hepatosplenomegaly. Musculoskeletal: no gait disturbance, no edema. Blood work: HCV antibody positive, AST elevated, ALT, albumin, and total bilirubin within normal limits.",
+  "A": "Hepatitis C is a viral infection affecting the liver. Initial labs suggest chronic infection. Next steps include confirming diagnosis with HCV RNA and genotype testing, assessing liver fibrosis via ultrasound, and determining treatment based on severity.",
+  "P": "Schedule additional blood work including HCV RNA and genotype testing. Order liver ultrasound to assess fibrosis. Follow up in three weeks. Advise family members to get screened for hepatitis C."
+}

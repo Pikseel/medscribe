@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N116",
+  "condition": "predicted",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports right shoulder pain lasting a few weeks, occurring after doing various projects in the backyard. Patient describes the pain as sore and located on the outside of the shoulder, specifically tender when raising the arm. Patient denies restriction in arm movement. Pain is activity-dependent (felt when moving, not when sitting still) and bothers the patient a little bit at night due to sleeping on that side. Patient has a history of minor pain in the right shoulder from playing baseball when younger. Patient denies numbness in the arm or hands. Patient is currently taking Advil and icing. Patient also reports both feet are really sore and stiff due to yard work, with ankle joints involved. Patient is trying to elevate feet and apply ice, which helps a little bit. Patient does not recall drinking enough water.",
+  "O": "Vitals: Temperature 97.8, Heart rate 62, Respirations 16, Blood pressure 160/84, Oxygen saturation 99%. Physical Exam: Limited active and passive range of motion in the right shoulder. Tenderness at the greater tuberosity of the humerus. No tenderness at the sternoclavicular or acromioclavicular joints. Good hand grip. Neurovascular exam of the right arm: Capillary refill less than three seconds, sensation to touch intact. Shoulder X-ray results: No fracture.",
+  "A": "Left shoulder pain is most likely due to rotator cuff tendinopathy. Patient has had previous problems with the shoulder.",
+  "P": "Order an MRI of the shoulder. Refer to physical therapy for approximately six to eight weeks. Continue Tylenol. Consider a steroid injection of the shoulder if symptoms do not improve. For foot soreness, try soaking feet in Epsom salts."
+}

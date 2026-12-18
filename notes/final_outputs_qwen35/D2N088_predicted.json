@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N088",
+  "condition": "predicted",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient presents with an upper respiratory infection. Symptoms include feeling tired, shortness of breath while lifting or carrying heavy bags of soil (not at rest), and feeling a little warm (attributed to exertion). Patient denies coughing up anything yet. Patient reports elbow pain and knee pain/tension, attributing the latter to lifting. Patient denies nausea, vomiting, or diarrhea. Patient reports depression has been manageable with barre classes. Patient monitors blood sugar levels during the week but not on weekends; levels have not been elevated since this episode. Patient monitors blood pressure at work but not on weekends; blood pressure is under control. Patient is taking medication for high blood pressure.",
+  "O": "Vital signs look quite good. No fever. Heart sounds nice and strong. Lung exam shows scattered ronchi bilaterally that clear with cough. Edema of lower extremities noted. Pain to palpation of elbows bilaterally. Chest x-ray shows no airspace disease and no pneumonia. Hemoglobin A1c is elevated at eight.",
+  "A": "Viral syndrome (upper respiratory infection). Depression is currently well-managed. Type two diabetes with elevated hemoglobin A1c. Hypertension is well-controlled.",
+  "P": "Send a covid test. Provide Robitussin for cough. Encourage taking ibuprofen or Tylenol for fever. Refer to psychotherapy if helpful (patient may defer for a few months). Increase metformin to 1000 milligrams twice daily. Order hemoglobin A1c in four months. Continue lisinopril 20 milligrams daily; refill prescribed. Order lipid panel. Schedule follow-up appointment in about four months."
+}

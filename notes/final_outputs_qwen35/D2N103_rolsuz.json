@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N103",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports feeling pretty good overall and definitely better than before surgery. Patient denies new symptoms. Patient reports occasional chest pains lasting a few minutes, followed by relief for a couple of weeks. Patient notes that exertion triggers symptoms, so they slow down and can usually finish activities later. Patient reports taking medications regularly using a reminder app. Patient notes atenolol caused irritability initially but is no longer bothered by it. Patient history includes mitral valve repair (8/3/2020), mitral regurgitation, atrial fibrillation, diabetes, asthma, and recurrent chest discomfort with negative cardiac workup for coronary artery disease.",
+  "O": "ECG dated 12/26/2020 shows atrial fibrillation with controlled ventricular response and T-wave inversion anteriorly; no significant changes compared to previous study. Physical exam: Head and neck shows no jugular venous distention (JVD). Lungs have reduced breath sounds but auscultation and percussion are clear. Heart rhythm is irregularly irregular. S1 slightly accentuated, no S3. Abdomen is non-tender. Feet are non-tender. Trace peripheral edema on extremities.",
+  "A": "Status post mitral valve repair. Atrial fibrillation with controlled ventricular response. Patient recovering well from surgery.",
+  "P": "Continue current medications: Coumadin 4 mg daily, Lasix 4 mg daily, Atenolol 50 mg daily. Encourage patient to remain active. Schedule follow-up in 6 to 9 months."
+}

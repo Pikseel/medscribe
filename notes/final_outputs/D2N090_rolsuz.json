@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N090",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "albert is a 62-year-old male with a past medical history significant for depression, type 2 diabetes, and kidney transplant. He was in the emergency room due to low blood sugar readings and feeling woozy over the weekend. His mother had a hip replacement after a fall, leading to inconsistent diet. He feels better after returning home and has been following his diet closely. His kidney function is good, and he is taking immunotherapy medications diligently. He has been managing his depression through meditation and does not want to start therapy yet. He denies chest pain, shortness of breath, and lightheadedness.",
+  "O": "Vital signs: pulse ox great, blood pressure and heart rate normal. Physical exam: no carotid bruits, slight 2/6 systolic ejection murmur, 1+ edema in lower extremities. Blood sugar: 162 mg/dL, Hemoglobin A1c: 8%",
+  "A": "Hyperglycemia, depression, and stable kidney transplant status. Plan to increase Lantus to 20 units at night, monitor blood sugar levels, order another Hemoglobin A1c in a couple of months. Hold off on medication or therapy for depression, advise to call if needed. Continue regular follow-ups with Dr. Reyes for immunosuppression management.",
+  "P": "Increase Lantus to 20 units at night, monitor blood sugar levels, order another Hemoglobin A1c in a couple of months. Advise to continue meditation for depression, call if needed. Follow-ups with Dr. Reyes for immunosuppression management."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N116",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports having right shoulder pain for a few weeks, which worsens with movement and is tender on the outside. The pain is not constant but is present when moving the arm. It occasionally wakes him at night due to sleeping on the affected side. He has taken Advil and applied ice, which provides some relief. He mentions no numbness in his arm or hands. He has a history of injuring the same shoulder while playing baseball in his youth. He is currently working on several yard projects including an outdoor shower, extending the patio, and installing flower boxes. He has no history of numbness, but does experience foot and ankle soreness from additional yard work. He drinks enough water according to his wife.",
+  "O": "Vitals: Temperature 97.8, Heart rate 62, Respirations 16, Blood pressure 160/84, Oxygen saturation 99%. Physical exam shows limited active and passive range of motion in the right shoulder with tenderness at the greater tuberosity of the humerus. No tenderness at the sternoclavicular or acro-acromioclavicular joints. Hand grip strength is good. Neurovascular exam shows a capillary refill of less than three seconds and intact sensation to touch. Shoulder X-ray shows no fracture.",
+  "A": "The patient's symptoms are most likely due to rotator cuff tendinopathy. An MRI is ordered to rule out other issues. The plan includes referral to physical therapy for 6-8 weeks and continued use of Tylenol. If symptoms do not improve, a steroid injection may be considered.",
+  "P": "Continue using Tylenol. Consider soaking feet in epsom salts. Follow up in 6-8 weeks after physical therapy."
+}

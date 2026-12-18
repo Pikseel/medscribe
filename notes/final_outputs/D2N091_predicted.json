@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N091",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "patient has been traveling and adjusting to new situations; experiencing insomnia; no chest pain, shortness of breath, or other issues; right leg weakness with knee surgery lingering issue; no broken bones recently; taking fosamax and MS medication without issues; no recent MS visit.",
+  "O": "vital signs good; lungs clear; heart sounds good; right lower extremity weakness (4/5), left lower extremity weakness (3/5); reflexes good; arthritic changes in right knee; right knee x-ray shows changes from arthritis but otherwise good; no chest pain, shortness of breath, or other issues.",
+  "A": "osteoporosis with continued fosamax therapy; multiple sclerosis with ongoing neurology follow-up and current medications; right knee arthritic changes.",
+  "P": "order refill of fosamax 1 tab per week, 11 refills; continue current MS medications; schedule follow-up with neurologist; no other specific tests or treatments ordered."
+}

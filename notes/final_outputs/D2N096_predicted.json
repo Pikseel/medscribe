@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N096",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "left shoulder pain for a week, started during gymnastics class, no chest pain, took Tylenol for 2-3 days without relief, pain with any movement of left shoulder, past surgery on left arm",
+  "O": "left shoulder pain, no visible broken bone or fracture on x-ray, pain with movement of left shoulder",
+  "A": "hurt joint, suggest 600 mg ibuprofen three times a day for a week, use ice or heat pad for pain relief, rest left arm for at least three to four weeks, follow up in three weeks if pain persists",
+  "P": "order 600 mg ibuprofen three times a day for a week, use ice or heat pad for pain relief, rest left arm for at least three to four weeks, follow up in three weeks if pain persists, consider another x-ray if pain does not improve, can call for an earlier appointment"
+}

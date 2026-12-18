@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N119",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient is frustrated with her asthma and mentions that she experiences coughing and wheezing frequently. She notes that her asthma flares up when she gets sick, especially after visiting her aunt's house where she suspects the cat is the trigger. She has had multiple visits to urgent care and her primary care doctor in the past six months, often receiving antibiotics or steroids. She uses a blue inhaler (Ventolin) almost daily and finds it helpful, while the other inhaler does not work for her. She has had one hospitalization for asthma at age 8. She does not have seasonal allergies or other issues when going outside. She does not smoke, vape, or use marijuana. She enjoys hiking but needs to be careful due to her symptoms.",
+  "O": "Blood pressure: 128/82 mmHg; Respiratory rate: 16; Oxygen saturation: 99% on room air; Heart: Regular rate and rhythm; Lungs: Diminished lung sounds bilaterally with occasional slight expiratory wheeze; Neck: Supple trachea midline; Carotid bruits: Not appreciated; Hands: Strong bilateral pulses; Clubbing: Not appreciated; Capillary refill: Brisk; Pulmonary function test: Consistent with asthma diagnosis.",
+  "A": "Moderate intermittent asthma; Start on Flovent 100 mcg twice daily; Continue using Ventolin as needed (two puffs every 4-6 hours p.r.n.); Develop an asthma action plan to manage symptoms and triggers; Follow-up in one month or sooner if symptoms worsen.",
+  "P": "Patient will take Flovent 100 mcg twice daily as prescribed; Continue using Ventolin as needed; Develop an asthma action plan; Follow-up in one month or sooner if symptoms worsen."
+}

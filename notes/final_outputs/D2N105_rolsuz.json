@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N105",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient, Diana Scott, 100 years old, presents with a new heart murmur and leg pain. She reports no chest pain or shortness of breath, but has severe leg pain and occasional shortness of breath with exertion. She takes pain pills for leg pain and a pill for dizziness. She has a history of leg swelling for six months, weight loss, and lightheadedness. She had a chest X-ray and has had multiple surgeries. She is taking amlodipine, lisinopril, simvastatin, and levothyroxine. She is concerned about the heart murmur and its implications.",
+  "O": "Constitutional elderly, no acute distress. Cardiovascular: normal S1 and S2, preserved rate and regular rhythm, 4/6 systolic murmur at the right upper sternal border with mild radiation to the carotids. Neurological: gait is normal for age.",
+  "A": "Probably one cardiac murmur. The 4/6 systolic murmur at the upper right sternal border with mild radiation to the carotids is most likely representative of aortic stenosis. Her next problem is PVCs, with frequent PVCs on EKG and an anterior septum infarct pattern. Hypolipidemia is managed by her PCP. Bilateral leg pain over the last month may warrant TAVR evaluation following an echocardiogram. Statin could be indicated. Lightheadedness and dizziness may be related to aortic stenosis, and an echocardiogram will be performed. Follow up in three to four weeks to discuss results and next steps.",
+  "P": "Schedule an echocardiogram for today to assess overall cardiac structure and function. Consider aortic stenosis as a possible diagnosis. Order a heart monitor to assess the burden of PVCs if necessary. Continue current medications including amlodipine, lisinopril, simvastatin, and levothyroxine. Discuss the possibility of stopping the statin with her PCP. Follow up in three to four weeks to discuss results and next steps."
+}

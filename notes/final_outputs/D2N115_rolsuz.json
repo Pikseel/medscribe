@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N115",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "neck pain since car accident a week ago, pain on a scale of 7, located in the back of the neck, worse with movement, relieved slightly by ibuprofen, no constant pain, no recent improvement, no other symptoms like headaches, upper back, shoulder pain, no hearing or visual disturbances, no prior neck injuries, no ER visit, no swelling or bruising, pain on palpation of the neck, pain on flexion and extension, pain on rotation, no pain on lateral bending, x-ray shows no fractures or bony abnormalities, neck pain described as whiplash, no concussion, plan includes anti-inflammatory Motrin 600 mg every 6-8 hours, muscle relaxant Flexeril 10 mg every 12 hours as needed, advise to avoid straining the neck, order MRI to rule out nerve impingement, consider physical therapy or chiropractic care",
+  "O": "neck pain, pain on palpation of the neck, pain on flexion, extension, and rotation, no pain on lateral bending, x-ray shows no fractures or bony abnormalities",
+  "A": "neck strain, whiplash",
+  "P": "prescribed Motrin 600 mg every 6-8 hours, prescribed Flexeril 10 mg every 12 hours as needed, advised to avoid straining the neck, ordered MRI to rule out nerve impingement, considered physical therapy or chiropractic care"
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N123",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "56-year-old male presenting with difficulty swallowing noticed over the last four to five weeks. Describes sensation of something stuck in the throat, sometimes painful. Requires washing down solids occasionally; liquids are fine. Denies fully choking, though has thought about potentially choking. Denies coughing. Denies blood in stool or vomiting. Denies weight loss. Denies chest pain or shortness breath. Reports diabetes management is going great, taking metformin 500 mg twice a day. Checks blood sugars about 80% of the time; numbers are within target range. Denies nausea, vomiting, or diarrhea. Reports blood pressure at home fluctuates but is usually close to or on range.",
+  "O": "Vital signs: Blood pressure 120/50. Physical exam: Neck is fine, no swelling, thyroid feels normal, no masses, no lymph nodes. Throat exam: No masses, no swelling, no redness. No carotid bruit. Lung exam: Clear. Heart exam: Normal, no murmurs. Abdominal exam: Some epigastric tenderness in the right epigastric area, no masses, no significant swelling. Back exam: Normal. Extremity exam: Normal. Neurological exam: Fine.",
+  "A": "Concerned that the patient may have a narrowing in the throat, possibly a stricture of the esophagus.",
+  "P": "Referral to gastroenterology for a scope. Prescribe Prilosec 20 mg once daily. Advise patient to chew foods frequently and well, especially hard foods like steak or meat. Refill for Norvasc. Order repeat hemoglobin A1c, kidney function blood work, and eye referral to ophthalmology for diabetic retinopathy check. Follow-up in about one month."
+}

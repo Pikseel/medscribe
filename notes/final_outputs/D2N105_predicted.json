@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N105",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient is 100 years old and has a new heart murmur. She reports severe leg pain for about a month, shortness of breath with exertion, and occasional lightheadedness. She takes pain pills for leg pain and a pill for dizziness. She denies chest pain, palpitations, and swelling in the legs. She has a history of leg pain, weight loss, and hyperthyroidism. She has had multiple surgeries and her son had a heart attack. She is not a smoker and has no known allergies. She feels tired due to the medications she is taking.",
+  "O": "Constitutional elderly otherwise no acute distress. Cardiovascular: normal S1 and S2, preserved rate and regular rhythm, 4/6 systolic murmur at the right upper sternal border with mild radiation to the carotids. Neurological: gait is normal for age.",
+  "A": "Probably one cardiac murmur. Diana has a 4/6 systolic murmur at the upper right sternal border with mild radiation to the carotids, most likely representative of aortic stenosis. Her next problem is PVCs, with frequent PVCs on EKG and an anterior septum infarct pattern. Hypolipidemia is managed by her PCP. Lightheadedness and dizziness may be related to aortic stenosis and will be assessed with an echocardiogram.",
+  "P": "Schedule an echocardiogram for today to assess overall cardiac structure and function. Consider aortic stenosis and possible TAVR. Evaluate statin use based on leg pain and echocardiogram results. Continue current medications including amlodipine, lisinopril, and levothyroxine. Follow up in three to four weeks to discuss results and next steps."
+}

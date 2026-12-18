@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N123",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "difficulty swallowing over the last four to five weeks, occasional pain, needs to wash down food, no coughing, no blood in stool or vomit, no weight loss, no chest pain or shortness of breath, taking metformin for diabetes, hemoglobin A1c of 7.4, checking blood sugars occasionally, no nausea, vomiting, or diarrhea from metformin, blood pressure around 120/50 in the office, no issues at home, difficulty swallowing more with solids, no changes in swallowing with temperature, no epigastric tenderness on palpation, no masses or swelling, no lymph nodes, no carotid bruit, clear lung and heart exams, no abnormalities on abdominal exam, no neurological deficits, concern for esophageal stricture, referred to gastroenterology for endoscopy, started on prilosec 20 mg daily, advised to chew foods well, no other symptoms, ordered hemoglobin A1c, kidney function, and eye referral to ophthalmology, continue metformin, follow up in one month, low on norvasc, request refill",
+  "O": "neck fine, no swelling, normal thyroid, no masses, no lymph nodes, throat looks okay, no masses or swelling, no redness, no carotid bruit, clear lung and heart exams, epigastric tenderness, no masses or significant swelling, normal back and extremity exams, normal neurological exam",
+  "A": "difficulty swallowing likely due to esophageal stricture, refer to gastroenterology for endoscopy, start on prilosec 20 mg daily, advise frequent chewing of foods, no other symptoms noted",
+  "P": "refer to gastroenterology for endoscopy, start on prilosec 20 mg daily, order hemoglobin A1c, kidney function, and eye referral to ophthalmology, continue metformin, follow up in one month, refill norvasc"
+}

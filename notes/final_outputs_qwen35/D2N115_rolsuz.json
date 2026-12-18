@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N115",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports experiencing neck pain following a car accident approximately one week ago. Describes mechanism as hitting in the back with the neck and head moving forward quickly. Rates pain severity as a 7/10. Notes pain is not constant but occurs when moving the head. Localizes pain to the back of the neck. States pain has stayed the same but worsens with movement. Reports taking ibuprofen which helped slightly, reducing pain to about 5/10. Denies pain radiating to upper back or shoulder. Reports having headaches, noting a couple early on and having had them lately. Denies hearing problems or visual disturbances. Denies swelling or bruising on the neck. History of playing football years ago without neck issues. Denies going to the emergency room after the accident.",
+  "O": "Physical exam reveals positive pain to palpation of the soft tissues of the neck. Positive pain with flexion of the neck. Severe positive pain with extension of the neck. Positive pain with rotation of the head. Positive pain on lateral bending (touching ear to shoulder). X-ray results show no signs of fracture or bony abnormalities.",
+  "A": "Diagnosis of neck strain. Clinician notes the mechanism is commonly referred to as whiplash.",
+  "P": "Prescribe Motrin 600 mg every six to eight hours. Prescribe Flexeril 10 mg every twelve hours as needed. Instruct patient to relax the neck and avoid straining it. Order an MRI to rule out concussion and check for nerve impingement. Refer to physical rehab or a chiropractor pending MRI results."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N107",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "back pain started two hours after raking leaves, felt fine initially, now has tightening in back and pins and needles in right foot. Pain worse when bending over, some relief with hot shower and sitting. Partner reports similar pain when standing, higher pain tolerance than usual. No prior back pain noted.",
+  "O": "low back pain with some pain on flexion and palpation at L5, normal dorsiflexion, equal pulses in all extremities, no tingling in left leg, right leg had tingling. X-ray of low back showed normal results.",
+  "A": "sprained low back, plan includes rest, prescribe meloxicam, physical therapy, stretches and exercises, follow up in two weeks if not improving, consider MRI if still not improving.",
+  "P": "prescribed meloxicam, scheduled physical therapy, instructed to rest, follow up in two weeks, consider MRI if not improving"
+}

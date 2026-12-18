@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N106",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports breathing is not what it used to be, catching breath more than before. Patient notes eyes water frequently, attributing it to allergies. Patient has a dog that gets eye bugs. Patient reports symptoms occur in three situations: near the cat, outside the house, and in the house when the cat is not around. Patient denies rash, nausea, vomiting, lip or throat swelling, and past issues with allergies. Patient states no symptoms right now.",
+  "O": "Physical exam shows patient does not appear in distress. No rash on body. No angioedema. No audible stridor. Lung exam reveals faint expiratory wheezing bilaterally in all lung fields. Vital signs are good; pulse is okay; pulse ox is normal. Chest x-ray is normal. Pulmonary function test is normal.",
+  "A": "Newly diagnosed allergic asthma.",
+  "P": "Continue albuterol inhaler and take it as soon as symptoms start. Prescribe Singulair 10 mg once daily. Proceed with allergy testing starting with skin testing. Schedule follow-up next week to schedule skin testing."
+}

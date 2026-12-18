@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N097",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "i'm doing well . there's been so many events now that we've been able to get vaccinated , i've been able to see my grandkids again , go to more birthday parties , it's been fantastic . i've been going to therapy once a week for the past year . um , mostly virtually , um , but starting to get in-person . virtual was a bit of a struggle , but i feel like being in-person with someone really helps me . yes , i do . i have my husband and , uh , my kids are right down the street from me , so i'm very lucky . they've been doing well . i've been using the cuff , um , once a day , and they seem pretty normal . no . no carotid bruits in your neck . on your heart exam i do notice a slight 2/6 systolic ejection murmur , which we've heard in the past , so i think that's stable . your lungs in- are nice and clear , and you have some trace lower extremity edema bilaterally . you're due for a mammogram .",
+  "O": "blood pressure looks really good , as does your heart rate . on physical examination , i do n't appreciate any carotid bruits in your neck . on your heart exam i do notice a slight 2/6 systolic ejection murmur , which we've heard in the past , so i think that's stable . your lungs in- are nice and clear , and you have some trace lower extremity edema bilaterally . ekg looks perfectly fine .",
+  "A": "depression : doing a really good job with your strategies ; high blood pressure : everything looks fine here now ; annual exam maintenance : due for a mammogram .",
+  "P": "continue on the lisinopril , 20 milligrams a day ; continue to watch your blood pressures ; contact me if they start rising ; schedule a mammogram ; take all your medicine at the same time ; set an alarm to remind you to take your medication ."
+}

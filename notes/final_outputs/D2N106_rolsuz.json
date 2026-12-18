@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N106",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "patient complains of shortness of breath that is not what it used to be. He mentions catching his breath more often and feels it is related to allergies. He denies chest pain, rash, nausea, vomiting, lip or throat swelling. He mentions that his symptoms occur in all three situations: in the house when the cat is not around, outside the house, and when he goes out heavy drinking. He denies any current symptoms. He mentions using a nebulizer and an inhaler in the past.",
+  "O": "vital signs are good, pulse is okay, pulse ox is normal, no signs of distress, no rash, no angioedema, no stridor, faint expiratory wheezing bilaterally in all lung fields, chest x-ray and pulmonary function test are normal.",
+  "A": "newly diagnosed allergic asthma, albuterol inhaler to be taken as soon as symptoms start, singulair 10 mg once daily, allergy testing with skin testing scheduled for next week.",
+  "P": "follow-up appointment next week for allergy testing, discuss further management if necessary."
+}

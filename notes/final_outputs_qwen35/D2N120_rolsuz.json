@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N120",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient presents with chronic back pain lasting a couple of years. Pain started after moving furniture one weekend; no history of fall or accident. Describes pain as sharp and stabbing in the back, radiating down the right leg to the big toe. Reports inability to get comfortable, especially when sitting. Experiences numbness and tingling in the right leg down to the foot. Denies loss of sensation in the genital or rectal area. Denies weakness. Denies loss of control of bladder or bowels. History of physical therapy and temporary relief from strong pain medications; previously mentioned surgery but patient wishes to avoid it. Patient has gained weight over the past years due to difficulty being active. Patient used to like playing golf but has been set back by the pain.",
+  "O": "Vitals reviewed and overall look pretty good. Musculoskeletal back exam: no overlying erythema or ecchymosis. Midline tenderness at L4-L5 disk space. Right-sided lumbar paravertebral tenderness. Pain with lumbar flexion. Supine straight leg test is positive. Neurological exam: decreased sensation to light touch at the right lateral thigh at L4 dermatome. Patellar and Achilles reflexes are symmetrical. MRI results show disk herniation with nerve impingement.",
+  "A": "Chronic lumbar back pain consistent with L4-L5 herniated disk with radiculopathy. Symptoms indicate a disk bulging out and pinching on nerves.",
+  "P": "Recommendation for a spinal injection with a strong inflammatory medication called a cortosteroid into the lumbar spine under fluoroscopy. Will monitor patient response; typically do not perform more than four injections per year. Procedure is relatively quick; patient expected to be out of the office within an hour. Starting the first injection today."
+}

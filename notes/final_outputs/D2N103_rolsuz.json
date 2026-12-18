@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N103",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "pretty good. i'm definitely feeling better, thank goodness. i was having a rough time before surgery, um, but i think i'm overall pretty good now though. no, not really. but, you know, i'm still getting some chest pains sometimes, and my breathing gets shallow. uh, i notice that the atenolol is making me irritable in the beginning, but i guess i've gotten used to it, doesn't seem to bother me as much now. agh, i see. that's good to know. yes. the 50 milligrams every day. um, i do. when do i need to come back and get checked out?",
+  "O": "head and neck no jvd detected. lungs have reduced breath, but auscultation and percussion are clear. rhythm is irregularly irregular. s1 slightly accentuated, no s3. trace peripheral edema on extremities. heart valves are working well. ecg shows atrial fibrillation with a controlled ventricular response, t-wave inversion anteriorly. taking coumadin 4 mg, lasix 4 mg, and atenolol 50 mg daily.",
+  "A": "status post mitral valve repair, atrial fibrillation, mitral regurgitation, history of diabetes, asthma, recurrent chest discomfort with negative cardiac workup for coronary artery disease. recovering well from surgery, atrial fibrillation is well controlled with medication.",
+  "P": "continue current medications, follow up in about six to nine months"
+}

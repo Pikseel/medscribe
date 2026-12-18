@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N098",
+  "condition": "rollu",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a new patient, Mr. Jose James, DOB 9/29/1957. He reports constant pain in his left shoulder and left elbow for about five months, following a fall five months ago while going up icy stairs where he stepped and his feet went out, falling on his left side. He states his shoulder and wrist took the brunt of the fall. He notes the pain is pretty bad at times. He previously hit the gym and lifted weights two days a week but stopped over the past one to two weeks because the pain was not worth it. He denies numbness or tingling. He has tried icing which helped a bit, but has not taken any pain medication.",
+  "O": "Physical exam shows tenderness in the left shoulder and left elbow. No warmth, erythema, or deformity noted. Positive Hawkins-Kennedy and Neer's test. Normal proximal and distal upper extremity strength. Intact median, radial, and ulnar sensation. Abduction to 90 degrees. Normal empty can test.",
+  "A": "Impingement syndrome of the left shoulder. The doctor notes the wrist pain is likely secondary to the shoulder issue due to the fall mechanism.",
+  "P": "Referral ordered for physical therapy with Dr. Martha Rivera for two sessions per week. Patient advised to continue icing, especially the shoulder, and to rest as much as possible. Patient agreed to start with physical therapy and will return if symptoms worsen or do not improve. Cortisone injection is a potential next step if therapy does not improve pain."
+}

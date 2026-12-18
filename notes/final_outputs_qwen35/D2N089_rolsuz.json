@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N089",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "52-year-old female with past medical history of rheumatoid arthritis, atrial fibrillation, and reflux presenting for annual exam. Reports walking, exercising, and doing yoga which has helped with arthritis; no joint pain, stiffness, or flare-ups in the last year. Reports still having palpitations, with the last episode about a week ago; notes they flare up when stressed despite trying meditation and running with her dog. Reports reflux has improved after cutting out soda and taking medication; no flare-ups in over five months. Denies chest pain, shortness of breath, nausea, or vomiting. Reports nasal congestion due to allergies.",
+  "O": "Vital signs: Heart rate is controlled. Physical exam: Heart shows a slight 2/6 systolic ejection murmur (heard in the past), regular rate and rhythm; lungs are clear. Right elbow shows edema and erythema with pain to palpation. No lower extremity edema. Event monitor results show patient is in and out of atrial fibrillation with conversion pauses. Autoimmune panel shows rheumatoid arthritis is well controlled.",
+  "A": "Rheumatoid arthritis is stable and well controlled on current therapy. Atrial fibrillation is uncontrolled (patient in and out of A-fib). Gastroesophageal reflux is well controlled.",
+  "P": "Continue methotrexate 2.5 mg once weekly; patient requested refill. Order referral to cardiology for cardiac ablation for atrial fibrillation. Continue protonix 40 mg daily for reflux. Continue dietary modifications avoiding coffee and spicy foods."
+}

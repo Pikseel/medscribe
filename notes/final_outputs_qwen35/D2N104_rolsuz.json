@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N104",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is in office for ongoing management of psoriatic arthritis. Patient reports feeling good. Patient is currently on one prednisone dose, which seems sufficient. Patient took an extra prednisone dose occasionally (maybe once a week) due to extra pain in feet, noting that pain tends to hurt more on days off when moving around a lot. Patient reports methotrexate helped with joint pain. Patient skipped methotrexate for one week prior to receiving the first COVID shot due to concerns about reduced vaccine efficacy, felt horrible until taking it again a week later. Patient called the hotline regarding the second dose and was advised to take it. Patient presents with bruises appearing when bumping themselves, does not know where they are coming from, and notes they do not feel pain when they happen.",
+  "O": "Physical exam shows ridges in nails. Patient has range of motion in toes. Patient reports pain in joints and feet joints. Patient reports pain when bending the knee.",
+  "A": "Patient is moving along with treatment nicely for psoriatic arthritis. Bruising is likely from prednisone.",
+  "P": "Discontinue prednisone. Continue methotrexate. Patient instructed to stop by the front desk to make an appointment for blood work. Follow-up scheduled in three months."
+}

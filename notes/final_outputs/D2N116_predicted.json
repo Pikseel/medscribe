@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N116",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "left or right shoulder pain for a few weeks, soreness all over after work in the backyard, pain on the outside of the shoulder, no pain at rest, pain with movement, pain at night when sleeping on the side, no numbness, no restriction in arm movement, pain relieved by Advil and icing, multiple projects including outdoor shower, patio extension, flower boxes, stone laying, no previous shoulder pain in the rotator cuff, no numbness in arm or hands, feet and ankles sore from yard work, no injury to feet, no specific injury to ankles, wife thinks not drinking enough water, no epsom salt use for feet",
+  "O": "right shoulder pain, no pain at rest, pain with movement, pain at night when sleeping on the side, no restriction in arm movement, tenderness at the great tuberosity of the humerus, no tenderness at the sternoclavicular or acro-acromioclavicular joints, good hand grip, capillary refill less than three seconds, sensation to touch intact, no fracture on shoulder x-ray, no fever, temperature 97.8, heart rate 62, respirations 16, blood pressure 160/84, oxygen saturation 99%",
+  "A": "rotator cuff tendinopathy, ordered MRI to rule out other issues, referred to physical therapy for 6-8 weeks, consider steroid injection if symptoms do not improve, no specific ankle or foot issues, no specific injury to ankles, no specific injury to feet, no specific diagnosis for foot soreness, no specific treatment for foot soreness",
+  "P": "continue Tylenol, start physical therapy, consider steroid injection if symptoms do not improve, try soaking feet in epsom salts"
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N109",
+  "condition": "predicted",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "36-year-old female complaining of left ankle pain. History of slipping on snow and ice two days ago, causing the left ankle to turn underneath her and fall. Patient fell and was able to get up but experienced soreness, significant swelling, and pain making it hard to walk. Patient reports taking ibuprofen, ice, and elevation with 'a little bit' of help. Pain is mostly on the outside of the ankle; no pain in the calf, lower leg, or knee. No bleeding. History of diabetes and high blood pressure. Blood sugars have been stable. Checking sugars regularly. Hemoglobin A1c was 6.8 last time checked. Due for an eye exam in the next couple of weeks; patient has an appointment. Taking Norvasc for blood pressure; patient needs a refill.",
+  "O": "Vitals: Blood pressure 120/70. Physical Exam: Neck exam fine, no bruits. Lungs clear. Heart exam normal with a 2/6 systolic ejection murmur (unchanged from past). Abdomen exam good. Left ankle exam: Tenderness over the lateral malleolus and tenderness over the fifth metatarsal. Swelling and redness present. Pain with valgus stress of the ankle. Otherwise normal sensation and normal pulses.",
+  "A": "Suspected ankle sprain. Concern for possible fracture due to tenderness over the fifth metatarsal.",
+  "P": "Order X-ray of the left ankle. Apply an air splint. Provide crutches. Instruct patient to avoid weightbearing until X-ray results are back. Prescribe Naprosyn 500 mg twice a day for pain control. Keep ankle elevated and apply ice. If X-ray shows fracture, call back and refer to orthopedics. If no fracture, remove splint and allow partial weightbearing. Continue Metformin for diabetes. Order Hemoglobin A1c today. Check baseline labs. Refill Norvasc for high blood pressure. Continue monitoring blood pressure and call if issues arise. Maintain scheduled eye appointment."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N126",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "The patient injured her right knee while skiing and had to be taken down by the ski patrol. She reports pain on the outside of her knee, difficulty bearing weight, and inability to fully straighten her knee. The pain is worse when she tries to straighten it completely. She does not have numbness or tingling in her toes and can feel them. She is a mother of twins and is currently hobbled around the house with her husband working away from home. She took ibuprofen for pain, which provided some relief. She is concerned about returning to running.",
+  "O": "Heart exam: regular rate and rhythm, no murmur. Lung exam: clear to auscultation. Right knee: edema and effusion, pain to palpation, decreased flexion and extension, positive lachman sign, palpable dorsalis pedis and posterior tibial pulse, no leg edema in the ankle. X-ray of the right knee showed no bony abnormality.",
+  "A": "The patient likely has a ruptured ACL given the pain on the lateral aspect of the knee and the positive lachman sign. An MRI is ordered to confirm the diagnosis. The patient is advised to continue using ibuprofen for pain and to wear a knee brace. An MRI is planned for the next few days to discuss further treatment options.",
+  "P": "Order MRI of the right knee. Prescribe ibuprofen 600-800 mg every 8 hours as needed. Advise to wear a knee brace. Schedule follow-up in a few days for discussion of further treatment options."
+}

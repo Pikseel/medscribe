@@ -133,3 +133,12 @@ resumable: existing notes are skipped. `eval_final.py` reports ROUGE-1/2/L again
 the structural measures of `compare_notes.py`, and paired bootstrap 95% CIs over dialogues
 (2,000 resamples, seed 0) for each model. The six exploratory notes can be scored with
 `--notes-dir notes/outputs --dialogues-dir notes/data`.
+
+### Results (240 notes)
+
+`results/kisi3_final_notes.md` (ROUGE + structural + paired bootstrap) and
+`results/kisi3_final_bertscore.md` (bert-base-uncased). Headline: labels do not improve the note on
+the test set. With Qwen2.5-7B, R-1 is 0.427 with gold labels vs 0.460 without (Δ −0.033, 95% CI
+[−0.053, −0.014]); with Qwen3.5-9B it is 0.530 vs 0.525 (Δ +0.005, CI [−0.007, +0.016]). No structural
+difference is significant. The classifier labels agree with gold on 39/40 dialogues; only D2N114 (gold
+tags swapped) differs. Details, examples and limitations: `notes/final_findings.md`.

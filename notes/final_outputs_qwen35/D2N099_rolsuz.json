@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N099",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient Randy Gutierrez, DOB 8/10/2020, reports feeling sick for one day (last night). Symptoms include stuffiness, clear mucous, cough, and a low-grade fever. Patient notes the child is irritable. Appetite was poor last night and did not eat breakfast this morning. Energy is low; the child wants to take naps. No sore throat or ear pulling reported. No other family members exposed to illness. Medications tried: none.",
+  "O": "Physical exam: Ears look okay. No specific vital signs or other exam findings explicitly stated in the transcript.",
+  "A": "Clinical impression is viral infection. Cradle cap has gotten worse.",
+  "P": "Plan: Keep up with fluids and rest. Monitor for a barking cough; if it develops, administer half a teaspoon of the sister's medicine for five days. For regular cough, use Zarbee's (dose for kids under one year). For cradle cap, use regular strength Head & Shoulders, Selsun Blue, or Nizoral AD shampoo twice per week with a soft brush and baby oil to remove scales, avoiding eyes. Follow up in one week if nothing gets worse or if it worsens."
+}

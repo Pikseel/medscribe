@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N121",
+  "condition": "predicted",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports right knee pain starting about five days ago while water skiing on Lake Martin. Patient twisted the knee upon landing a jump. Patient denies hearing or feeling a 'pop' at the time of injury, stating it felt like something stretched and then swelled. Patient was able to exit the water but found squatting or bending very sore. Patient denies prior injuries to this knee. Patient reports taking Aleve twice a day and applying a cold pack, which has helped a fair amount but the knee is still pretty sore. Patient reports no numbing or tingling in the foot. Patient reports taking blood pressure medication daily with home readings around 125/80. Patient denies side effects from lisinopril.",
+  "O": "Vital signs: Blood pressure 120/77 in the office. Physical Exam: Neck exam shows no lymphadenopathy. Heart exam shows regular rate and rhythm with no murmur. Lung exam is clear to auscultation bilaterally. Right knee exam shows ecchymosis, edema, and effusion. Pain to palpation of the right medial knee. Decreased range of motion. Negative varus and valgus tests. Negative Lachman sign. Palpable dorsalis pedis and posterior tibial pulses. No lower extremity edema elsewhere.",
+  "A": "Right knee medial collateral ligament strain. Hypertension.",
+  "P": "Order X-ray of the right knee. Refer to physical therapy. Prescribe meloxicam 15 mg once daily. Instruct patient to rest the knee until X-ray results are available. Continue lisinopril 20 mg daily. Order lipid panel. Administer tetanus shot."
+}

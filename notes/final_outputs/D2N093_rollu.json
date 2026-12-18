@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N093",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Lawrence, a 62-year-old male, presents with complaints of shortness of breath, swelling in his legs, and lethargy. He has a history of type I diabetes, congestive heart failure, depression, and reflux. He has been experiencing shortness of breath for about 10 days, with swelling in his legs and discomfort when waking up in the morning. He has not experienced acute shortness of breath at night. His diabetes is managed with an insulin pump, and he has not noticed a spike in blood sugars. He has been consuming chocolate bars frequently. He is managing his depression with natural solutions and stretching, but is considering medication. He has made lifestyle modifications to reduce caffeine and alcohol intake. He denies chest pain, fever, chills, cough, and belly pain.",
+  "O": "Vital signs are good. Pulse oximetry is good. Jugular venous distension and carotid bruits are not appreciated. A slight 3/6 systolic ejection murmur is heard on heart exam. Crackles are heard bilaterally at the bases on lung exam. 1+ pitting edema is noted in the lower extremities. Chest x-ray shows no evidence of airspace disease. Labs show no elevated white blood cell count.",
+  "A": "Acute heart failure exacerbation. Plan includes starting Lasix 40 mg daily, daily weighing, and calling the doctor if weight is not going down or if shortness of breath at rest occurs. Order a hemoglobin A1c in a month and follow up with endocrinologist. Refer to psychiatry for talk therapy. Continue omeprazole 20 mg daily for reflux.",
+  "P": "Call the doctor if having problems with breathing. Finalize the notes."
+}

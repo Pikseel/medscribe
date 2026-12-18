@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N126",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient injured right knee while skiing in Vermont last weekend after catching a ski and falling, describing a 'pop' sound. Patient was unable to bear weight and had to be taken down by ski patrol. Pain is located on the outside of the knee. Patient reports the knee feels like it will buckle. Patient could bend the knee immediately after injury but not really now. Patient can somewhat straighten the knee but it really hurts when trying to straighten all the way. Patient denies numbing or tingling in toes. Patient states she can feel her toes. Patient is an active mother of two four-year-old twins. Patient is currently hobbling around on crutches. Patient is otherwise generally healthy with no high blood pressure or diabetes. Patient takes ibuprofen for pain, which is somewhat helping.",
+  "O": "Heart sounds in a nice regular rate and rhythm with no murmur. Lungs are clear to auscultation. Right knee examination reveals edema and effusion. Pain to palpation of the right lateral knee. Decreased flexion and extension. Positive Lachman sign. Palpable dorsalis pedis and posterior tibial pulses. No leg edema in the ankle. X-ray of the right knee showed no bony abnormality.",
+  "A": "Concern for ruptured ACL (anterior cruciate ligament). Concern for damage to other structures given pain on the lateral aspect of the knee.",
+  "P": "Continue with ibuprofen 600 to 800 mg every eight hours as needed. Place patient in a brace for knee support. Order a knee MRI to be done in the next couple of days to confirm diagnosis and evaluate for other structural damage. Follow up after MRI to discuss treatment plan."
+}

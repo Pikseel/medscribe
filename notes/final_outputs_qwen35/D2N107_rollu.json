@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N107",
+  "condition": "rollu",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports feeling fine while raking leaves in the yard yesterday, but about two hours later, back started tightening up and started getting pins and needles in the right foot. Patient had similar back pain once about three years ago which went away after a day. Patient tried icing and two Advil tablets with no help. Patient notes pain feels a little better when sitting. Patient states they normally do not do any physical activity. Patient's partner reports pain when the patient stands up. Patient's partner notes that previously when he thought about raking leaves but did not actually rake, his back did not hurt as much, but this time it really hurts. Patient denies prior pain with the back.",
+  "O": "Physical exam shows pain when bending over (flexion). No pain on extension. Pain to palpation right around L5. Dorsiflexion is normal. Pulses are equal in all extremities. Tingling sensation in the right leg.",
+  "A": "Doctor states back pain sounds like a sprained low back.",
+  "P": "Prescribe meloxicam. Prescribe physical therapy including stretches and exercises. Patient to send a message if not improving in two weeks. If still not improving, consider an MRI."
+}

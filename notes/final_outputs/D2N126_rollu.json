@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N126",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "The patient injured her right knee while skiing and had to be taken down by the ski patrol. The knee pops and hurts on the outside, feels like it won't hold her weight, and she cannot fully straighten it without pain. She has no numbness or tingling in her toes and can feel them. She is a mother of twins and is currently chasing her children. She had an X-ray that showed no bony abnormalities. She takes ibuprofen for pain, which helps somewhat. She is concerned about returning to running.",
+  "O": "Heart exam: regular rate and rhythm, no murmur. Lung exam: clear to auscultation. Right knee: edema and effusion, pain to palpation on the lateral aspect, decreased flexion and extension, positive lachman sign, palpable dorsalis pedis and posterior tibial pulse, no leg edema in the ankle. X-ray of the right knee showed no bony abnormality.",
+  "A": "The patient likely has a ruptured ACL given the pain on the lateral aspect of the knee and the positive lachman sign. An MRI is ordered to confirm the diagnosis. The patient is currently managing pain with ibuprofen.",
+  "P": "Order a knee MRI to confirm the diagnosis. Prescribe ibuprofen 600-800 mg every 8 hours as needed for pain. Place the patient in a knee brace for support. Schedule follow-up in a few days to discuss further treatment options."
+}

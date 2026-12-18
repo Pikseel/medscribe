@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N109",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient presented with left ankle pain after slipping and twisting it two days ago. Pain is localized to the outer side of the ankle, with swelling and difficulty walking. Patient reports using ibuprofen, ice, and elevation for pain relief, with limited improvement. Patient has a history of diabetes and high blood pressure, currently stable on metformin and Norvasc. Patient is due for an eye exam in the next couple of weeks.",
+  "O": "Left ankle shows tenderness over the lateral malleolus and the fifth metatarsal. Swelling and redness present. Tenderness with valgus stress. Neck, lung, and heart exams are normal. Two over six systolic ejection murmur noted. Normal sensation and pulses. Blood pressure is 120/70. No bruits heard.",
+  "A": "Ankle sprain suspected with possible fracture. X-ray ordered for confirmation. Air splint applied, crutches given. Naprosyn prescribed for pain control. Follow-up based on x-ray results. Eye exam scheduled. Continue metformin and Norvasc. Hemoglobin A1c and baseline labs ordered. Monitor blood pressure and contact if changes occur.",
+  "P": "Patient to avoid weight-bearing on the ankle. Elevate and apply ice. Follow-up based on x-ray results. Eye exam scheduled. Continue metformin and Norvasc. Hemoglobin A1c and baseline labs ordered. Monitor blood pressure and contact if changes occur. Call if issues arise."
+}

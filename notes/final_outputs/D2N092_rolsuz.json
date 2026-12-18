@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N092",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "arm pain in distal radius after hitting net while playing tennis, swelling, pain with movement, especially thumb and wrist, no numbness, past medical history of allergies treated with flonase, past surgery of stabbing trauma while using a rake",
+  "O": "distal radius pain, swelling, tenderness on palpation, pain with thumb stress and flexion, no fractures seen on x-ray, pain with thumb flexion and thumb motion",
+  "A": "strain and contusion to the muscle in the distal radius, no fracture",
+  "P": "use ice for pain and swelling, take motrin 800 mg three times a day with food, follow up in one week if symptoms persist"
+}

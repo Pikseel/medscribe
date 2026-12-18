@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N098",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a new patient, Mr. Jose James, DOB 9/29/1957. He reports constant pain in his left shoulder and left elbow for about five months, which started after falling five months ago while going up icy stairs. He describes the pain as hurting all the time and pretty bad at times. He notes that lifting weights makes the pain worse and he has not been able to lift more than 15 or 20 pounds. He stopped hitting the gym for the past one to two weeks due to the pain but continues to walk about 30 minutes almost every day. He denies numbness or tingling.",
+  "O": "Physical exam shows tenderness in the left shoulder and left elbow. No warmth, erythema, or deformity noted. Positive Hawkins-Kennedy and Neer's test. Normal proximal and distal upper extremity strength. Intact median, radial, and ulnar sensation. Abduction to 90 degrees. Normal empty can test.",
+  "A": "Impingement syndrome of the left shoulder.",
+  "P": "Referral ordered for physical therapy with Dr. Martha Rivera for two sessions per week. Patient advised to continue icing, especially the shoulder, and to rest as much as possible. Patient instructed to call or email if symptoms worsen or do not improve with therapy. Patient agreed to start with physical therapy and is not opposed to a cortisone injection if therapy does not improve pain."
+}

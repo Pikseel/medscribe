@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N125",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "54-year-old male presenting for evaluation of facial pain. Patient reports stabbing, shooting pain in the right face, specifically the right cheek bone area, lasting for about two to three months with a slow onset. Pain is described as excruciating, like being stabbed with an ice pick, lasting from a few minutes to about an hour. Pain is triggered by certain temperatures (cold) and sensory stimuli outside the wind. Patient denies sensory loss (numbness or tingling) noticed by themselves. Patient denies facial weakness on the right side, noting smiles are equal on both sides and vision is unchanged. Patient denies history of migraines or conditions like multiple sclerosis or brain tumors. Patient reports occasional headaches unrelated to current pain, managed with Tylenol. Patient tried ibuprofen, Motrin, and Tiger Balm with no relief. Pain severity rated as 10/10 when it comes on.",
+  "O": "Physical exam: Patient follows finger in both directions. Facial symmetry is symmetric. Patient hears sound next to the ear on both sides. Cotton swab test: Patient reports feeling a little bit numb on the right side of the face compared to the left. Needle test: Patient feels sharp sensation on the left side and dull sensation on the right side. MRI review: Small blood vessel abutting and perhaps pinching the trigeminal nerve.",
+  "A": "Trigeminal neuralgia due to compression of the trigeminal nerve by a small blood vessel.",
+  "P": "Prescribe Tegretol. Discuss potential side effects including memory loss, tingling, imbalance, and skin reactions. Genetic testing may be considered for safety regarding skin reactions. Follow-up in one month to assess response to medication. If pain continues, discuss surgical options to decompress the nerve."
+}

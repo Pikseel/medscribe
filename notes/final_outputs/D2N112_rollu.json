@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N112",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "back pain for a while, worse with sitting and standing, radiating down the left leg, described as an electrical toothache, rated 6/10 currently, 13/10 at its worst, made better by lying down, worse with coughing and sneezing, back and leg weakness, foot dragging, using a cane, no improvement from previous treatments, MRI shows disk herniation at L4-L5 with nerve root impingement.",
+  "O": "Vitals good, no bony abnormalities, no redness or bruising, positive for pain to palpation at L4 vertebrae, positive for pain with flexion and extension of back, four out of five strength in left leg, five out of five in right leg, brisk reflexes, motor and sensory intact in both lower extremities, MRI shows disk herniation at L4-L5 with nerve root impingement.",
+  "A": "Acute disk herniation at L4-L5 with nerve root impingement causing back and leg pain, pain relieved by lying down, worse with coughing and sneezing, back and leg weakness, foot dragging, using a cane, no improvement from previous treatments, MRI shows disk herniation at L4-L5 with nerve root impingement.",
+  "P": "Recommend epidural steroid injection for anti-inflammatory medication at the spot of inflammation, refer to physical therapy, see the doctor again in about a month."
+}

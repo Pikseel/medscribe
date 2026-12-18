@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N095",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Cheryl is a 34-year-old female with a past medical history significant for hypertension. She presents with back pain. The pain started six days ago while walking and felt like a spasm. She has been taking ibuprofen and applying heat. She has been lifting more, approximately three times a week. The pain is in the lower back, equally on both sides, without numbness, tingling, or weakness in the lower extremities. She has a little bit of nasal congestion due to seasonal allergies. Her blood pressure readings at home have been good, and she is taking lisinopril.",
+  "O": "Blood pressure is well-controlled. Heart exam reveals a slight two out of six systolic ejection murmur, stable. Back exam shows pain to palpation on the right lateral aspect of the lumbar spine, pain with flexion and extension, and a negative straight leg raise. X-ray of the lumbar spine shows good bony alignment with no obvious fracture. Labs show no elevated white blood cell count or signs of infection.",
+  "A": "Lumbar strain diagnosed. Prescribed meloxicam 15 mg once daily. Advised to ice the area and apply heat. Referral to physical therapy for strengthening exercises. High blood pressure is well-controlled. Continue lisinopril 10 mg daily. Check blood pressure readings. Need for lisinopril refill.",
+  "P": "Prescribed meloxicam 15 mg once daily. Ordered lisinopril 10 mg po daily. Nurse will check Cheryl out soon. Follow-up with blood pressure readings and physical therapy."
+}

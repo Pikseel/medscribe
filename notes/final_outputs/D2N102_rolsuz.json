@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N102",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports passing two small stones last week, bright red urine for six weeks, and constant urge to urinate with severe pain. Denies flank pain now. Reports drinking Mountain Dew instead of water. History of hematuria and kidney stones.",
+  "O": "Urine dipstick negative for leukocytes, nitrates, protein, ketone, bilirubin, and glucose. Urine color yellow and clear, urobilinogen 0.2, pH 5.5, specific gravity 1.020, trace amount of blood. Renal ultrasound shows right kidney 10 cm x 5 cm, left kidney 10.8 cm x 5 cm, 6 mm left renal stone non-obstructing. Pre-void 533 mL, post-void 0 mL. No stones, masses, or hydronephrosis.",
+  "A": "Kidney stones likely caused hematuria; one non-obstructing left kidney stone; no surgical intervention recommended; dehydration and certain foods increase stone formation risk; patient advised to drink 125 oz of water daily, avoid sugary drinks, and reduce sodium and animal protein intake.",
+  "P": "Patient to drink 125 oz of water daily, avoid sugary drinks, and reduce sodium and animal protein intake. Handout provided with dietary recommendations. Follow-up in one year unless issues arise; contact office for severe pain or bright red blood in urine; go to ER if severe pain or bright red blood in urine."
+}

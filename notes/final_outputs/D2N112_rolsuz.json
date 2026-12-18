@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N112",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient has had back pain for a while, with symptoms worsening in cold weather. Pain is located in the lower back and radiates down the left leg, described as an electrical toothache. Pain is rated 6/10 currently, but can be 13/10. Sitting or lying down makes the pain better. Standing, walking, coughing, and sneezing make it worse. Numbness or tingling not mentioned. Back pain and leg pain have been present for about a month. Weakness in both legs noted. Chief complaint is back and leg pain radiating to the big toe.",
+  "O": "Vitals are good. No bony abnormalities, no redness or bruising on back. Positive for pain to palpation at L4 vertebrae. Positive for pain with flexion and extension of the back. Four out of five strength in the left leg, five out of five on the right. Reflexes are brisk and motor and sensory are intact in both lower extremities. MRI shows disk herniation at L4-L5 with nerve root impingement.",
+  "A": "Acute disk herniation at L4-L5 with nerve root impingement causing back and leg pain. Treatment plan includes an epidural steroid injection followed by physical therapy and a follow-up visit in about a month.",
+  "P": "Recommend an epidural steroid injection today. Refer to physical therapy. Follow up in about a month."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N110",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "sore on right foot not healing for two to three weeks, no trauma, neuropathy, used band-aid, took antibiotics, no pain, no other symptoms, wound sticks to sock, upset about shoes, HbA1c slightly over 8, comfortable shoes, good stability, no bony exposure, no erythema or cellulitis, no fluid collection, no odor, no evidence of osteomyelitis, no palpable pulses in foot, ABI to assess blood supply, debridement, collagenase ointment, dry sterile dressing, wear surgical shoe, no further antibiotics, follow-up in two weeks, consider referral to vascular specialist if ABI indicates poor blood supply, improve diabetes control, consider diabetic consult",
+  "O": "temperature 98.1, heart rate 72, respirations 16, blood pressure 140/65, one by two inch circular wound on dorsal aspect of lateral right foot, yellow slough present, minimal granulation tissue, no surrounding erythema or cellulitis, no fluid collection, no necrosis, no bony exposure, palpable bilateral femoral and popliteal pulses, no palpable dorsalis pedis or posterior tibial pulses, Doppler signs present, right foot X-ray shows no evidence of osteomyelitis",
+  "A": "diabetic foot ulcer, order ABI, perform debridement, prescribe collagenase ointment, apply once daily, cover with dry sterile dressing, wear surgical shoe, no further antibiotics, follow-up in two weeks, consider referral to vascular specialist, improve diabetes control, consider diabetic consult",
+  "P": "order ABI, perform debridement, prescribe collagenase ointment, apply once daily, cover with dry sterile dressing, wear surgical shoe, no further antibiotics, follow-up in two weeks, consider referral to vascular specialist if ABI indicates poor blood supply, improve diabetes control, consider diabetic consult"
+}

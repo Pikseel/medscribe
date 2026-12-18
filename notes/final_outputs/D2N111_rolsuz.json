@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N111",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "I went to the trampoline park and heard a snap and instant pain on the right knee. The pain is located on the lateral aspect. Tylenol did not help. I have not used ice or heat. The pain started a week ago. I have hypertension and take 20 mg of lisinopril most days. I have diabetes and check my blood sugar most days. My diet is decent but could be better. I do not count calories or macronutrients. I do not follow a specific diet like keto. My blood pressure is 180/80. I have a slight limp and experience pain with movement. There is ecchymosis and edema on the lateral aspect of the right knee. I have a decent range of motion.",
+  "O": "Blood pressure: 180/80. Heart rate and rhythm regular, no murmurs. Lungs clear bilaterally. Right knee shows ecchymosis and edema on the lateral aspect. Range of motion is decent. Gait shows a slight limp. X-ray of the right knee shows no evidence of fracture or bony abnormality.",
+  "A": "Lateral ligament strain in the right knee. Hypertension with blood pressure of 180/80. Diabetes with poor control indicated by high blood pressure and need for better monitoring. Plan to order an echocardiogram for hypertension and an A1C and lipid panel for diabetes.",
+  "P": "Prescribed meloxicam 15 mg daily for pain and swelling. Refer to physical therapy for strengthening. Order an x-ray of the right knee. Continue lisinopril 20 mg for hypertension. Order an echocardiogram. Order an A1C and lipid panel for diabetes. Follow up in one week."
+}

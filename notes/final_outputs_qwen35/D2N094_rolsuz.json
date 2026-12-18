@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N094",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a 42-year-old female presenting with right index finger pain sustained while skiing on double black diamonds last Saturday. She lost control and flipped, jamming her index finger on an unknown object. Pain has persisted for about five days. She took ibuprofen which did not seem to help. She has not iced the injury or used a splint. Pain is rated 7 out of 10. She denies other injuries from the skiing trip. She reports a history of chronic constipation managed with Miralax, which seems to help. She had an appendectomy at age seven.",
+  "O": "Right hand x-ray shows all joints and bones in the right places with no fractures. Physical exam reveals pain on push, pull, and squeeze of the distal interphalangeal (DIP) joint of the right index finger.",
+  "A": "Sprain of the distal interphalangeal (DIP) joint of the right index finger.",
+  "P": "Patient will be fitted with a splint for the right finger. Prescribed Mobic 15 mg once daily (14 tablets). Follow-up appointment in two weeks to assess healing and determine need for hand therapy."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N123",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "difficulty swallowing over the last four to five weeks, occasional pain, needs to push down solids, no coughing, no blood in stools or vomit, no weight loss, no chest pain or shortness of breath, taking metformin for diabetes, hemoglobin A1c of 7.4, checking blood sugars occasionally, no nausea, vomiting, or diarrhea from metformin, blood pressure around 120/50 in the office, no issues at home, no eye examination in the past",
+  "O": "neck is fine, no swelling, normal thyroid, no masses in the neck, no lymph nodes, throat looks okay, no masses or swelling, no redness, no carotid bruit, clear lung exam, normal heart exam, no murmurs, normal abdominal exam, epigastric tenderness, no masses or significant swelling, normal back exam, normal extremity exam, normal neurological exam",
+  "A": "difficulty swallowing may be due to esophageal stricture, referral to gastroenterology for endoscopy, start on prilosec 20 mg daily, chew foods well, especially hard foods, follow up if symptoms worsen or if stuck food occurs, order hemoglobin A1c, check kidney function, refer to ophthalmology for diabetic retinopathy, follow up in one month",
+  "P": "start on prilosec 20 mg daily, refer to gastroenterology, follow up if symptoms worsen or if stuck food occurs, order hemoglobin A1c, check kidney function, refer to ophthalmology for diabetic retinopathy, follow up in one month, refill norvasc"
+}

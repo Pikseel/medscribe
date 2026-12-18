@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N114",
+  "condition": "rollu",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports having headaches since teenage years, more frequent and severe recently. Headaches are mostly on the right side, pulsating, and worsen with exercise. Ringing in the ears and occasional blurred vision on the side of the vision. No numbness or tingling in hands, feet, or face. Patient uses Asics shoes for running.",
+  "O": "Vitals and blood pressure are within normal range. Heart exam shows normal sinus rhythm with no murmurs, rubs, or gallops. Funduscopic exam shows papilledema. Cranial nerves one through twelve are intact, including normal cranial reflexes. Gait is normal.",
+  "A": "Headaches are concerning for idiopathic intracranial hypertension. Additional tests include MRI, lumbar puncture, and referral to a neuro-ophthalmologist for a complete eye exam.",
+  "P": "MRI will be scheduled after preapproval from insurance. Lumbar puncture and referral to a neuro-ophthalmologist will be arranged. Medications may be tried to decrease intracranial pressure and reduce headaches during exercise. Follow-up with the neuro-ophthalmologist and further evaluation based on MRI results."
+}

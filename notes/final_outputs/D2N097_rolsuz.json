@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N097",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "i'm doing well . there's been so many events now that we've been able to get vaccinated , i've been able to see my grandkids again , go to more birthday parties , it's been fantastic . i've been going to therapy once a week for the past year . um , mostly virtually , um , but starting to get in-person . virtual was a bit of a struggle , but i feel like being in-person with someone really helps me . yes , i do . i have my husband and , uh , my kids are right down the street from me , so i'm very lucky . no . no carotid bruits in the neck . a slight 2/6 systolic ejection murmur in the heart . lungs are nice and clear . trace lower extremity edema bilaterally . no chest pain , shortness of breath , abdominal pain , nausea or vomiting .",
+  "O": "blood pressure looks really good , heart rate is good , no carotid bruits in the neck , slight 2/6 systolic ejection murmur in the heart , lungs are nice and clear , trace lower extremity edema bilaterally , ekg is perfectly fine .",
+  "A": "depression : doing well with strategies , no need for medication at this time ; high blood pressure : everything looks fine , continue lisinopril 20 mg daily , watch blood pressures ; annual exam : due for mammogram .",
+  "P": "continue therapy once a week , continue lisinopril 20 mg daily , watch blood pressures , contact if they start rising , schedule mammogram , take all medicine at the same time , set an alarm to remind ."
+}

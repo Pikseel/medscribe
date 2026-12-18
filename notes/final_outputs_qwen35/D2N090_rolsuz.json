@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N090",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a 62-year-old male with a past medical history of depression, type 2 diabetes, and kidney transplant, presenting for emergency room follow-up. Patient reports not staying on top of blood sugar readings and feeling woozy over the weekend. Patient was not admitted to the hospital. Patient attributes elevated blood sugar to poor diet monitoring due to family member's recent hospitalization and subsequent cafeteria/fast food meals. Patient reports feeling better after returning home. Patient states diet has been fine during the week but not as consistent on weekends. Patient denies chest pain, shortness of breath, lightheadedness, or dizziness. Patient reports taking immunotherapy meds for kidney transplant and following doctor's orders. Patient reports depression has been tough for about a year and a half but manageable with relaxation time in the afternoon. Patient prefers to continue meditation rather than pursue therapy or medication for depression.",
+  "O": "Physical exam shows patient not in distress. No carotid bruits heard. Heart exam reveals a slight 2/6 systolic ejection murmur (previously noted). Lungs are clear. 1+ edema in lower extremities. Vital signs (pulse ox, blood pressure, heart rate) are normal. Point-of-care glucose is 162 mg/dL (patient had not eaten prior to visit). Hemoglobin A1c is approximately 8.",
+  "A": "1. Hyperglycemia (Hemoglobin A1c ~8). 2. Depression (managed with meditation, no current need for therapy/meds). 3. Kidney transplant (stable kidney function).",
+  "P": "Increase Lantus to 20 units at night. Continue monitoring blood sugar. Order Hemoglobin A1c in a couple of months. Continue current depression management strategies (meditation) without medication or therapy; patient to call if needed. Refer to Dr. Reyes for management of immunosuppression medications."
+}

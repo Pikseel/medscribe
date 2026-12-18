@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N114",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports having headaches for years, more frequent and severe recently. Headaches are mostly on the right side, pulsating, and worsen with exercise. She experiences ringing in her ears and occasional blurred vision on the side of her vision. No numbness or tingling in hands, feet, or face. She uses Asics shoes for running. She has not had a recent MRI of the brain.",
+  "O": "Vitals and blood pressure are within normal range. Heart exam shows normal sinus rhythm with no murmurs, rubs, or gallops. Funduscopic exam shows papilledema. Cranial nerves one through twelve are intact, including normal cranial reflexes. Gait is normal.",
+  "A": "Idiopathic intracranial hypertension is suspected due to symptoms including headaches, visual disturbances, and papilledema. Additional tests include MRI, lumbar puncture, and referral to a neuro-ophthalmologist.",
+  "P": "Obtain preapproval from insurance for MRI, schedule MRI, perform lumbar puncture, and refer to neuro-ophthalmologist. Medications may be used to decrease intracranial pressure and reduce headaches. Exercise and weight loss are also recommended as part of the treatment plan."
+}

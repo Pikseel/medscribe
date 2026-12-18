@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N117",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient reports right elbow pain for 3 weeks, worse with movement and rated 8/10, no radiation, no trauma, no improvement with NSAIDs or ice. Patient plays tennis frequently. Patient has a history of diabetes type 2, mild intermittent asthma, and allergy to penicillin. Patient had gallbladder removal 10 years ago. Patient mentions recent Easter candy intake.",
+  "O": "Right elbow: moderate lateral epicondylar tenderness, no joint effusion, mild pain with resisted extension. Right elbow X-ray: no acute fracture or bony abnormality. Cardiovascular: grade 3 systolic ejection murmur unchanged from prior exam. Normal otherwise.",
+  "A": "Acute lateral epicondylitis of right elbow due to overuse; diabetes type 2 with elevated blood sugars; mild intermittent asthma under control.",
+  "P": "Rest right arm, stop tennis for 4-6 weeks, avoid repetitive stress, ice right elbow for 20 min, 3x/day, use brace, prescribe Ultram 50 mg once/day. Follow-up in 4 weeks. Increase metformin to 1000 mg twice/day, check blood sugar twice daily for 2 weeks, order HbA1c, CBC, and Chem-12. Refill albuterol, use as tolerated. No changes to asthma treatment."
+}

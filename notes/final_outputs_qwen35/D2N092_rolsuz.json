@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N092",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a 43-year-old female presenting with pain in her distal radius/wrist area. She reports the injury occurred while playing tennis when she missed a backhand and hit the top of the net/pole, causing her arm to jar. She reports some swelling (not a lot) and a little bit of pain when moving her wrist. She denies numbness in her hand. She has a history of allergies for which she takes flonase. She had a past trauma involving a stabbing while doing lawn work with a rake.",
+  "O": "Physical exam shows tenderness over the distal radius. Pain is elicited when pressing on the arm and when bending the arm. Pain is present when flexing the thumb and stressing the thumb. X-ray of the arm shows no fractures and no abnormalities; it looks essentially normal.",
+  "A": "Patient has a strain and possibly a contusion to the muscle from hitting her arm on the net. No fracture is present.",
+  "P": "Patient will use ice for pain and swelling. Patient will be prescribed motrin 800 milligrams three times a day with food. Patient is instructed to return if symptoms do not get better in the next week or so. Procedures and medications are to be ordered."
+}

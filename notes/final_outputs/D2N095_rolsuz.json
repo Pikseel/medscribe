@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N095",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Cheryl, a 34-year-old female with a past medical history significant for hypertension, presents with back pain. She reports that her back seized up while walking, possibly due to increased activity, and has been experiencing stiffness since six days ago. She has been taking ibuprofen and applying heat. She denies any trauma, numbness, tingling, or weakness in her lower extremities. She mentions having nasal congestion from seasonal allergies. She has been monitoring her blood pressure at home and reports it being well-controlled. She is currently taking lisinopril.",
+  "O": "Cheryl's vital signs are normal. The blood pressure is well-controlled. On cardiac examination, a slight two out of six systolic ejection murmur is heard, which is stable. On back examination, there is pain to palpation on the right lateral aspect of the lumbar spine and pain with flexion and extension. The straight leg raise test is negative. The x-ray of the lumbar spine shows good bony alignment with no obvious fractures. The lab results show no elevated white blood cell count or signs of infection.",
+  "A": "Cheryl has a lumbar strain. The plan includes prescribing meloxicam, 15 mg once daily, and referring her to physical therapy for strengthening exercises. She should continue to monitor her blood pressure and take lisinopril, 10 mg daily. A refill of lisinopril is ordered.",
+  "P": "The nurse will check Cheryl out. Follow-up in one month."
+}

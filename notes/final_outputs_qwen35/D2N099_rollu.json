@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N099",
+  "condition": "rollu",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient reports Randy has been feeling sick for one day (last night). Symptoms include stuffiness, clear mucous, and a cough. Patient denies sore throat and pulling on ears. Patient reports a low-grade fever. Patient reports poor appetite (did not eat last night or breakfast). Patient reports irritability due to not feeling good and increased napping. No other family members exposed to illness. Patient has not tried any medications for the current illness. Patient notes cradle cap has gotten worse.",
+  "O": "Physical exam: URI symptoms noted. Ears look okay. Vitals not explicitly stated in transcript.",
+  "A": "Clinical impression is viral infection. Cradle cap has worsened.",
+  "P": "Patient instructed to keep up with fluids and rest. Patient instructed to watch for a barking cough; if it develops, administer half a teaspoon of sister's medicine for five days. Patient instructed to use Zarbee's cough medicine (dose for kids under one year) for regular cough. Patient instructed to use regular strength dandruff shampoo (Head & Shoulders, Selsun Blue, or Nizoral AD) twice per week with a soft brush and baby oil to treat cradle cap, avoiding eyes. Follow-up in one week. Patient advised not to give honey to the infant due to botulism risk; agave is acceptable alternative."
+}

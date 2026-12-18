@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N104",
+  "condition": "rollu",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is in office for ongoing management of psoriatic arthritis. Patient reports feeling good. Patient took an extra prednisone dose occasionally (maybe once a week) due to extra pain in feet, noting pain increases on days off when moving around a lot. Patient took methotrexate after getting COVID shots, noting they felt horrible until taking it again a week later. Patient reports getting bruises when bumping themselves and does not know where they are coming from. Patient notes they do not feel the bruises when they happen, they just show up. Patient reports joint pain in joints and feet joints, stating it hurt before increasing methotrexate but is doing pretty good now.",
+  "O": "Physical exam shows good range of motion when flexing toes. Exam notes ridges in nails.",
+  "A": "Patient is moving along with treatment nicely. Decision to discontinue prednisone and continue with methotrexate.",
+  "P": "Stop prednisone. Continue methotrexate. Patient instructed to stop by the front desk to make an appointment for blood work. Follow-up scheduled in three months."
+}

@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N117",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "Patient has right elbow pain for the past three weeks, worse with movement and better with rest. Pain described as shooting, stabbing, and aching, rated 8/10 during use and 3/10 at rest. No trauma or popping sensation. Pain not radiating. Increased tennis activity. No recent fever. History of diabetes type 2, mild intermittent asthma, and allergy to penicillin. Gallbladder removed 10 years ago. Blood sugars around 150-160 mg/dL after Easter. No recent asthma attacks, currently on Flovent twice daily and albuterol as needed.",
+  "O": "Right elbow: Moderate lateral epicondylar tenderness, pain with passive range of motion, mild pain with resisted extension. No palpable joint effusion. Right wrist: Mild pain with resisted extension. Cardiovascular: Grade 3 systolic ejection murmur unchanged from prior exam. X-ray: No acute fracture or bony abnormality, no malalignment, no joint effusion, normal right elbow. Blood sugars: 150-160 mg/dL. Hemoglobin A1c, CBC, and Chem-12 ordered.",
+  "A": "Acute lateral epicondylitis of the right elbow due to overuse from increased tennis activity. Diabetes type 2 with blood sugars slightly elevated. Mild intermittent asthma under control. Allergy to penicillin. Gallbladder removed 10 years ago by Dr. Nelson.",
+  "P": "Rest right arm, stop tennis for 4-6 weeks, avoid repetitive stress. Ice right elbow for 20 minutes, 3x/day. Wear forearm brace. Ultram 50 mg once/day for pain. Follow-up in 4 weeks. Increase metformin to 1000 mg twice/day. Check blood sugar twice daily for 2 weeks. Order hemoglobin A1c, CBC, and Chem-12. Refill albuterol. See patient in 4 weeks if other problems arise."
+}

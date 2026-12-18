@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N092",
+  "condition": "predicted",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "S": "arm pain in distal radius, swelling, pain with wrist movement, past medical history of allergies treated with flonase, past surgery of trauma from falling on rake during lawn work, no numbness in hand, pain on pressing and bending arm, tenderness over distal radius, pain with thumb stress and flexion",
+  "O": "43-year-old female, x-ray shows no fractures or abnormalities, tenderness over distal radius, pain on pressing and bending arm, pain with thumb stress and flexion",
+  "A": "strain and contusion to the muscle from hitting the arm on the net, no fracture",
+  "P": "use ice for pain and swelling, take motrin 800 mg three times a day with food, follow up in one week if symptoms persist"
+}

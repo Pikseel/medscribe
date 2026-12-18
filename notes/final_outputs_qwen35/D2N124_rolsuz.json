@@ -1,0 +1,9 @@
+{
+  "dialogue_id": "D2N124",
+  "condition": "rolsuz",
+  "model": "Qwen/Qwen3.5-9B",
+  "S": "Patient is a 45-year-old male who came in with an ankle injury. He was playing basketball with his son when he went up for a shot, his son was aggressive, and the patient found himself while going for a layup. He landed awkwardly and rolled and twisted his ankle. He reports it is hurting on the outside, bruised, and a bit swollen. He has trouble walking because it does not feel solid or stable. He recently got back into working out and was in a good rhythm. He volunteers to coach starting in April. He works from home.",
+  "O": "Physical exam shows swelling on the lateral side of the ankle. Exquisite tenderness laterally. Some tenderness over the medial deltoid region. Skin is intact. Brisk capillary refill. No horrible malalignment. Patient can stand on the ankle but cannot walk on it due to pain and instability. X-ray shows a displaced lateral malleolus at the Weber C level. No evidence of medial or posterior malleolar fractures.",
+  "A": "Diagnosis is a lateral malleolar fracture (Weber C level). The fracture is in a location that is unstable.",
+  "P": "Patient will need surgery involving plates and screws. Patient will be out for about three months. Patient will be prescribed meloxicam. Patient will be instructed to ice and elevate the ankle. Patient will be given crutches. Patient will continue coaching during recovery. Patient will return to exercise after three months."
+}
