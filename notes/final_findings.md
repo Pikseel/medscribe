@@ -7,8 +7,7 @@ temperature 0, same dialogues and conditions as the exploratory run.
 40 ACI-Bench test dialogues (`roles/predicted/test/`, 2,032 utterances) × 3 conditions
 (`rollu` gold labels, `rolsuz` no labels, `predicted` classifier labels) × 2 models = **240 notes**.
 Outputs: `notes/final_outputs/` (Qwen2.5) and `notes/final_outputs_qwen35/` (Qwen3.5).
-Metrics: `results/kisi3_final_notes.md` (ROUGE + structural + paired bootstrap 2,000 resamples, seed 0),
-`results/kisi3_final_bertscore.md` (BERTScore, bert-base-uncased).
+Metrics: `results/kisi3_final_notes.md` (ROUGE + structural + paired bootstrap 2,000 resamples, seed 0).
 
 ## Headline
 
