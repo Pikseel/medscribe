@@ -1,0 +1,13 @@
+<!-- owner: Kişi 4 (Akif) creates the section; each member writes their own row (required by the syllabus). Replace your TODO with one or two sentences: which tool, what for, how you checked the output. -->
+## Use of AI Tools
+
+As the course policy requires, we disclose the AI assistants used in this project. Every member reviewed, ran and edited what the tools produced, and is responsible for the submitted work.
+
+| Member | Tools and use |
+|---|---|
+| Alp Enes Şeker | **TODO (Kişi 1):** your line. |
+| Yusuf Eren Nalbant | **TODO (Kişi 2):** your line. |
+| Ali Iskif | **TODO (Kişi 3):** your line. |
+| Mehmet Akif Çavuş | Claude (Anthropic) helped draft and refactor the demo code and its tests, the build scripts for the report and the presentation decks, and the text of Sections 1–3 and 7–8; every change was run and checked against the repository's results files before it was committed. |
+
+The LLMs inside the system (Qwen2.5-7B-Instruct and Qwen3.5-9B) are part of the method, not writing aids, and are described in Section 6.

@@ -1,12 +1,12 @@
 # MedScribe: Speaker-Role Detection and SOAP Note Generation from Doctor–Patient Conversations
 
-**Team 17** — Alp Enes Şeker, Yusuf Eren Nalbant, Ali, Mehmet Akif Çavuş · CSE 484 Natural Language Processing with Deep Learning, Gebze Technical University, Fall 2026
+**Team 17** — Alp Enes Şeker, Yusuf Eren Nalbant, Ali Iskif, Mehmet Akif Çavuş · CSE 484 Natural Language Processing with Deep Learning, Gebze Technical University, Fall 2026
 
 ## Abstract
 
-Clinicians spend a large share of their time writing visit notes. Automatic speech recognition (ASR) with speaker diarization can turn a consultation into a transcript, but diarization only says *Speaker 0* and *Speaker 1*; it does not say which speaker is the doctor. We build MedScribe, a working pipeline that (1) transcribes and diarizes the audio with WhisperX and pyannote, (2) labels each speaker as Doctor or Patient with a classifier we train on ACI-Bench, and (3) asks an open instruction-tuned LLM (Qwen2.5-7B-Instruct, 4-bit) to write a SOAP note from the transcript. Our research question is whether Doctor/Patient speaker labels improve the note the LLM writes. A TF-IDF + logistic-regression speaker classifier identifies the doctor in 39 of 40 held-out ACI-Bench encounters (97.5%), outperforming a fine-tuned BERT at the speaker level (95%) even though BERT is slightly better per utterance (88.1% vs 86.8%); the only remaining speaker-level error is a mislabelled encounter in the dataset itself. On real ASR output from PriMock57 consultations, diarization assigns 93.8% of utterances to the correct speaker.
+Clinicians spend a large share of their time writing visit notes. Automatic speech recognition (ASR) with speaker diarization can turn a consultation into a transcript, but diarization only says *Speaker 0* and *Speaker 1*; it does not say which speaker is the doctor. We build MedScribe, a working pipeline that (1) transcribes and diarizes the audio with WhisperX and pyannote, (2) labels each speaker as Doctor or Patient with a classifier we train on ACI-Bench, and (3) asks an open instruction-tuned LLM (Qwen2.5-7B-Instruct, 4-bit; Qwen3.5-9B as a second model) to write a SOAP note from the transcript with a frozen prompt. Our research question is whether Doctor/Patient speaker labels improve the note the LLM writes. A TF-IDF + logistic-regression speaker classifier identifies the doctor in 39 of 40 held-out ACI-Bench encounters (97.5%), outperforming a fine-tuned BERT at the speaker level (95%) even though BERT is slightly better per utterance (88.1% vs 86.8%); the only remaining speaker-level error is a mislabelled encounter in the dataset itself. On real ASR output from PriMock57 consultations, diarization assigns 93.8% of utterances to the correct speaker.
 
-> **TODO (Kişi 4, after Kişi 3):** one sentence with the final with-roles vs without-roles result on the frozen test dialogues (ROUGE / BERTScore and the manual reading).
+The answer to the research question is negative. On the same 40 held-out encounters, run with gold labels, predicted labels and no labels, the labels do not improve the note: with Qwen2.5-7B they lower ROUGE-1 from 0.460 to 0.427 (paired difference −0.033, 95% bootstrap CI [−0.053, −0.014]), and with Qwen3.5-9B they make no measurable difference (+0.005, CI [−0.007, +0.016]). Notes written from predicted roles are almost identical to those written from gold roles, so classifier errors do not explain the result; reading the notes shows that labelled transcripts sometimes make the smaller model echo the dialogue in the first person instead of summarising it.
 
 All components are combined in a Gradio demo that accepts text or audio and can show the notes written with and without roles side by side.
 
@@ -43,13 +43,9 @@ The project was narrowed after the proposal on the instructor's feedback: clinic
 
 MedScribe is four independent modules connected by one data format (Figure 1).
 
-```
-audio ──► 1 ASR + diarization ──► 2 speaker roles ──► 3 SOAP note ──► 4 demo
-          asr/transcribe.py       roles/assign_roles.py  notes/generate_note.py  app/app.py
-          (WhisperX, pyannote)    (TF-IDF + LR, ours)    (Qwen2.5-7B, frozen prompt)  (Gradio)
-text  ─────────────────────────────┘
-```
-*Figure 1. Pipeline. Text input enters at step 2 with speakers written as `A:` / `B:`.*
+![Pipeline](figures/pipeline.png)
+
+*Figure 1. Pipeline. Every arrow passes the same JSON dialogue object; text input enters at step 2 with speakers written as `A:` / `B:`.*
 
 **One function per module.** Each module is a single Python function:
 
@@ -138,8 +134,9 @@ The demo (`app/app.py`, Gradio) runs the whole pipeline in a browser. The user e
 - optionally, the note written from the same transcript **without** speaker labels, side by side: the research question as a live comparison;
 - the raw dialogue in the shared JSON format.
 
-![Demo transcript with predicted roles](figures/demo_roles_warning.png)
-*Figure 2. Roles predicted for a four-utterance conversation. The yellow box is the role module's warning that decisions on dialogues shorter than ten utterances are unreliable (Section 5).*
+![Demo transcript with predicted roles](figures/demo_roles_warning.png){width=65%}
+
+*Figure 2. Roles predicted for a four-utterance conversation (the interface is in Turkish: Doktor = Doctor, Hasta = Patient). The yellow box is the role module's warning that decisions on dialogues shorter than ten utterances are unreliable (Section 5).*
 
 **Failure handling.** The interface reports which modules are live (real or mock) at the top. The role module's warnings (very short dialogue, only one speaker found by diarization) are shown above the transcript rather than hidden in a log. If the LLM cannot be reached, the demo shows a sample note and says so, instead of failing during a live presentation. The audio tab is disabled with an explanation when WhisperX is not installed.
 
@@ -153,20 +150,19 @@ The demo (`app/app.py`, Gradio) runs the whole pipeline in a browser. The user e
 
 **Speaker roles are recoverable from text.** A bag-of-words classifier on each speaker's pooled text identifies the doctor almost perfectly within ACI-Bench, and the only remaining error is a dataset labelling error. Pooling a speaker's utterances matters more than the model: BERT is better per utterance but not per speaker. Accuracy depends on dialogue length, which is why the demo warns on short inputs.
 
-> **TODO (Kişi 4, after Kişi 3):** two or three sentences on what the note experiment shows (do roles help, hurt, or both; which failure modes).
+**Knowing who spoke does not help the note writer.** We expected the labels to help the LLM separate the patient's complaints from the doctor's questions. On the frozen test set they did not: with Qwen2.5-7B the labelled notes score lower on all three ROUGE measures, and with Qwen3.5-9B there is no difference (Section 6). The labels change *how* the smaller model writes more than *what* it knows. With `Doctor:` / `Patient:` prefixes the input looks like a dialogue to be continued, and on some transcripts the model copies utterances in the first person (on D2N120 the labelled note is 79% as long as the transcript) or switches to terse lists that share fewer words with the prose reference. The larger model writes clean third-person summaries in every condition and is insensitive to the labels. Errors that matter clinically, such as spelled-out blood pressures turned into wrong numbers, appear with and without labels. Two practical conclusions follow. First, the prompt, not the input format, is where the gain would come from: the frozen prompt never asks for a third-person summary, and adding that instruction is the obvious next step. Second, the role classifier is still useful, but for the reader rather than the model: it turns `SPEAKER_00` / `SPEAKER_01` into a transcript a clinician can check, which is how the demo uses it.
 
 **Limitations.**
+
 - English only. No labelled Turkish clinical dialogue data exists, and collecting real patient data was not possible for ethical and legal (KVKK) reasons; the role model gives meaningless output on Turkish text.
-- Small evaluation sets: 40 test encounters for roles and a limited number of dialogues for notes; confidence intervals are wide.
+- Small evaluation sets: 40 test encounters for both roles and notes, one greedy generation per note, one prompt and two models; the confidence intervals reflect only variation across dialogues.
 - ASR was measured on clean, channel-merged mock consultations; real clinic recordings are noisier.
-- Automatic note metrics (ROUGE, BERTScore) reward overlap with one reference note, not clinical correctness; the manual reading is essential.
+- ROUGE rewards word overlap with one reference note, not clinical correctness, and is blind to negation and to who reported a symptom; the manual reading is a targeted check of the dialogues where the conditions differ most, not a full error annotation.
 - Generated notes can contain errors (numbers, added facts) and are drafts for a clinician to check, not a replacement for one.
 
 **Ethics.** All data are public research datasets (ACI-Bench and PriMock57, both CC BY 4.0) or role-played; no real patient data were used.
 
-**Conclusion.** MedScribe connects off-the-shelf ASR, a speaker-role classifier we trained, and a prompted open LLM into one working system, and uses it to ask whether knowing who said what helps an LLM write a clinical note.
-
-> **TODO (Kişi 4, after Kişi 3):** final sentence answering the research question.
+**Conclusion.** MedScribe connects off-the-shelf ASR, a speaker-role classifier we trained, and a prompted open LLM into one working system, and uses it to ask whether knowing who said what helps an LLM write a clinical note. The answer to that question is no: for prompt-only note generation with open models, Doctor/Patient labels are not a free improvement, and with a smaller model they can make the note worse. Speaker roles can be recovered from text with high accuracy, but their value lies in making the transcript readable and checkable, not in the note the model writes.
 
 ## Team Contributions
 
@@ -174,10 +170,23 @@ The demo (`app/app.py`, Gradio) runs the whole pipeline in a browser. The user e
 |---|---|---|
 | Alp Enes Şeker | 1 · ASR | WhisperX + pyannote `transcribe()`, PriMock57 audio preparation, diarization evaluation (small vs medium) |
 | Yusuf Eren Nalbant | 2 · Roles | Role classifier and training, decision rules, frozen-test and BERT comparison, PriMock57 / ASR robustness tests, error review, predicted-role inputs for the note experiment |
-| Ali | 3 · Notes | SOAP note module and frozen prompt, with/without-roles experiment, comparison metrics and manual review |
-| Mehmet Akif Çavuş | 4 · Integration | Repository, shared JSON format, checker and mocks; Gradio demo (text and audio) and Colab notebook; frozen-test role evaluation baselines; presentation decks; report structure and Sections 1–3, 7–8 |
+| Ali Iskif | 3 · Notes | SOAP note module and frozen prompt, role-label ablation on the 40 test dialogues with two models (Qwen2.5-7B, Qwen3.5-9B), metrics and manual review; related work |
+| Mehmet Akif Çavuş | 4 · Integration | Repository, shared JSON format, checker and mocks; Gradio demo (text and audio) and Colab notebook; frozen-test role evaluation baselines; presentation decks; report structure, build (PDF) and Sections 1–3, 7–8 |
 
 Code: https://github.com/Pikseel/medscribe
+
+## Use of AI Tools
+
+As the course policy requires, we disclose the AI assistants used in this project. Every member reviewed, ran and edited what the tools produced, and is responsible for the submitted work.
+
+| Member | Tools and use |
+|---|---|
+| Alp Enes Şeker | **TODO (Kişi 1):** your line. |
+| Yusuf Eren Nalbant | **TODO (Kişi 2):** your line. |
+| Ali Iskif | **TODO (Kişi 3):** your line. |
+| Mehmet Akif Çavuş | Claude (Anthropic) helped draft and refactor the demo code and its tests, the build scripts for the report and the presentation decks, and the text of Sections 1–3 and 7–8; every change was run and checked against the repository's results files before it was committed. |
+
+The LLMs inside the system (Qwen2.5-7B-Instruct and Qwen3.5-9B) are part of the method, not writing aids, and are described in Section 6.
 
 ## References
 

@@ -3,13 +3,9 @@
 
 MedScribe is four independent modules connected by one data format (Figure 1).
 
-```
-audio ──► 1 ASR + diarization ──► 2 speaker roles ──► 3 SOAP note ──► 4 demo
-          asr/transcribe.py       roles/assign_roles.py  notes/generate_note.py  app/app.py
-          (WhisperX, pyannote)    (TF-IDF + LR, ours)    (Qwen2.5-7B, frozen prompt)  (Gradio)
-text  ─────────────────────────────┘
-```
-*Figure 1. Pipeline. Text input enters at step 2 with speakers written as `A:` / `B:`.*
+![Pipeline](figures/pipeline.png)
+
+*Figure 1. Pipeline. Every arrow passes the same JSON dialogue object; text input enters at step 2 with speakers written as `A:` / `B:`.*
 
 **One function per module.** Each module is a single Python function:
 
