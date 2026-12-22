@@ -7,7 +7,7 @@ As the course policy requires, we disclose the AI assistants used in this projec
 |---|---|
 | Alp Enes Şeker | **TODO (Kişi 1):** your line. |
 | Yusuf Eren Nalbant | **TODO (Kişi 2):** your line. |
-| Ali Iskif | **TODO (Kişi 3):** your line. |
+| Ali Iskif | Claude (Anthropic) helped implement and debug the note-generation module, the frozen prompt, the comparison/evaluation scripts and the Colab notebooks, and draft the report text. I ran the experiments with Qwen2.5-7B-Instruct and Qwen3.5-9B, re-ran the evaluation, and checked the notes and every reported number by hand. |
 | Mehmet Akif Çavuş | Claude (Anthropic) helped draft and refactor the demo code and its tests, the build scripts for the report and the presentation decks, and the text of Sections 1–3 and 7–8; every change was run and checked against the repository's results files before it was committed. |
 
 The LLMs inside the system (Qwen2.5-7B-Instruct and Qwen3.5-9B) are part of the method, not writing aids, and are described in Section 6.

@@ -23,6 +23,7 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Inches
 
 from app.build_deck import R, base, card, label, lines, notes, pct, stat
+from notes.build_final_slides import s_notes_design, s_notes_results
 from notes.build_slides import (BG, BODY_FONT, INK, MINT, MUTED, SOFT, TEAL, TEAL2, TITLE_FONT,
                                 WHITE, para, rect, textbox)
 
@@ -243,10 +244,8 @@ def main():
          "roles/README.md, results/kisi2_*")                                        # 5
     slot(prs, "Kişi 2 · Yusuf", "SPEAKER-ROLE CLASSIFICATION · RESULTS", "1 minute",
          "results/kisi2_*, results/kisi4_role_eval.json")                          # 6
-    slot(prs, "Kişi 3 · Ali", "NOTE GENERATION · ABLATION DESIGN", "1 minute",
-         "notes/README.md, notes/istem_v1.txt")                                     # 7
-    slot(prs, "Kişi 3 · Ali", "NOTE GENERATION · RESULTS", "1 minute",
-         "results/kisi3_final_notes.md")                                            # 8
+    s_notes_design(prs)                                                             # 7  1:00
+    s_notes_results(prs)                                                            # 8  1:00
     s_demo(prs)                                                                     # 9  2:00
     s_backup(prs)                                                                   #    hidden
     s_conclusion(prs, roles, means, ci, n)                                          # 10 1:00
