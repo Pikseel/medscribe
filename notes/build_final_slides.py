@@ -120,7 +120,7 @@ def s_notes_design(prs):
              "labels (rolsuz), and with labels from our role classifier (predicted). Utterances, "
              "order, model, prompt and decoding are identical; the only change is whether the model "
              "is told who is speaking. Two models: Qwen2.5-7B-Instruct, the model of our exploratory "
-             "notes, and Qwen3.5-9B as a second model. 40 dialogues x 3 conditions x 2 models = 240 "
+             "notes, and Qwen3.5-9B (its thinking mode switched off) as a second model. 40 dialogues x 3 conditions x 2 models = 240 "
              "notes. We score ROUGE-1/2/L against the clinician reference, structural measures and a "
              "paired bootstrap over dialogues, then read the notes.")
     return s
