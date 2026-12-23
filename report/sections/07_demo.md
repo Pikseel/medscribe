@@ -17,5 +17,3 @@ The demo (`app/app.py`, Gradio) runs the whole pipeline in a browser. The user e
 **Running it.** `app/demo_colab.ipynb` sets everything up on a Colab T4 GPU: it installs the dependencies, optionally installs WhisperX with a Hugging Face token stored as a Colab secret, trains the role classifier (about ten seconds), warms up the LLM and prints a public `gradio.live` link. Without a GPU, `MEDSCRIBE_NOTES=mock python -m app.app` runs the same interface with the real role classifier and a mock note.
 
 **Tests.** `app/test_app.py` (13 tests, no GPU needed) covers text parsing, the text and audio paths, the with/without-roles comparison, the warning display and the LLM fallback; the role module has its own tests (`roles/test_assign_roles.py`).
-
-> **TODO (Kişi 4):** add one screenshot of the Colab run with a real LLM note (both notes side by side).

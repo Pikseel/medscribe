@@ -186,8 +186,6 @@ The demo (`app/app.py`, Gradio) runs the whole pipeline in a browser. The user e
 
 **Tests.** `app/test_app.py` (13 tests, no GPU needed) covers text parsing, the text and audio paths, the with/without-roles comparison, the warning display and the LLM fallback; the role module has its own tests (`roles/test_assign_roles.py`).
 
-> **TODO (Kişi 4):** add one screenshot of the Colab run with a real LLM note (both notes side by side).
-
 ## 8 Discussion, Limitations and Conclusion
 
 **Speaker roles are recoverable from text.** A bag-of-words classifier on each speaker's pooled text identifies the doctor almost perfectly within ACI-Bench, and the only remaining error is a dataset labelling error. Pooling a speaker's utterances matters more than the model: BERT is better per utterance but not per speaker. Accuracy depends on dialogue length, which is why the demo warns on short inputs.
