@@ -25,6 +25,18 @@ def _part(rows, key):
     return sum(float(r[f"{key}_dogruluk"]) * int(r[f"{key}_n"]) for r in rows) / n
 
 
+OK_OKAY = 231   # substitutions that are only "ok" vs "okay" (report, Section 4)
+
+
+def wer():
+    """Word error rate over all 20 consultations: raw, and with "ok" = "okay"."""
+    with open(R("results", "kisi1_wer_small.csv"), encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    errors = sum(int(r[k]) for r in rows for k in ("degistirme", "silme", "ekleme"))
+    words = sum(int(r["ref_kelime"]) for r in rows)
+    return errors / words, (errors - OK_OKAY) / words
+
+
 def s_asr(prs):
     small, medium = _load("small"), _load("medium")
     same = {r["muayene"] for r in medium}
@@ -32,6 +44,8 @@ def s_asr(prs):
     correct = sum(int(r["dogru_n"]) for r in small)
     total = sum(int(r["cumle"]) for r in small)
     acc, short, long_ = _acc(small), _part(small, "kisa"), _part(small, "uzun")
+
+    raw, folded = wer()
 
     s = base(prs, "STEP 1  ·  SPEECH → TEXT", "Who spoke when: WhisperX + pyannote")
     stats = [(pct(acc), f"speaker accuracy: {correct:,} of {total:,} utterances"),
@@ -56,6 +70,7 @@ def s_asr(prs):
     label(s, 7.0, 4.1, 5.6, "WHAT GOES WRONG")
     lines(s, 7.0, 4.5, 5.6, 2.2, [
         "Speaker errors concentrate on short turns and interruptions.",
+        f"Word error rate: {pct(raw)} raw, about {pct(folded, 0)} when “ok” = “okay”; mostly missed words.",
         "One person reading both roles is heard as one speaker.",
         "Speaker 0 / 1 are arbitrary: who is the doctor must come from the text.",
     ], size=13, gap=8)
@@ -65,5 +80,6 @@ def s_asr(prs):
              "where doctor and patient are on separate channels: we mix them into one track, and the "
              f"original channels tell us who really spoke. {pct(acc)} of utterances get the right "
              f"speaker. Longer sentences reach {pct(long_)}, but very short ones only {pct(short)}. "
+             f"The word error rate is {pct(raw)}, about {pct(folded, 0)} if ok and okay count as the same word. "
              "A larger Whisper model did not help in a meaningful way. Finally, the system only says "
              "Speaker 0 and Speaker 1, not who is the doctor. That is Yusuf's part.")

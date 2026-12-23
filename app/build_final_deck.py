@@ -37,7 +37,7 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Inches
 
 from app.build_deck import R, base, card, label, lines, notes, pct, table
-from asr.build_slides import s_asr
+from asr.build_slides import s_asr, wer
 from notes.build_final_slides import s_notes_design, s_notes_results
 from notes.compare_notes import sentences
 from notes.build_slides import (BODY_FONT, INK, MINT, MUTED, SOFT, TEAL, TEAL2, TITLE_FONT,
@@ -526,6 +526,7 @@ def a2_roles(prs, d):
     small(s, 9.85, 2.1, 2.85, 2.4, [f"Whisper {m}: {c / t * 100:.1f}% speaker accuracy ({c:,}/{t:,} utterances, "
                                     f"{k} consultations)" for m, (c, t, k) in asr.items()]
           + [f"Whisper small on the same 10: {sm10:.1f}%",
+             f"Word error rate (small, 20 consultations): {pct(wer()[0])} raw, about {pct(wer()[1], 0)} with ok = okay",
              f"Roles out of domain: {pm['accuracy'] * 100:.0f}% of {pm['n']} PriMock57 consultations"], size=10, gap=4)
     hp = d["bert"]["hyperparameters"]
     small(s, 0.55, 4.75, 12.2, 2.2, [
