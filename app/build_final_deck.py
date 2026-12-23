@@ -25,7 +25,9 @@ Every number is read from the results files at build time.
     (PDF: soffice --headless --convert-to pdf results/Team17_FinalPresentation.pptx, rename to Team17_Final.pdf)
 """
 import csv
+import glob
 import json
+import os
 import random
 import re
 import statistics as st
@@ -37,6 +39,7 @@ from pptx.util import Inches
 from app.build_deck import R, base, card, label, lines, notes, pct, table
 from asr.build_slides import s_asr
 from notes.build_final_slides import s_notes_design, s_notes_results
+from notes.compare_notes import sentences
 from notes.build_slides import (BODY_FONT, INK, MINT, MUTED, SOFT, TEAL, TEAL2, TITLE_FONT,
                                 WHITE, para, rect, textbox)
 from roles.build_final_slides import s_roles_method, s_roles_results
@@ -45,9 +48,14 @@ TEAM = [("Alp Enes Şeker", "ASR"), ("Yusuf Eren Nalbant", "roles"),
         ("Ali Iskif", "notes · research lead (CSE 654)"), ("Mehmet Akif Çavuş", "demo + integration")]
 REPO = "github.com/Pikseel/medscribe"
 QWEN = {"Qwen/Qwen2.5-7B-Instruct": "Qwen2.5-7B", "Qwen/Qwen3.5-9B": "Qwen3.5-9B"}
-COND = {"rolsuz": "no labels (baseline)", "rollu": "gold labels", "predicted": "predicted labels (pipeline)"}
-FEEDBACK = ("oral only: the instructor approved the mid-project plan and asked for no changes, so we "
-            "built on the same structure.")
+COND = {"rolsuz": "no labels (baseline)", "rollu": "gold labels", "predicted": "predicted labels (ours)"}
+FEEDBACK = "oral only: positive, no changes requested. We kept the structure and built on it."
+# Every blood pressure spoken as "X over Y" in the 40 test transcripts, compared with the Qwen2.5-7B notes.
+# Wrong values only (omissions not counted): dialogue, spoken, note with predicted labels, note without labels.
+WRONG_BP = [("D2N110", "110/65", "140/65", "110/65"), ("D2N116", "116/84", "160/84", "160/84"),
+            ("D2N121", "120/77", "125/77", "120/77")]
+# First complete Qwen2.5-7B run (another transformers version), reported in notes/final_findings.md.
+RUN1 = "0.437 with gold labels vs 0.469 without: Δ -0.031 [-0.050, -0.014]"
 
 
 # ------------------------------------------------------------------ data
@@ -55,7 +63,7 @@ def boot_ci(values, n=2000, seed=0):
     rnd = random.Random(seed)
     k = len(values)
     means = sorted(sum(values[rnd.randrange(k)] for _ in range(k)) / k for _ in range(n))
-    return means[int(0.025 * n)], means[int(0.975 * n) - 1]
+    return means[int(0.025 * n)], means[int(0.975 * n)]
 
 
 def load():
@@ -123,8 +131,8 @@ def s_title(prs, d):
     para(tb.text_frame, True, [("ANSWER:  NO", BODY_FONT, 16, True, WHITE)])
     para(tb.text_frame, False, [(f"On {d['n_dialogues']} frozen ACI-Bench test dialogues, labels from our classifier "
                                  f"change ROUGE-1 by {q[0]:+.3f} [95% CI {q[1]:+.3f}, {q[2]:+.3f}] with Qwen2.5-7B "
-                                 f"(worse) and by {q35[0]:+.3f} [{q35[1]:+.3f}, {q35[2]:+.3f}] with Qwen3.5-9B "
-                                 "(no effect).", BODY_FONT, 14, False, WHITE)], space_before=6, line_spacing=1.1)
+                                 f"(lower) and by {q35[0]:+.3f} [{q35[1]:+.3f}, {q35[2]:+.3f}] with Qwen3.5-9B "
+                                 "(no measurable difference).", BODY_FONT, 14, False, WHITE)], space_before=6, line_spacing=1.1)
     x = 0.7
     for name, role in TEAM:
         lead = "research lead" in role
@@ -135,8 +143,8 @@ def s_title(prs, d):
         para(tb.text_frame, False, [(role, BODY_FONT, 10, False, INK if lead else SOFT)], align=PP_ALIGN.CENTER)
         x += 3.0
     notes(s, "Slide 1 (~40 s, Akif): Team 17, MedScribe. Our question: do Doctor/Patient labels help an LLM "
-             "write a SOAP note? The answer is no: with Qwen2.5 the labels make ROUGE worse, with Qwen3.5 "
-             "they change nothing. Ali is our research lead.")
+             "write a SOAP note? The answer is no: with Qwen2.5 the labels lower ROUGE, with Qwen3.5 "
+             "there is no measurable difference. Ali is our research lead.")
 
 
 def s_motivation(prs):
@@ -156,8 +164,8 @@ def s_motivation(prs):
             ("Brake & Schaaf 2024", "Whole-note vs per-section models: < 1% ROUGE apart, yet humans see "
              "a consistency difference.",
              "we vary the input instead of the model design; we also see ROUGE miss what reading shows."),
-            ("Wang, H. et al. 2025", "An open 13B model reaches physician-acceptable notes only after four "
-             "adaptation stages (CPT, SFT, RLAIF, RLHF).",
+            ("Wang, H. et al. 2025", "A 13B open model adapted through several training stages: physicians "
+             "rated 92.8% of individual evaluations acceptable or better.",
              "our prompt-only setup is the no-adaptation end of that scale.")]
     y = 1.65
     for name, what, ours in work:
@@ -170,26 +178,26 @@ def s_motivation(prs):
         y += 1.8
     notes(s, "Slide 2 (~1 min, Akif): Diarization gives anonymous speakers, but who said what decides the SOAP "
              "section. Closest work: Krishna 2021 builds section-wise trained models; Brake & Schaaf 2024 show "
-             "ROUGE hides consistency differences; Wang 2025 needs four adaptation stages. We keep model and "
+             "ROUGE hides consistency differences; Wang 2025 adapts a 13B model through several training stages. We keep model and "
              "prompt frozen and change only whether speaker labels are shown.")
 
 
 def s_data(prs, d):
     c = d["roles"]["counts"]
     s = base(prs, "DATA", "Two public datasets; the test set is frozen")
-    rows = [["Split (ACI-Bench, by encounter)", "Encounters", "Speakers", "Utterances", "Used for"],
-            ["train", c["train"]["encounters"], c["train"]["speakers"], f"{c['train']['utterances']:,}", "role classifier"],
-            ["dev", c["dev"]["encounters"], c["dev"]["speakers"], f"{c['dev']['utterances']:,}", "model choice"],
-            ["test (frozen)", c["test"]["encounters"], c["test"]["speakers"], f"{c['test']['utterances']:,}",
+    rows = [["Split (ACI-Bench, by encounter)", "Encounters", "Utterances", "Used for"],
+            ["train", c["train"]["encounters"], f"{c['train']['utterances']:,}", "role classifier"],
+            ["dev", c["dev"]["encounters"], f"{c['dev']['utterances']:,}", "checking models"],
+            ["test (frozen)", c["test"]["encounters"], f"{c['test']['utterances']:,}",
              "roles + note experiment"]]
-    table(s, 0.55, 1.65, [3.1, 1.25, 1.15, 1.25, 2.35], rows, row_h=0.44, size=11.5, bold_rows=(3,))
+    table(s, 0.55, 1.65, [3.6, 1.45, 1.5, 2.55], rows, row_h=0.44, size=11.5, bold_rows=(3,))
     small(s, 0.55, 3.55, 9.1, 3.4, [
         [("Licences: ", True), ("ACI-Bench (Yim et al., 2023) and PriMock57 (Papadopoulos Korfiatis et al., 2022), "
                                 "both CC BY 4.0. No real patient data.", False)],
-        [("Preprocessing: ", True), ("[doctor] / [patient] tags become gold roles; one JSON file per dialogue, "
-                                     "checked by common/format.py. Reference notes are the clinicians' notes.", False)],
+        [("Preprocessing: ", True), ("[doctor] / [patient] tags become gold roles; one JSON file per dialogue; "
+                                     "guest lines dropped (38 dev, 50 test), which leaves two encounters doctor-only (D2N076 dev, D2N099 test). Reference notes: machine-drafted, then corrected by experts.", False)],
         [("Frozen: ", True), ("the 40 test encounters were fixed at mid-project and never used for training, "
-                              "model choice or prompt changes; the prompt was frozen on 3 train dialogues.", False)],
+                              "model tuning or prompt changes; the prompt was frozen before the test run.", False)],
         [("PriMock57: ", True), ("57 mock consultations, doctor and patient on separate channels: ASR/diarization "
                                  "test (20 consultations, first 5 min) and out-of-domain role test.", False)],
     ], size=11.5, gap=6)
@@ -207,7 +215,7 @@ def s_data(prs, d):
     notes(s, "Slide 3 (~1 min, Akif): ACI-Bench: 67 / 20 / 40 encounters, split by encounter, CC BY 4.0. The 40 "
              "test encounters are frozen: the role classifier and the note experiment are both scored on them. "
              "PriMock57 is used for audio and out-of-domain roles. Right: one real test conversation and the "
-             "start of its clinician-written reference note.")
+             "start of its expert-corrected reference note.")
 
 
 def s_method(prs):
@@ -238,32 +246,33 @@ def s_method(prs):
 def s_eval(prs, d):
     q = d["diff"][("Qwen2.5-7B", "predicted - rolsuz", "rouge1")]
     half = (q[2] - q[1]) / 2
+    q35 = d["diff"][("Qwen3.5-9B", "predicted - rolsuz", "rouge1")]
+    half35 = (q35[2] - q35[1]) / 2
     s = base(prs, "EVALUATION SETUP", "Real means: the paired 95% CI excludes 0")
-    blocks = [("NOTES · METRIC", ["ROUGE-1 F1 against the clinician's reference note (primary); ROUGE-2 and "
+    blocks = [("NOTES · METRIC", ["ROUGE-1 F1 against the ACI-Bench reference note (primary); ROUGE-2 and "
                                   "ROUGE-L; rouge-score 0.1.2 with stemming.",
                                   "Structural checks: note length / transcript, first-person sentences in S, "
                                   "spoken-language residue."]),
               ("NOTES · SPREAD", [f"{d['n_dialogues']} test dialogues × 3 conditions × 2 models = 240 notes.",
-                                  "Greedy decoding (temperature 0): one deterministic note per input, so no seeds.",
+                                  "Greedy decoding (temperature 0), so no sampling seeds; a second Qwen2.5 run gave a similar result (A2).",
                                   "Paired bootstrap over dialogues: 2,000 resamples, seed 0, 95% percentile CI."]),
               ("DECISION RULE", ["A difference is real only if its paired 95% CI excludes 0.",
-                                 f"With n = 40 the CI half-width is about ±{half:.3f} ROUGE-1: smaller "
-                                 "differences cannot be called real.",
-                                 "Fixed in notes/eval_final.py (commit 45c6a56) before the final notes were "
-                                 "committed (4254671)."]),
+                                 "Fixed in our mid-project Project Card (field 7, Nov 11), before the 40-dialogue run.",
+                                 "No fixed ROUGE threshold: the smallest real difference depends on the paired spread. Observed CI "
+                                 f"half-width: {half:.3f} (Qwen2.5), {half35:.3f} (Qwen3.5)."]),
               ("ROLES · METRIC", ["Speaker accuracy: is the doctor found in each test encounter?",
                                   "95% CI from an encounter bootstrap (2,000 resamples, seed 0); BERT over 3 seeds.",
-                                  "Test frozen at mid-project; models chosen on dev only."])]
+                                  "Role model fixed at mid-project; the frozen test was not used for tuning."])]
     pos = [(0.55, 1.65), (6.75, 1.65), (0.55, 4.3), (6.75, 4.3)]
     for (x, y), (head, items) in zip(pos, blocks):
         card(s, x, y, 6.05, 2.45, accent=TEAL if head != "DECISION RULE" else MINT)
         label(s, x + 0.25, y + 0.12, 5.6, head)
         lines(s, x + 0.25, y + 0.5, 5.6, 1.9, items, size=12, gap=6)
-    notes(s, f"Slide 9 (~45 s, Akif): The primary metric is ROUGE-1 against the clinician's note on the 40 "
-             f"frozen dialogues. Decoding is greedy, so each note is deterministic; spread comes from a paired "
+    notes(s, f"Slide 9 (~45 s, Akif): The primary metric is ROUGE-1 against the reference note on the 40 "
+             f"frozen dialogues. Decoding is greedy, so there are no sampling seeds; spread comes from a paired "
              f"bootstrap over dialogues. Our rule: a difference is real only if the 95% CI excludes zero, which "
-             f"at n = 40 means about ±{half:.2f}. The rule is in the evaluation script committed before the "
-             f"results.")
+             f"at n = 40 means about ±{half:.2f}. The rule was fixed in our "
+             f"mid-project Project Card.")
 
 
 def s_main_results(prs, d):
@@ -281,7 +290,7 @@ def s_main_results(prs, d):
             else:
                 m, lo, hi = d["diff"][(model, f"{cond} - rolsuz", "rouge1")]
                 delta = f"{m:+.3f} [{lo:+.3f}, {hi:+.3f}]"
-                verdict = real(lo, hi) + (", worse" if hi < 0 else "")
+                verdict = real(lo, hi) + (", lower" if hi < 0 else "")
             rows.append([f"{model} · {COND[cond]}", f"{m1:.3f} [{lo1:.3f}, {hi1:.3f}]", f"{m2:.3f}", f"{ml:.3f}",
                          delta, verdict])
             if cond == "predicted":
@@ -289,10 +298,10 @@ def s_main_results(prs, d):
     table(s, 0.55, 1.7, [3.75, 2.35, 1.05, 1.05, 2.9, 1.15], rows, row_h=0.5, size=11.5, bold_rows=bold)
     small(s, 0.55, 5.4, 12.2, 1.5, [
         f"n = {d['n_dialogues']} dialogues per row; CIs from bootstrap over dialogues (rows) and paired bootstrap "
-        "(Δ), 2,000 resamples, seed 0. Bold: the full pipeline (labels from our classifier).",
-        [("Qwen2.5-7B: ", True), ("the labels make the note worse, and the difference is real (CI below 0). ", False),
-         ("Qwen3.5-9B: ", True), ("no real difference. Gold and predicted labels give almost the same notes "
-                                  "(39 of 40 dialogues get identical input).", False)],
+        "(Δ), 2,000 resamples, seed 0. Bold: labels predicted by our classifier on ACI-Bench transcripts.",
+        [("Qwen2.5-7B: ", True), ("the labels lower ROUGE-1, and the difference is real (CI below 0). ", False),
+         ("Qwen3.5-9B: ", True), ("no real difference. Gold and predicted labels give identical notes on "
+                                  "39 of 40 dialogues.", False)],
     ], size=12, gap=6)
     notes(s, "Slide 10 (~1 min 15 s, Akif): One row per system. The baseline is no labels. With Qwen2.5 both "
              "label conditions are about 0.033 ROUGE-1 worse and the CI excludes zero, so that difference is "
@@ -300,48 +309,75 @@ def s_main_results(prs, d):
              "so the classifier's errors are not what drives the result.")
 
 
+def s_sentence_errors(cond, folder="final_outputs"):
+    """Surface errors in the S section, one category per sentence (first match wins), per dialogue.
+
+    repeat: a sentence of >= 4 words already written in the same note; broken: a split contraction
+    ("did n't"); filler: "uh" / "um". Sentence splitting as in notes/compare_notes.py."""
+    out = {}
+    for path in sorted(glob.glob(R("notes", folder, f"*_{cond}.json"))):
+        seen, found = set(), []
+        for sent in sentences(json.load(open(path, encoding="utf-8"))["S"]):
+            low = sent.lower()
+            key = tuple(re.findall(r"[a-z0-9]+", low))
+            if len(key) >= 4 and key in seen:
+                found.append("repeat")
+                continue
+            seen.add(key)
+            if re.search(r"\s+n't\b", low):
+                found.append("broken")
+            elif re.search(r"\b(uh|um)\b", low):
+                found.append("filler")
+        out[os.path.basename(path).split("_")[0]] = found
+    return out
+
+
 def s_errors(prs, d):
-    fin, base_ = d["notes"][("Qwen2.5-7B", "predicted")], d["notes"][("Qwen2.5-7B", "rolsuz")]
+    fin, base_ = s_sentence_errors("predicted"), s_sentence_errors("rolsuz")
+    bp_f = {x[0] for x in WRONG_BP if x[2] != x[1]}
+    bp_b = {x[0] for x in WRONG_BP if x[3] != x[1]}
 
-    def tot(rows, key):
-        return sum(int(r[key]) for r in rows)
+    def n(x, cat):
+        return sum(v.count(cat) for v in x.values())
 
-    def echo(rows):
-        return sum(float(r["ratio"]) >= 0.5 for r in rows)
+    def total(x, bp):
+        return sum(map(len, x.values())) + len(bp)
 
-    s = base(prs, "ERROR ANALYSIS", "Labels add copying errors")
-    cats = [("Category (final system: Qwen2.5-7B + predicted labels)", "Final", "Baseline",
-             "Example from a final-system note"),
-            ("First-person sentence in S (patient copied, not summarised)", tot(fin, "first_person"),
-             tot(base_, "first_person"), "D2N104: “i felt absolutely horrible until i took it again a week later.”"),
-            ("Spoken-language residue (fillers, split words)", tot(fin, "asr_markers"), tot(base_, "asr_markers"),
-             "D2N119: “… i went to my aunt's house i i had a flare …”"),
-            ("Transcript echo (note ≥ 50% of the transcript)", echo(fin), echo(base_),
-             "D2N120: note is 79% of the transcript; 19 of 28 S sentences in first person"),
-            ("Wrong number (found by reading, not counted)", "—", "—",
-             "D2N110: “one ten over sixty five” → 140/65 with labels, 110/65 without")]
-    total_f = tot(fin, "first_person") + tot(fin, "asr_markers") + echo(fin)
-    total_b = tot(base_, "first_person") + tot(base_, "asr_markers") + echo(base_)
-    table(s, 0.55, 1.65, [4.3, 0.85, 1.0, 6.05], [list(map(str, r)) for r in cats], row_h=0.52, size=10.5)
-    small(s, 0.55, 4.4, 7.2, 2.5, [
-        f"{total_f} counted errors in the 40 final-system notes vs {total_b} for the baseline (no labels), found "
-        "with the checks in notes/compare_notes.py.",
-        "Changed vs baseline: first-person copying doubles and echoes triple; number errors appear in both.",
+    def in_notes(x, bp):
+        return len({k for k, v in x.items() if v} | bp)
+
+    tf, tb_ = total(fin, bp_f), total(base_, bp_b)
+    top = fin["D2N120"].count("repeat")
+    s = base(prs, "ERROR ANALYSIS", "More errors with labels, in only a few notes")
+    rows = [["Error in the note (Qwen2.5-7B)", "Predicted labels", "No labels (baseline)", "Example, final system"],
+            ["Repeated sentence in S", n(fin, "repeat"), n(base_, "repeat"), "D2N120: “i used to like playing golf.” written again"],
+            ["Broken contraction in S", n(fin, "broken"), n(base_, "broken"), "D2N104: “i did n't know that.”"],
+            ["Filler kept in S", n(fin, "filler"), n(base_, "filler"), "D2N097: “um , mostly virtually , um , but …”"],
+            ["Wrong blood pressure", len(bp_f), len(bp_b), "D2N110: “one ten over sixty five” → 140/65"],
+            ["Total", tf, tb_, f"in {in_notes(fin, bp_f)} of 40 notes vs {in_notes(base_, bp_b)} of 40"]]
+    table(s, 0.55, 1.65, [3.6, 1.75, 2.05, 4.85], [list(map(str, x)) for x in rows], row_h=0.46, size=12, bold_rows=(5,))
+    label(s, 0.55, 4.62, 7.0, "WHAT CHANGED COMPARED WITH THE BASELINE")
+    small(s, 0.55, 4.96, 7.2, 2.0, [
+        f"Repetition causes most of the increase, and one note (D2N120) has {top} of the {n(fin, 'repeat')} repeats. "
+        "This is a few bad notes, not a general shift.",
+        "Fillers do not increase. One wrong blood pressure (D2N116) occurs with and without labels.",
+        "How counted: fixed rules, one category per sentence; every blood pressure spoken in the 40 transcripts was "
+        "compared with the note. Clinical errors were not annotated.",
     ], size=11.5, gap=6)
-    card(s, 7.95, 4.3, 4.85, 2.6, accent=MINT)
-    label(s, 8.15, 4.42, 4.5, "ROLE ERRORS · 30 REVIEWED IN CONTEXT (LLM-ASSISTED)")
-    small(s, 8.15, 4.78, 4.5, 2.1, [
+    card(s, 7.95, 4.62, 4.85, 2.35, accent=MINT)
+    label(s, 8.15, 4.7, 4.5, "ROLE MODULE · 30 ERRORS, LLM-CATEGORISED")
+    small(s, 8.15, 5.04, 4.5, 1.9, [
         [("17  short back-channel ", True), ("“okay .”, “bye .”", False)],
-        [("5  content overlap ", True), ("both speakers say similar things", False)],
-        [("5  ACI-Bench label error ", True), ("D2N114: “good morning julie …” tagged Patient", False)],
+        [("5  content overlap ", True), ("either speaker could say it", False)],
+        [("5  dataset tag error ", True), ("D2N114: “good morning julie …” = Patient", False)],
         [("3  patient says “you” ", True), ("addresses the doctor directly", False)],
-        "Per-utterance model; pooling per speaker removes these: 1 test error, itself a label error.",
+        "Sampled from the per-utterance model, not the final one.",
     ], size=10.5, gap=3)
-    notes(s, f"Slide 12 (~1 min 15 s, Akif): We counted {total_f} errors in the final system's 40 notes, against "
-             f"{total_b} for the baseline. With labels the smaller model copies the patient in the first person "
-             "twice as often and sometimes echoes the whole transcript; number errors appear with and without "
-             "labels. On the role side, 30 sampled utterance errors, reviewed in context with an LLM's help, are mostly short back-channels; pooling "
-             "per speaker removes them.")
+    notes(s, f"Slide 12 (~1 min 15 s, Akif): We count {tf} errors in the final system's notes and {tb_} without labels. "
+             f"Most of the increase is repeated sentences, and {top} of them are in one note, D2N120. So labels do not shift "
+             "every note; they sometimes break one badly. We also compared every blood pressure said in the transcripts "
+             "with the notes: three wrong with labels, one without. On the role side an LLM categorised 30 sampled "
+             "utterance errors; most are short back-channels.")
 
 
 def s_demo(prs):
@@ -361,7 +397,7 @@ def s_demo(prs):
     para(tb.text_frame, True, [("IF THE LIVE DEMO FAILS", BODY_FONT, 12, True, MINT)])
     para(tb.text_frame, False, [("Appendix A7 holds a screenshot of the roles view.", BODY_FONT, 13, False, WHITE)],
          space_before=6, line_spacing=1.1)
-    para(tb.text_frame, False, [("Without an LLM the demo does not crash: it shows a sample note and says so.",
+    para(tb.text_frame, False, [("If the LLM cannot be reached, the demo shows a sample note and says so.",
                                  BODY_FONT, 13, False, WHITE)], space_before=10, line_spacing=1.1)
     para(tb.text_frame, False, [(REPO, BODY_FONT, 12, True, MINT)], space_before=14)
     notes(s, "Slide 13 (~1 min 30 s, Akif): Open the gradio.live link started about 15 minutes earlier "
@@ -373,27 +409,29 @@ def s_conclusion(prs, d):
     roles = d["roles"]["results"]["tfidf_lr"]["test"]
     q = d["diff"][("Qwen2.5-7B", "predicted - rolsuz", "rouge1")]
     s = base(prs, "CONCLUSION AND LIMITATIONS", "Roles are easy to recover but do not help the note")
-    cols = [("ANSWER", TEAL, [f"No. Labels lower ROUGE-1 by {abs(q[0]):.3f} with Qwen2.5-7B (real) and leave "
-                              "Qwen3.5-9B unchanged."]),
-            ("SUPPORTED", TEAL, [f"Roles are recoverable from text: doctor found in {pct(roles['accuracy'])} of test "
-                                 "encounters.",
-                                 "Classifier errors do not matter here: predicted ≈ gold labels."]),
-            ("REFUTED", MINT, ["“Labels help the LLM separate complaint from question.” With labels the smaller "
-                               "model copies the dialogue instead."]),
-            ("LIMITATIONS", MINT, ["English only; 40 dialogues; one prompt, two models, one generation each.",
-                                   "ROUGE measures overlap, not clinical correctness; errors counted automatically "
-                                   "plus spot reading."]),
-            ("NEXT", TEAL2, ["Change the prompt (ask for a third-person summary) rather than the input.",
-                             "Run the anonymous A/B condition and a human error count on numbers and negation."])]
+    utt = d["roles"]["results"]["utterance_tfidf_lr"]["test"]["accuracy"]
+    pooled = d["roles"]["results"]["utterance_model_speaker_mean"]["test"]["accuracy"]
+    cols = [("ANSWER", TEAL, [f"No. With labels, ROUGE-1 is {abs(q[0]):.3f} lower for Qwen2.5-7B (real) and not "
+                              "measurably different for Qwen3.5-9B."]),
+            ("SUPPORTED", TEAL, [f"The doctor is found from text alone in {pct(roles['accuracy'])} of test encounters.",
+                                 f"Roles must be decided per speaker: {pct(utt)} of single utterances are right, "
+                                 f"but averaged per speaker {pct(pooled)} of encounters."]),
+            ("REFUTED / NOT TESTED", MINT, ["Refuted: labels raise ROUGE for these models with this prompt.",
+                                            "Not tested: labels reduce who-said-what errors; turn structure alone "
+                                            "(anonymous A/B) gives most of the gain."]),
+            ("LIMITATIONS", MINT, ["English only; 40 dialogues; one prompt, two models. Roles scored on transcripts with speakers already "
+                                   "separated; audio-to-note not scored end to end.",
+                                   "ROUGE measures word overlap, not clinical correctness; no human quality rating."]),
+            ("NEXT", TEAL2, ["Count who-said-what errors by hand (two people) and run the anonymous A/B condition.",
+                             "Ask for a third-person summary in the prompt."])]
     pos = [(0.55, 1.65, 6.05), (6.75, 1.65, 6.05), (0.55, 3.45, 6.05), (6.75, 3.45, 6.05), (0.55, 5.25, 12.25)]
     for (x, y, w), (head, col, items) in zip(pos, cols):
         card(s, x, y, w, 1.65, accent=col)
         label(s, x + 0.25, y + 0.1, w - 0.4, head)
         lines(s, x + 0.25, y + 0.45, w - 0.4, 1.15, items, size=12, gap=4)
-    notes(s, "Slide 14 (~1 min, Akif): The answer is no. What the results support: roles can be recovered from "
-             "text, and classifier errors do not matter for the note. What they refute: that labels help the LLM "
-             "separate complaints from questions. Main limits: English, 40 dialogues, ROUGE. Next we would change "
-             "the prompt instead of the input. Thank you; questions.")
+    notes(s, "Slide 14 (~1 min, Akif): The answer is no. Supported: roles can be recovered from text, and must be "
+             "decided per speaker. Refuted: that labels raise ROUGE here. Not tested: whether labels reduce who-said-what "
+             "errors, because the two-person checklist and the A/B condition were not done. That is our next step. Thank you; questions.")
 
 
 # ------------------------------------------------------------------ appendix
@@ -412,9 +450,9 @@ def a1_abstract(prs, d):
             f"frozen prompt. The classifier finds the doctor in {round(roles['accuracy'] * 40)} of 40 frozen test "
             f"encounters ({pct(roles['accuracy'])}). On the same {d['n_dialogues']} dialogues, labels from the "
             f"classifier change ROUGE-1 by {q[0]:+.3f} (95% CI {q[1]:+.3f} to {q[2]:+.3f}) with Qwen2.5-7B and by "
-            f"{q35[0]:+.3f} ({q35[1]:+.3f} to {q35[2]:+.3f}) with Qwen3.5-9B. The labels do not help; with the "
-            f"smaller model they make it copy the dialogue in the first person. Speaker roles are useful to the "
-            f"reader of a transcript, not to the note generator.")
+            f"{q35[0]:+.3f} ({q35[1]:+.3f} to {q35[2]:+.3f}) with Qwen3.5-9B. A repeated Qwen2.5-7B run gave a similar "
+            f"result. For prompt-only note generation with these models, speaker labels do not improve the note as measured by ROUGE; "
+            f"whether they reduce who-said-what errors remains untested.")
     assert len(text.split()) <= 150, len(text.split())
     s = appendix(prs, "A1", "Abstract")
     card(s, 0.55, 1.65, 12.25, 5.25)
@@ -424,7 +462,7 @@ def a1_abstract(prs, d):
 
 
 def a2_notes(prs, d):
-    s = appendix(prs, "A2", "Full results (1/2): note experiment, all conditions")
+    s = appendix(prs, "A2", "Full results (1/3): note experiment, all conditions")
     head = ["Model · input", "R-1 mean ± sd", "R-1 95% CI", "R-2 mean ± sd", "R-L mean ± sd", "note/transcr.",
             "1st-person S", "residue"]
     rows = [head]
@@ -441,21 +479,22 @@ def a2_notes(prs, d):
                          f"{st.mean(int(x['asr_markers']) for x in r):.2f}"])
     table(s, 0.55, 1.6, [3.3, 1.45, 1.45, 1.45, 1.45, 1.15, 1.0, 1.0], rows, row_h=0.42, size=10)
     small(s, 0.55, 4.7, 12.2, 2.3, [
-        [("Dev: ", True), ("none — the note experiment has no dev split; the prompt was written on 3 ACI-Bench train "
+        [("Dev: ", True), ("none — the note experiment has no dev split; the prompt was tried on 3 ACI-Bench train "
                            "dialogues (D2N050, D2N053, D2N060: mean R-1 0.479 with labels vs 0.481 without) and "
                            "then frozen.", False)],
         [("Hyperparameters: ", True), ("Qwen2.5-7B-Instruct and Qwen3.5-9B (thinking off), 4-bit (bitsandbytes), "
                                        "greedy decoding, max 1,500 new tokens (retry 2,500), prompt notes/istem_v1.txt, "
                                        "JSON output S/O/A/P.", False)],
         [("Compute: ", True), ("Google Colab T4 (16 GB); about 1 hour per model for 120 notes.", False)],
-        "Per-note values and every paired contrast: results/kisi3_final_notes.csv and .md.",
+        [("Second Qwen2.5-7B run ", True), ("(another transformers version), R-1 " + RUN1 + ". Same conclusion.", False)],
+        "Residue counts include ordinary contractions. Per-note values and all contrasts: results/kisi3_final_notes.csv, .md.",
     ], size=11, gap=4)
 
 
 def a2_roles(prs, d):
     r = d["roles"]["results"]
     b = d["bert"]["bert_summary"]
-    s = appendix(prs, "A2", "Full results (2/2): roles and ASR, dev and test")
+    s = appendix(prs, "A2", "Full results (2/3): roles and ASR, dev and test")
 
     def acc(k, split):
         v = r[k][split]
@@ -470,18 +509,24 @@ def a2_roles(prs, d):
             ["TF-IDF + LR, pooled per speaker (ours)", acc("tfidf_lr", "dev"), acc("tfidf_lr", "test")],
             ["TF-IDF + LR, per utterance (utterance acc.)", acc("utterance_tfidf_lr", "dev"),
              acc("utterance_tfidf_lr", "test")],
+            ["TF-IDF + LR, per utterance, averaged per speaker", acc("utterance_model_speaker_mean", "dev"),
+             acc("utterance_model_speaker_mean", "test")],
             ["BERT-base, per utterance, 3 seeds (utt. acc.)", rng(b["dev"]["utterance"]), rng(b["test"]["utterance"])],
-            ["BERT-base, speaker mean, 3 seeds", rng(b["dev"]["speaker_mean"]), rng(b["test"]["speaker_mean"])]]
-    table(s, 0.55, 1.6, [4.3, 2.3, 2.3], rows, row_h=0.42, size=10.5, bold_rows=(3,))
+            ["BERT-base, averaged per speaker, 3 seeds *", rng(b["dev"]["speaker_mean"]), rng(b["test"]["speaker_mean"])]]
+    table(s, 0.55, 1.6, [4.3, 2.3, 2.3], rows, row_h=0.375, size=10.5, bold_rows=(3,))
     pm = d["primock"]["A_full_transcript_speaker_accuracy"]["assign_roles"]
     asr = {}
     for m, rows_ in d["asr"].items():
         asr[m] = (sum(int(x["dogru_n"]) for x in rows_), sum(int(x["cumle"]) for x in rows_), len(rows_))
+    same = {x["muayene"] for x in d["asr"]["medium"]}
+    sub = [x for x in d["asr"]["small"] if x["muayene"] in same]
+    sm10 = 100 * sum(int(x["dogru_n"]) for x in sub) / sum(int(x["cumle"]) for x in sub)
     card(s, 9.65, 1.6, 3.15, 3.0, accent=MINT)
     label(s, 9.85, 1.72, 2.9, "ASR + DIARIZATION (PRIMOCK57)")
     small(s, 9.85, 2.1, 2.85, 2.4, [f"Whisper {m}: {c / t * 100:.1f}% speaker accuracy ({c:,}/{t:,} utterances, "
                                     f"{k} consultations)" for m, (c, t, k) in asr.items()]
-          + [f"Roles out of domain: {pm['accuracy'] * 100:.0f}% of {pm['n']} PriMock57 consultations"], size=10.5, gap=5)
+          + [f"Whisper small on the same 10: {sm10:.1f}%",
+             f"Roles out of domain: {pm['accuracy'] * 100:.0f}% of {pm['n']} PriMock57 consultations"], size=10, gap=4)
     hp = d["bert"]["hyperparameters"]
     small(s, 0.55, 4.75, 12.2, 2.2, [
         [("TF-IDF + LR: ", True), ("word 1–2-grams (max 30k) + char 3–5-grams (max 50k), min_df 2, logistic "
@@ -489,6 +534,9 @@ def a2_roles(prs, d):
         [("BERT-base-uncased: ", True), (f"lr {hp['lr']}, {hp['epochs']} epochs, batch {hp['batch']}, max_len "
                                          f"{hp['max_len']}, warmup {hp['warmup']}, weight decay {hp['weight_decay']}, "
                                          f"seeds {hp['seeds']}; Apple MPS.", False)],
+        [("* Correction: ", True), ("D2N076 (dev) and D2N099 (test) have no patient lines left, and the BERT script counts such "
+                                    "encounters as wrong. On encounters with both speakers BERT and our model tie: 18/19 dev, "
+                                    "38/39 test.", False)],
         [("ASR: ", True), ("WhisperX small (and medium) + alignment, pyannote speaker-diarization-community-1, "
                            "pretrained, no training; Colab T4.", False)],
         "CIs: encounter bootstrap, 2,000 resamples, seed 0. Details: results/kisi4_role_eval.json, "
@@ -496,24 +544,66 @@ def a2_roles(prs, d):
     ], size=10.5, gap=4)
 
 
-def a3_changes(prs):
-    s = appendix(prs, "A3", "Changes since the mid-project")
+def a2_robust(prs, d):
+    pm = d["primock"]
+    cv = json.load(open(R("results", "kisi2_role_metrics.json")))
+    s = appendix(prs, "A2", "Full results (3/3): role robustness")
+
+    def acc(v):
+        return f"{v['accuracy'] * 100:.1f}% [{v['ci95'][0] * 100:.1f}, {v['ci95'][1] * 100:.1f}], n = {v['n']}"
+
+    A, B, B2, C, D = (pm[k] for k in ("A_full_transcript_speaker_accuracy", "B_first_minutes", "B2_first_utterances",
+                                      "C_simulated_diarization_5min", "D_real_asr_output"))
+    rows = [["PriMock57, our model unless noted", "Consultations correct [95% CI]"],
+            ["Full transcript", acc(A["assign_roles"])],
+            ["Full transcript, rule: first speaker", acc(A["first_speaker"])],
+            ["Full transcript, rule: says “you” more", acc(A["you_ratio"])]]
+    rows += [[f"First {k.split('_')[0]} min", acc(v)] for k, v in B.items()]
+    rows += [[f"First {k.split('_')[0]} utterances", acc(v)] for k, v in B2.items()]
+    table(s, 0.55, 1.6, [3.6, 3.6], rows, row_h=0.34, size=10)
+    sim = [["Simulated diarization errors (20 seeds)", "Doctor found", "Utterance role acc."]]
+    sim += [[f"{k} the measured error rate", f"{C[k]['mapping_accuracy_mean'] * 100:.1f}%",
+             f"{C[k]['utterance_role_accuracy_mean'] * 100:.1f}%"] for k in C if re.fullmatch(r"\d+x", k)]
+    table(s, 8.0, 1.6, [2.6, 1.0, 1.2], sim, row_h=0.44, size=9.5)
+    g, h = cv["group_5fold"], cv["holdout"]
+    small(s, 8.0, 4.2, 4.8, 2.7, [
+        [("Real ASR output: ", True), (f"one recording, {D['utterance_role_accuracy'] * 100:.1f}% of "
+                                       f"{D['segments_with_gold']} segments; both speakers mapped correctly.", False)],
+        [("ACI-Bench train, 5-fold by encounter: ", True), (f"{g['accuracy_mean'] * 100:.1f}% ± "
+                                                            f"{g['accuracy_std'] * 100:.1f}.", False)],
+        [("Internal hold-out: ", True), (f"{h['accuracy'] * 100:.0f}% of 28 speaker documents.", False)],
+        "Flip probability in the simulation is capped at 50%.",
+    ], size=10.5, gap=5)
+
+
+def a3_changes(prs, d):
+    q, q35 = (d["diff"][(m, "rollu - rolsuz", "rouge1")] for m in ("Qwen2.5-7B", "Qwen3.5-9B"))
+    s = appendix(prs, "A3", "Changes since the mid-project (1/2): then vs now")
+    rows = [["", "Mid-project (Nov 11)", "Final"],
+            ["Question", "Do speaker labels improve the note?", "unchanged"],
+            ["Data (notes)", "3 exploratory train dialogues", "40 frozen ACI-Bench test dialogues, 2,032 utterances"],
+            ["Conditions", "gold labels, no labels", "gold labels, no labels, labels from our classifier"],
+            ["Models", "Qwen2.5-7B-Instruct, 4-bit", "+ Qwen3.5-9B, 4-bit, thinking off; same frozen prompt"],
+            ["Notes", "6", "240"],
+            ["Statistics", "none (n = 3)", "paired bootstrap over dialogues, 2,000 resamples, seed 0"],
+            ["Result (ROUGE-1)", "flat: 0.479 with vs 0.481 without",
+             f"Qwen2.5 {q[0]:+.3f} [{q[1]:+.3f}, {q[2]:+.3f}]; Qwen3.5 {q35[0]:+.3f} [{q35[1]:+.3f}, {q35[2]:+.3f}]"],
+            ["Roles", "TF-IDF + LR vs simple rules", "+ BERT (3 seeds), PriMock57 out of domain, 30-error review"],
+            ["Demo", "pasted text", "+ audio input, with/without-roles comparison, warnings"]]
+    table(s, 0.55, 1.6, [1.9, 4.1, 6.25], rows, row_h=0.44, size=11)
+    small(s, 0.55, 6.2, 12.2, 0.8, [[("Mid-project feedback: ", True), (FEEDBACK, False)]], size=12)
+    s = appendix(prs, "A3", "Changes since the mid-project (2/2): plan vs done")
     rows = [["Mid-project plan", "Final"],
             ["With/without labels on the 40 frozen test dialogues; ROUGE + BERTScore",
-             "Done with ROUGE; BERTScore dropped (model download stalled on Colab)"],
-            ["Anonymous A/B labels as a third condition", "Not run; predicted labels and a second model added instead"],
-            ["Attribution-error checklist, 2 people label 10 notes", "Not done; automatic structural checks + spot reading"],
+             "Done with ROUGE; BERTScore dropped (model download stalled)"],
+            ["Anonymous A/B labels as a third condition", "Not run"],
+            ["Attribution-error checklist, 2 people label 10 notes", "Not done; automatic checks and spot reading only"],
             ["BERT role classifier vs TF-IDF on the frozen test", "Done (3 seeds)"],
-            ["Hand-check 30 utterance errors; roles on diarized ASR output", "Done; the 30-error review was LLM-assisted"],
-            ["Predicted vs gold roles into the note", "Done (predicted condition)"],
+            ["Hand-check 30 utterance errors", "Categorised by an LLM (Claude) in context"],
+            ["Roles on diarized ASR output", "One recording only, plus simulated diarization noise"],
+            ["Predicted vs gold roles into the note", "Done"],
             ["Audio input in the demo; report skeleton", "Done"]]
-    table(s, 0.55, 1.6, [6.3, 5.95], rows, row_h=0.44, size=11)
-    small(s, 0.55, 5.3, 12.2, 1.6, [
-        [("Question: ", True), ("unchanged. ", False), ("Data: ", True),
-         ("3 exploratory train dialogues → the 40 frozen test dialogues. ", False),
-         ("Method: ", True), ("added Qwen3.5-9B as a second model; prompt unchanged.", False)],
-        [("Mid-project feedback: ", True), (FEEDBACK, False)],
-    ], size=11.5, gap=6)
+    table(s, 0.55, 1.6, [6.3, 5.95], rows, row_h=0.46, size=11)
 
 
 def a4_references(prs):
@@ -531,17 +621,17 @@ def a5_repro(prs):
     small(s, 0.55, 1.6, 12.2, 5.3, [
         [("Repository: ", True), ("https://" + REPO, False)],
         [("Main results table, one command (from the saved notes):", True)],
-        "    python -m notes.eval_final --notes-dir notes/final_outputs notes/final_outputs_qwen35   "
-        "→ results/kisi3_final_notes.md",
+        "    python -m notes.eval_final --notes-dir notes/final_outputs notes/final_outputs_qwen35 && python -m app.build_final_deck",
+        "    → means and Δ in results/kisi3_final_notes.md; row CIs and slide 10 in results/Team17_FinalPresentation.pptx",
         [("Regenerate the notes (GPU, Colab T4): ", True),
-         ("python -m notes.run_final --model qwen2.5  and  --model qwen3.5  (notes/colab_final.ipynb)", False)],
-        [("Role results: ", True), ("make reproduce  (roles.train_roles, eval.role_eval)", False)],
+         ("python -m notes.run_final --model qwen2.5 --force  and  --model qwen3.5 --force  (notes/colab_final.ipynb)", False)],
+        [("Role results: ", True), ("python -m roles.train_roles, then python -m eval.role_eval; BERT: python -m eval.bert_role_eval", False)],
         [("This deck and the report: ", True), ("python -m app.build_final_deck · python report/build_report.py", False)],
-        [("Seeds: ", True), ("bootstrap seed 0, 2,000 resamples; BERT seeds 0, 1, 2; note decoding greedy "
+        [("Seeds: ", True), ("bootstrap 0 (2,000 resamples); BERT 0, 1, 2; logistic regression 42; diarization noise 0–19; note decoding greedy "
                              "(no sampling).", False)],
         [("Library versions: ", True), ("Python 3.12.4; numpy 2.5.4, scipy 1.18.1, scikit-learn 1.9.1, "
-                                        "rouge-score 0.1.2, python-pptx 1.0.2 (requirements.txt); transformers ≥ 5.27 "
-                                        "with bitsandbytes 4-bit for the LLMs; whisperx + pyannote.audio on Colab.", False)],
+                                        "rouge-score 0.1.2, python-pptx 1.0.2 (requirements.txt); transformers "
+                                        "≥ 5.27 + bitsandbytes for the LLMs and whisperx + pyannote.audio on Colab (exact versions not recorded).", False)],
         [("Frozen inputs: ", True), ("roles/predicted/test/*.json (40 dialogues), notes/istem_v1.txt (prompt).", False)],
     ], size=12, gap=8)
 
@@ -560,6 +650,8 @@ def a6_contrib(prs):
                                     (ai.get(name, "none"), BODY_FONT, 9.5, False, MUTED)], space_before=3,
              line_spacing=1.02)
         y += 1.38
+    small(s, 0.55, 7.05, 12, 0.3, ["Slide numbers in the AI-use rows refer to the earlier deck: slide 4 is now 5, "
+                                   "5–6 are now 6–7."], size=9)
 
 
 def a7_demo(prs):
@@ -567,7 +659,7 @@ def a7_demo(prs):
     s.shapes.add_picture(R("report", "figures", "demo_roles_warning.png"), Inches(0.55), Inches(1.6),
                          width=Inches(7.3))
     small(s, 8.2, 1.7, 4.6, 3, ["Real role classifier on a four-utterance conversation. The interface is in "
-                                "Turkish: Doktor = Doctor, Hasta = Patient. The yellow box warns that role "
+                                "Turkish: Doktor = Doctor, Hasta = Patient. The warning above the transcript says that role "
                                 "decisions on dialogues shorter than ten utterances are unreliable."], size=12)
 
 
@@ -593,11 +685,15 @@ def main():
     a1_abstract(prs, d)
     a2_notes(prs, d)
     a2_roles(prs, d)
-    a3_changes(prs)
+    a2_robust(prs, d)
+    a3_changes(prs, d)
     a4_references(prs)
     a5_repro(prs)
     a6_contrib(prs)
     a7_demo(prs)
+    for i, s in enumerate(prs.slides, 1):
+        tb = textbox(s, 12.45, 7.08, 0.7, 0.3)
+        para(tb.text_frame, True, [(str(i), BODY_FONT, 10, False, MUTED)], align=PP_ALIGN.RIGHT)
     out = R("results", "Team17_FinalPresentation.pptx")
     prs.save(out)
     print("->", out, len(prs.slides._sldIdLst), "slides (14 talk + appendix)")

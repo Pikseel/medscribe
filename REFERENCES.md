@@ -11,9 +11,12 @@ The Project Card uses the following complete references. Links point to the pape
 7. Max Bain, Jaesung Huh, Tengda Han, and Andrew Zisserman. 2023. “WhisperX: Time-Accurate Speech Transcription of Long-Form Audio.” *Proceedings of Interspeech 2023*. https://doi.org/10.21437/Interspeech.2023-78
 8. Hervé Bredin, Ruiqing Yin, Juan Manuel Coria, Gregory Gelly, Pavel Korshunov, Marvin Lavechin, Diego Fustes, Hadrien Titeux, Wassim Bouaziz, and Marie-Philippe Gill. 2020. “pyannote.audio: Neural Building Blocks for Speaker Diarization.” *Proceedings of ICASSP 2020*, 7124–7128. https://doi.org/10.1109/ICASSP40776.2020.9052974
 9. Nathan Brake and Thomas Schaaf. 2024. “Comparing Two Model Designs for Clinical Note Generation; Is an LLM a Useful Evaluator of Consistency?” *Findings of the Association for Computational Linguistics: NAACL 2024*, 352–363. https://doi.org/10.18653/v1/2024.findings-naacl.25
-10. Hanyin Wang, Chufan Gao, Bolun Liu, Qiping Xu, Guleid Hussein, Mohamad El Labban, Kingsley Iheasirim, Hariprasad Korsapati, Chuck Outcalt, and Jimeng Sun. 2025. “Towards Adapting Open-Source Large Language Models for Expert-Level Clinical Note Generation.” *Findings of the Association for Computational Linguistics: ACL 2025*, 12084–12117. https://doi.org/10.18653/v1/2025.findings-acl.626
+10. Hanyin Wang, Chufan Gao, Bolun Liu, Qiping Xu, Guleid Hussein, Mohamad El Labban, Kingsley Iheasirim, Hariprasad Reddy Korsapati, Chuck Outcalt, and Jimeng Sun. 2025. “Towards Adapting Open-Source Large Language Models for Expert-Level Clinical Note Generation.” *Findings of the Association for Computational Linguistics: ACL 2025*, 12084–12117. https://doi.org/10.18653/v1/2025.findings-acl.626
 11. Junda Wang, Zonghai Yao, Zhichao Yang, Huixue Zhou, Rumeng Li, Xun Wang, Yucheng Xu, and Hong Yu. 2024. “NoteChat: A Dataset of Synthetic Patient-Physician Conversations Conditioned on Clinical Notes.” *Findings of the Association for Computational Linguistics: ACL 2024*, 15183–15201. https://doi.org/10.18653/v1/2024.findings-acl.901
 12. Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2019. “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding.” *Proceedings of NAACL-HLT 2019*, 4171–4186. https://doi.org/10.18653/v1/N19-1423
+13. Qwen Team. 2024. “Qwen2.5 Technical Report.” arXiv:2412.15115. https://doi.org/10.48550/arXiv.2412.15115
+14. Qwen Team. 2026. “Qwen3.5-9B.” Model card, Hugging Face. https://huggingface.co/Qwen/Qwen3.5-9B
+15. Chin-Yew Lin. 2004. “ROUGE: A Package for Automatic Evaluation of Summaries.” *Text Summarization Branches Out*, 74–81. https://aclanthology.org/W04-1013/
 
 ## Dataset licences
 
