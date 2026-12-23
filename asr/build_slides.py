@@ -38,11 +38,11 @@ def s_asr(prs):
              (pct(long_), "on utterances of 1 second or longer"),
              (pct(short), "on short utterances (< 1 s): “yes”, “mm-hm”, interruptions"),
              (f"{small_same * 100:.1f} / {_acc(medium) * 100:.1f}",
-              "% with Whisper small / medium: no meaningful gain, so we keep small")]
+              "% with Whisper small / medium on the same 10 consultations: no clear gain, so we keep small")]
     x = 0.55
     for num, text in stats:
         card(s, x, 1.75, 2.95, 1.9)
-        stat(s, x + 0.2, 1.95, num, text, w=2.6, size=30)
+        stat(s, x + 0.2, 1.95, num, text, w=2.6, size=24 if "/" in num else 30)
         x += 3.1
 
     card(s, 0.55, 3.95, 6.05, 2.9)

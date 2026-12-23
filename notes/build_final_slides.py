@@ -68,14 +68,14 @@ def _load():
 def s_notes_design(prs):
     """Slide 7 (~1 min): the ablation — same prompt/model, only the speaker prefix changes."""
     d = _load()
-    s = base(prs, "NOTE GENERATION · ABLATION DESIGN", "One frozen prompt, only the speaker prefix changes")
+    s = base(prs, "NOTE GENERATION · ABLATION DESIGN", "One frozen prompt; only the prefix changes")
 
     conds = [
-        ("ROLLU · WITH GOLD LABELS", ["Doctor: any fever?", "Patient: no."],
+        ("GOLD LABELS", ["Doctor: any fever?", "Patient: no."],
          "Gold Doctor: / Patient: tags from ACI-Bench."),
-        ("ROLSUZ · NO LABELS", ["any fever?", "no."],
+        ("NO LABELS (BASELINE)", ["any fever?", "no."],
          "The same utterances in the same order; the model infers who speaks."),
-        ("PREDICTED · CLASSIFIER LABELS", ["Doctor: any fever?", "Patient: no."],
+        ("PREDICTED LABELS (OUR CLASSIFIER)", ["Doctor: any fever?", "Patient: no."],
          "Prefixes from our role classifier (97.5% speaker accuracy)."),
     ]
     for i, (head, sample, caption) in enumerate(conds):
@@ -134,16 +134,16 @@ def s_notes_results(prs):
 
     q25, q35 = diff[("Qwen2.5-7B-Instruct", "rouge1")], diff[("Qwen3.5-9B", "rouge1")]
     stat(s, 0.65, 1.55, f"{q25[0]:+.3f}",
-         f"ROUGE-1 with − without labels, Qwen2.5-7B · 95% CI [{q25[1]:+.3f}, {q25[2]:+.3f}]",
+         f"ROUGE-1, gold labels − no labels, Qwen2.5-7B · 95% CI [{q25[1]:+.3f}, {q25[2]:+.3f}]",
          w=6.0, size=40)
     stat(s, 6.75, 1.55, f"{q35[0]:+.3f}",
-         f"ROUGE-1 with − without labels, Qwen3.5-9B · 95% CI [{q35[1]:+.3f}, {q35[2]:+.3f}]",
+         f"ROUGE-1, gold labels − no labels, Qwen3.5-9B · 95% CI [{q35[1]:+.3f}, {q35[2]:+.3f}]",
          w=6.0, size=40)
 
     label(s, 0.55, 2.62, 7.6,
-          f"ROUGE-1 AGAINST THE CLINICIAN REFERENCE (n = {len(d['dialogues'])} DIALOGUES)")
+          f"ROUGE-1 AGAINST THE ACI-BENCH REFERENCE NOTE (n = {len(d['dialogues'])} DIALOGUES)")
     table(s, 0.55, 2.98, [2.55, 1.45, 1.55, 2.15], [
-        ["Model", "No labels", "With labels", "Δ [95% CI]"],
+        ["Model", "No labels", "Gold labels", "Δ [95% CI]"],
         ["Qwen2.5-7B-Instruct", f"{mean[('Qwen2.5-7B-Instruct', 'rolsuz')]:.3f}",
          f"{mean[('Qwen2.5-7B-Instruct', 'rollu')]:.3f}",
          f"{q25[0]:+.3f} [{q25[1]:+.3f}, {q25[2]:+.3f}]"],

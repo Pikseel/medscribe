@@ -97,14 +97,14 @@ def s_roles_results(prs):
         ["TF-IDF + LR, pooled (ours)", "–", pct(ours["accuracy"])],
         ["TF-IDF + LR, per utterance", pct(tf["utterance_tfidf_lr"]["test"]["accuracy"]),
          pct(tf["utterance_tfidf_speaker_mean"]["test"]["accuracy"])],
-        ["BERT-base (3 seeds)", pct(summ["utterance"]["mean"]), pct(summ["speaker_mean"]["mean"])],
+        ["BERT-base (3 seeds)", pct(summ["utterance"]["mean"]), pct(summ["speaker_mean"]["mean"]) + " *"],
         ["Rule: more “you”", "–", pct(rules["you_ratio"]["test"]["accuracy"])],
         ["Rule: first speaker", "–", pct(rules["first_speaker"]["test"]["accuracy"])],
     ]
     table(s, 0.55, 3.75, [3.3, 1.6, 1.6], rows, row_h=0.41, size=12, bold_rows=(1,))
     lines(s, 0.55, 6.33, 6.5, 0.7, [
-        "BERT is slightly better on single utterances, not on speakers, so we keep the small model. "
-        "Speaker-level differences are one encounter each: not significant.",
+        "* BERT's extra miss, D2N099, has no patient lines, so it cannot be scored fairly. On the 39 encounters "
+        "with both speakers BERT and our model tie at 38, so we keep the small model.",
     ], size=11, color=MUTED)
 
     card(s, 7.35, 3.4, 5.45, 3.5)
