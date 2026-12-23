@@ -77,7 +77,8 @@ One sentence, defensible on three dialogues:
 ## Caveats
 
 - n = 3 dialogues, one model, one prompt, one greedy run. Directional, not significant.
-- The reference notes are clinician-written and much longer than the model output; they are a
-  reading aid, not a same-style gold standard.
+- The ACI-Bench reference notes were generated automatically and then reviewed and revised by
+  domain experts; they are much longer than the model output and serve as a reading aid, not a
+  same-style gold standard.
 - Transcript errors (BP, laterality, medication order) propagate into the notes; three of the
   apparent "model errors" above are inherited.

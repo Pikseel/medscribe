@@ -13,7 +13,7 @@ Outputs
     results/kisi3_final_notes.csv  one row per model, dialogue and condition
 
 Metrics
-    ROUGE-1/2/L F-measure against the clinician reference note (rouge-score, stemmer).
+    ROUGE-1/2/L F-measure against the ACI-Bench reference note (automatically generated, then reviewed and revised by domain experts; rouge-score, stemmer).
     Structural measurements reused from notes.compare_notes: note/transcript char ratio,
     first-person S sentences, ASR artefacts, empty sections.
 
@@ -125,7 +125,7 @@ def main():
     L = ["# Final note ablation — with vs without speaker roles", "",
          f"Notes: {', '.join('`' + os.path.normpath(x) + '`' for x in args.notes_dir)} · "
          f"dialogues: `{os.path.normpath(args.dialogues_dir)}` · {len(dialogues)} dialogue files.", "",
-         "ROUGE-1/2/L F-measure against the clinician reference note (rouge-score, stemmer). "
+         "ROUGE-1/2/L F-measure against the ACI-Bench reference note (automatically generated, then reviewed and revised by domain experts; rouge-score, stemmer). "
          "Ratio = note chars / transcript chars. Paired bootstrap over dialogues, 2,000 resamples, seed 0.", ""]
 
     L += ["## ROUGE by model and condition", "",
