@@ -329,7 +329,7 @@ def s_errors(prs, d):
         "Changed vs baseline: first-person copying doubles and echoes triple; number errors appear in both.",
     ], size=11.5, gap=6)
     card(s, 7.95, 4.3, 4.85, 2.6, accent=MINT)
-    label(s, 8.15, 4.42, 4.5, "ROLE ERRORS · 30 HAND-CHECKED (YUSUF)")
+    label(s, 8.15, 4.42, 4.5, "ROLE ERRORS · 30 REVIEWED IN CONTEXT (LLM-ASSISTED)")
     small(s, 8.15, 4.78, 4.5, 2.1, [
         [("17  short back-channel ", True), ("“okay .”, “bye .”", False)],
         [("5  content overlap ", True), ("both speakers say similar things", False)],
@@ -340,7 +340,7 @@ def s_errors(prs, d):
     notes(s, f"Slide 12 (~1 min 15 s, Akif): We counted {total_f} errors in the final system's 40 notes, against "
              f"{total_b} for the baseline. With labels the smaller model copies the patient in the first person "
              "twice as often and sometimes echoes the whole transcript; number errors appear with and without "
-             "labels. On the role side, 30 hand-checked utterance errors are mostly short back-channels; pooling "
+             "labels. On the role side, 30 sampled utterance errors, reviewed in context with an LLM's help, are mostly short back-channels; pooling "
              "per speaker removes them.")
 
 
@@ -504,7 +504,7 @@ def a3_changes(prs):
             ["Anonymous A/B labels as a third condition", "Not run; predicted labels and a second model added instead"],
             ["Attribution-error checklist, 2 people label 10 notes", "Not done; automatic structural checks + spot reading"],
             ["BERT role classifier vs TF-IDF on the frozen test", "Done (3 seeds)"],
-            ["Hand-check 30 utterance errors; roles on diarized ASR output", "Done"],
+            ["Hand-check 30 utterance errors; roles on diarized ASR output", "Done; the 30-error review was LLM-assisted"],
             ["Predicted vs gold roles into the note", "Done (predicted condition)"],
             ["Audio input in the demo; report skeleton", "Done"]]
     table(s, 0.55, 1.6, [6.3, 5.95], rows, row_h=0.44, size=11)
@@ -539,7 +539,7 @@ def a5_repro(prs):
         [("This deck and the report: ", True), ("python -m app.build_final_deck · python report/build_report.py", False)],
         [("Seeds: ", True), ("bootstrap seed 0, 2,000 resamples; BERT seeds 0, 1, 2; note decoding greedy "
                              "(no sampling).", False)],
-        [("Library versions: ", True), ("Python 3.10; numpy 2.5.4, scipy 1.18.1, scikit-learn 1.9.1, "
+        [("Library versions: ", True), ("Python 3.12.4; numpy 2.5.4, scipy 1.18.1, scikit-learn 1.9.1, "
                                         "rouge-score 0.1.2, python-pptx 1.0.2 (requirements.txt); transformers ≥ 5.27 "
                                         "with bitsandbytes 4-bit for the LLMs; whisperx + pyannote.audio on Colab.", False)],
         [("Frozen inputs: ", True), ("roles/predicted/test/*.json (40 dialogues), notes/istem_v1.txt (prompt).", False)],
