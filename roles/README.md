@@ -120,11 +120,9 @@ kalmamak için 5-fold ortalama accuracy ve macro-F1 değerleridir.
 roles/.venv/bin/python -m roles.build_slides
 ```
 
-Komut aynı tasarım dilinde üç Kişi 2 slaydı üretir:
+Komut dört ayrıntılı Kişi 2 slaydı üretir: yöntem, BERT karşılaştırması, etiket
+denetimi ve PriMock57 dayanıklılığı. Çıktı `results/kisi2_slides.pptx` yereldir
+(repoda tutulmaz); soru-cevap için yedek olarak kullanılabilir.
 
-- yöntem ve sayısal model özellikleri,
-- 5-fold cross-validation ile holdout karşılaştırması,
-- Kişi 1 ASR çıktısı üzerinde uçtan uca entegrasyon.
-
-Çıktı `results/kisi2_slides.pptx` yereldir (repoda tutulmaz). Final sunumda
-yöntem slaytı `app/build_deck.py` içinden doğrudan kullanılır.
+Final sunumun 5. ve 6. slaytları `roles/build_final_slides.py` içindedir ve
+`python -m app.build_final_deck` tarafından çağrılır.

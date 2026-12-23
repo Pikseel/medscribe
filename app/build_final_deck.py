@@ -27,6 +27,7 @@ from asr.build_slides import s_asr
 from notes.build_final_slides import s_notes_design, s_notes_results
 from notes.build_slides import (BG, BODY_FONT, INK, MINT, MUTED, SOFT, TEAL, TEAL2, TITLE_FONT,
                                 WHITE, para, rect, textbox)
+from roles.build_final_slides import s_roles_method, s_roles_results
 
 TEAM = ["Alp Enes Şeker", "Yusuf Eren Nalbant", "Ali Iskif", "Mehmet Akif Çavuş"]
 REPO = "github.com/Pikseel/medscribe"
@@ -240,10 +241,8 @@ def main():
     s_problem(prs)                                                                  # 2  0:45
     s_system(prs)                                                                   # 3  0:45
     s_asr(prs)                                                                      # 4  1:00
-    slot(prs, "Kişi 2 · Yusuf", "SPEAKER-ROLE CLASSIFICATION · METHOD", "1 minute",
-         "roles/README.md, results/kisi2_*")                                        # 5
-    slot(prs, "Kişi 2 · Yusuf", "SPEAKER-ROLE CLASSIFICATION · RESULTS", "1 minute",
-         "results/kisi2_*, results/kisi4_role_eval.json")                          # 6
+    s_roles_method(prs)                                                             # 5  1:00
+    s_roles_results(prs)                                                            # 6  1:00
     s_notes_design(prs)                                                             # 7  1:00
     s_notes_results(prs)                                                            # 8  1:00
     s_demo(prs)                                                                     # 9  2:00

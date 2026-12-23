@@ -17,12 +17,12 @@ python report/build_report.py      # repo kökünden
 | `sections/02_related_work.md` | 2 Related Work | **Kişi 3 (Ali)** (taslak: Kişi 4) | düzenlendi; 2024–2025 kaynakları eklendi |
 | `sections/03_system.md` | 3 System Overview | Kişi 4 | yazıldı |
 | `sections/04_asr.md` | 4 ASR + diarization | **Kişi 1 (Alp Enes)** | bekliyor |
-| `sections/05_roles.md` | 5 Role classification | **Kişi 2 (Yusuf)** | bekliyor |
+| `sections/05_roles.md` | 5 Role classification | **Kişi 2 (Yusuf)** | yazıldı |
 | `sections/06_notes.md` | 6 Notes + role experiment | **Kişi 3 (Ali)** | tamamlandı (40 test diyaloğu × 3 koşul × 2 model) |
 | `sections/07_demo.md` | 7 Demo | Kişi 4 | yazıldı; Colab ekran görüntüsü eklenecek |
 | `sections/08_discussion.md` | 8 Discussion, limitations, conclusion | Kişi 4 | yazıldı (final sonuçla) |
 | `sections/09_contributions.md` | Team contributions | Kişi 4 | yazıldı; herkes kendi satırını kontrol eder |
-| `sections/09b_ai_use.md` | Use of AI tools (syllabus zorunlu) | Kişi 4 açtı, **herkes kendi satırını** yazar | Akif'in satırı yazıldı; Alp, Yusuf, Ali bekliyor |
+| `sections/09b_ai_use.md` | Use of AI tools (syllabus zorunlu) | Kişi 4 açtı, **herkes kendi satırını** yazar | dört satır da yazıldı |
 | `sections/10_references.md` | References | otomatik | `REFERENCES.md`'den gelir |
 
 Her "bekliyor" dosyasının içinde, repodaki hangi sonuç dosyalarının kullanılacağını yazan bir rehber var. Rehberi silip yerine metni yazmanız yeterli; başlığı koruyun. Yeni kaynak eklerseniz `REFERENCES.md`'ye ekleyin. Şekiller `report/figures/` altına.
