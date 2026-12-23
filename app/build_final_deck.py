@@ -505,7 +505,7 @@ def a2_roles(prs, d):
 
     rows = [["Role system (ACI-Bench)", "Dev (20)", "Test (40)"],
             ["Rule: first speaker is the doctor", acc("first_speaker", "dev"), acc("first_speaker", "test")],
-            ["Rule: speaker who says “you” more", acc("you_ratio", "dev"), acc("you_ratio", "test")],
+            ["Rule: higher rate of “you” words", acc("you_ratio", "dev"), acc("you_ratio", "test")],
             ["TF-IDF + LR, pooled per speaker (ours)", acc("tfidf_lr", "dev"), acc("tfidf_lr", "test")],
             ["TF-IDF + LR, per utterance (utterance acc.)", acc("utterance_tfidf_lr", "dev"),
              acc("utterance_tfidf_lr", "test")],
@@ -523,11 +523,20 @@ def a2_roles(prs, d):
     sm10 = 100 * sum(int(x["dogru_n"]) for x in sub) / sum(int(x["cumle"]) for x in sub)
     card(s, 9.65, 1.6, 3.15, 3.0, accent=MINT)
     label(s, 9.85, 1.72, 2.9, "ASR + DIARIZATION (PRIMOCK57)")
-    small(s, 9.85, 2.1, 2.85, 2.4, [f"Whisper {m}: {c / t * 100:.1f}% speaker accuracy ({c:,}/{t:,} utterances, "
-                                    f"{k} consultations)" for m, (c, t, k) in asr.items()]
-          + [f"Whisper small on the same 10: {sm10:.1f}%",
-             f"Word error rate (small, 20 consultations): {pct(wer()[0])} raw, about {pct(wer()[1], 0)} with ok = okay",
-             f"Roles out of domain: {pm['accuracy'] * 100:.0f}% of {pm['n']} PriMock57 consultations"], size=10, gap=4)
+    def spread(rows_, key="dogruluk"):
+        v = [float(x[key]) for x in rows_]
+        return f"[{min(v) * 100:.1f}–{max(v) * 100:.1f}]"
+
+    with open(R("results", "kisi1_wer_small.csv"), encoding="utf-8") as f:
+        wer_rows = list(csv.DictReader(f))
+    small(s, 9.85, 2.05, 2.85, 2.5, [
+        *[f"Whisper {m}: {c / t * 100:.1f}% {spread(d['asr'][m])} speaker accuracy, {c:,}/{t:,} utterances, "
+          f"{k} consultations" for m, (c, t, k) in asr.items()],
+        f"Whisper small on the same 10: {sm10:.1f}% {spread(sub)}",
+        f"Word error rate (small, 20): {pct(wer()[0])} {spread(wer_rows, 'wer')} raw, about {pct(wer()[1], 0)} with ok = okay",
+        f"Roles out of domain: {pm['accuracy'] * 100:.0f}% of {pm['n']} PriMock57 consultations",
+        "[ ] = lowest–highest consultation",
+    ], size=9.5, gap=3)
     hp = d["bert"]["hyperparameters"]
     small(s, 0.55, 4.75, 12.2, 2.2, [
         [("TF-IDF + LR: ", True), ("word 1–2-grams (max 30k) + char 3–5-grams (max 50k), min_df 2, logistic "
@@ -558,14 +567,14 @@ def a2_robust(prs, d):
     rows = [["PriMock57, our model unless noted", "Consultations correct [95% CI]"],
             ["Full transcript", acc(A["assign_roles"])],
             ["Full transcript, rule: first speaker", acc(A["first_speaker"])],
-            ["Full transcript, rule: says “you” more", acc(A["you_ratio"])]]
+            ["Full transcript, rule: higher “you” rate", acc(A["you_ratio"])]]
     rows += [[f"First {k.split('_')[0]} min", acc(v)] for k, v in B.items()]
     rows += [[f"First {k.split('_')[0]} utterances", acc(v)] for k, v in B2.items()]
     table(s, 0.55, 1.6, [3.6, 3.6], rows, row_h=0.34, size=10)
-    sim = [["Simulated diarization errors (20 seeds)", "Doctor found", "Utterance role acc."]]
-    sim += [[f"{k} the measured error rate", f"{C[k]['mapping_accuracy_mean'] * 100:.1f}%",
-             f"{C[k]['utterance_role_accuracy_mean'] * 100:.1f}%"] for k in C if re.fullmatch(r"\d+x", k)]
-    table(s, 8.0, 1.6, [2.6, 1.0, 1.2], sim, row_h=0.44, size=9.5)
+    sim = [["Simulated diarization errors, 20 seeds", "Doctor found, mean (min)", "Utterance role acc., mean (min)"]]
+    sim += [[f"{k} the measured error rate", f"{C[k]['mapping_accuracy_mean'] * 100:.1f}% ({C[k]['mapping_accuracy_min'] * 100:.1f})",
+             f"{C[k]['utterance_role_accuracy_mean'] * 100:.1f}% ({C[k]['utterance_role_accuracy_min'] * 100:.1f})"] for k in C if re.fullmatch(r"\d+x", k)]
+    table(s, 8.0, 1.6, [1.95, 1.4, 1.45], sim, row_h=0.46, size=9.5)
     g, h = cv["group_5fold"], cv["holdout"]
     small(s, 8.0, 4.2, 4.8, 2.7, [
         [("Real ASR output: ", True), (f"one recording, {D['utterance_role_accuracy'] * 100:.1f}% of "
