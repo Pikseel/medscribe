@@ -368,8 +368,8 @@ def s_errors(prs, d):
     label(s, 8.15, 4.7, 4.5, "ROLE MODULE · 30 ERRORS, LLM-CATEGORISED")
     small(s, 8.15, 5.04, 4.5, 1.9, [
         [("17  short back-channel ", True), ("“okay .”, “bye .”", False)],
-        [("5  content overlap ", True), ("either speaker could say it", False)],
-        [("5  dataset tag error ", True), ("D2N114: “good morning julie …” = Patient", False)],
+        [("5  other ", True), ("4 are clear doctor lines the model missed", False)],
+        [("5  dataset tag error ", True), ("D2N114: “i know you were sent here by …” = Patient", False)],
         [("3  patient says “you” ", True), ("addresses the doctor directly", False)],
         "Sampled from the per-utterance model, not the final one.",
     ], size=10.5, gap=3)
@@ -635,7 +635,8 @@ def a5_repro(prs):
         "    → means and Δ in results/kisi3_final_notes.md; row CIs and slide 10 in results/Team17_FinalPresentation.pptx",
         [("Regenerate the notes (GPU, Colab T4): ", True),
          ("python -m notes.run_final --model qwen2.5 --force  and  --model qwen3.5 --force  (notes/colab_final.ipynb)", False)],
-        [("Role results: ", True), ("python -m roles.train_roles, then python -m eval.role_eval; BERT: python -m eval.bert_role_eval", False)],
+        [("Role results: ", True), ("python -m roles.train_roles, then python -m eval.role_eval; BERT: python -m eval.bert_role_eval; "
+                                   "PriMock57: python -m eval.primock_role_eval", False)],
         [("This deck and the report: ", True), ("python -m app.build_final_deck · python report/build_report.py", False)],
         [("Seeds: ", True), ("bootstrap 0 (2,000 resamples); BERT 0, 1, 2; logistic regression 42; diarization noise 0–19; note decoding greedy "
                              "(no sampling).", False)],
