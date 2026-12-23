@@ -2,7 +2,7 @@
 
 Notes: `notes/final_outputs`, `notes/final_outputs_qwen35` · dialogues: `roles/predicted/test` · 40 dialogue files.
 
-ROUGE-1/2/L F-measure against the clinician reference note (rouge-score, stemmer). Ratio = note chars / transcript chars. Paired bootstrap over dialogues, 2,000 resamples, seed 0.
+ROUGE-1/2/L F-measure against the ACI-Bench reference note (automatically generated, then reviewed and revised by domain experts; rouge-score, stemmer). Ratio = note chars / transcript chars. Paired bootstrap over dialogues, 2,000 resamples, seed 0.
 
 ## ROUGE by model and condition
 
