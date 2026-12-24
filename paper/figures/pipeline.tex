@@ -1,0 +1,13 @@
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{times}
+\usetikzlibrary{arrows.meta,positioning}
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,node distance=3.6mm,
+ b/.style={draw,rounded corners=1.5pt,align=center,text width=70mm,inner sep=3pt}]
+\node[b] (a) {\textbf{Speech recognition and diarization}\\WhisperX, pyannote (pretrained)};
+\node[b,below=of a] (r) {\textbf{Speaker roles}\\TF-IDF + logistic regression (trained by us)};
+\node[b,below=of r,fill=black!10] (p) {\textbf{The one change: line prefix}\\baseline: ``any fever?''\qquad method: ``Doctor: any fever?''};
+\node[b,below=of p] (l) {\textbf{SOAP note}\\LLM with a fixed prompt};
+\draw[->] (a)--(r); \draw[->] (r)--(p); \draw[->] (p)--(l);
+\end{tikzpicture}
+\end{document}

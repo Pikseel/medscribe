@@ -1,0 +1,280 @@
+\documentclass{ieeeaccess}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{url}
+\usepackage{color}
+\usepackage{booktabs}
+% Open points for the team are red. Delete this macro's uses before submission.
+\newcommand{\todo}[1]{{\color{red}[TODO: #1]}}
+\makeatletter\input{t1ptm.fd}\makeatother
+\DeclareFontShape{T1}{ptm}{n}{it}{<->ssub*ptm/m/it}{}
+\renewcommand{\arraystretch}{1.25}
+\begin{document}
+\history{CSE 484 / 654 final project paper, Team 17, January 2027.}
+\doi{}
+
+\title{Do Speaker Labels Help an LLM Write a Clinical Note? Role Detection and SOAP Note Generation from Doctor--Patient Conversations}
+\author{\uppercase{Alp Enes {\c{S}}eker}, \uppercase{Yusuf Eren Nalbant}, \uppercase{Ali Iskif}, and \uppercase{Mehmet Akif {\c{C}}avu{\c{s}}}}
+\address{Department of Computer Engineering, Gebze Technical University, Kocaeli, T\"urkiye}
+\tfootnote{Team 17. Code: \url{https://github.com/Pikseel/medscribe}}
+\markboth
+{Team 17: Do Speaker Labels Help an LLM Write a Clinical Note?}
+{Team 17: Do Speaker Labels Help an LLM Write a Clinical Note?}
+\corresp{Corresponding author: \todo{name and e-mail}}
+
+\begin{abstract}
+Speech recognition with diarization separates speakers but does not say which one is the doctor. We ask whether Doctor/Patient speaker labels improve the SOAP note that an open large language model writes from a transcript. A text classifier trained on ACI-Bench labels the speakers, and Qwen2.5-7B or Qwen3.5-9B writes the note with a fixed prompt. The classifier finds the doctor in 39 of 40 held-out encounters (97.5\%). On the same 40 dialogues, its labels change ROUGE-1 by $-0.033$ (95\% interval $-0.053$ to $-0.014$) with Qwen2.5-7B and by $+0.003$ ($-0.009$ to $+0.014$) with Qwen3.5-9B. Labels therefore do not improve the note as measured by ROUGE, and they lower the score of the smaller model. Whether they reduce errors about who said what remains untested.
+\end{abstract}
+
+\begin{keywords}
+Clinical note generation, large language models, SOAP notes, speaker diarization, speaker role classification
+\end{keywords}
+
+\titlepgskip=-15pt
+\maketitle
+
+\section{Introduction}
+\label{sec:introduction}
+\PARstart{A}{fter} a consultation, the doctor has to write a note. A common structure is SOAP: Subjective (what the patient reports), Objective (findings and measurements), Assessment (the clinical interpretation) and Plan (the next steps). Several studies generate such notes directly from the conversation \cite{krishna2021,yim2023,abacha2023a}, and with large language models (LLMs) this can be done with a prompt and no training.
+
+A system that starts from audio has a gap in the middle. Speech recognition and diarization \cite{radford2023,bain2023,bredin2020} return a transcript with anonymous speakers, \texttt{SPEAKER\_00} and \texttt{SPEAKER\_01}. For a clinical note the roles seem to matter. ``Any fever?'' followed by ``No'' is a denied symptom, not a complaint, and what the patient reports belongs in a different section from what the doctor concludes. This leads to our research question: \emph{do Doctor/Patient speaker labels improve the SOAP note that an LLM writes from a transcript?}
+
+We test three claims.
+\begin{itemize}
+\item \textbf{C1.} The doctor can be identified from the text alone, and the decision should be made per speaker, not per utterance. Our results support this claim.
+\item \textbf{C2.} Speaker labels raise the ROUGE score of the generated note. Our results refute this claim for both models we tested.
+\item \textbf{C3.} Errors of the role classifier reduce the quality of the note. We find no evidence for this: predicted and gold labels lead to the same conclusion.
+\end{itemize}
+We also connect the parts into a working demo that takes text or audio and shows the notes written with and without labels side by side.
+
+\section{Related Work}
+\label{sec:related}
+\textbf{Note generation from conversations.} Krishna \emph{et al.} \cite{krishna2021} first extract the utterances relevant to each SOAP section and then summarize them with trained models. Ben Abacha \emph{et al.} \cite{abacha2023a} compare models for the same task, and the MEDIQA-Chat 2023 shared tasks \cite{abacha2023b} evaluated many systems. We train nothing for the note. The prompt and the model stay fixed, so that one input variable can be isolated.
+
+\textbf{Open models and evaluation.} Brake and Schaaf \cite{brake2024} compare one model that writes the whole note with separate models for each section. The two designs differ by less than 1\% in ROUGE, while human reviewers see a difference in consistency. They change the design of the model; we change its input. Wang \emph{et al.} \cite{wangh2025} adapt a 13B model in several training stages, and physicians rate 92.8\% of the individual evaluations acceptable or better. Our setting has no adaptation at all.
+
+\textbf{Roles in generation.} NoteChat \cite{wangj2024} uses separate doctor and patient agents to write a dialogue from a note. We study the opposite direction: whether a model that writes a note from a dialogue benefits from seeing the roles.
+
+\section{Data}
+\label{sec:data}
+\textbf{ACI-Bench} \cite{yim2023} (CC BY 4.0) contains role-played visits whose lines carry a \texttt{[doctor]} or \texttt{[patient]} tag, together with a reference note. The reference notes were generated automatically and then revised by experts. We use the official splits in Table~\ref{tab:data}. Lines of a third person (\texttt{[patient\_guest]}; 38 in dev and 50 in test) are removed, which leaves two encounters with doctor lines only, D2N076 in dev and D2N099 in test. The 40 test encounters were fixed before the final experiments and were not used for training or for changing the prompt.
+
+\begin{table}[t]
+\caption{ACI-Bench Splits After Preprocessing}
+\label{tab:data}
+\centering
+\begin{tabular}{lrrl}
+\toprule
+Split & Encounters & Utterances & Use\\
+\midrule
+Train & 67 & 3,733 & role classifier\\
+Dev & 20 & 1,012 & checking role models\\
+Test (frozen) & 40 & 2,032 & roles and notes\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A test example (D2N092) reads: \emph{Doctor:} ``why are we seeing you today?'' \emph{Patient:} ``um, my arm hurts right here. kind of toward my wrist.'' \emph{Doctor:} ``how did that happen?'' The reference note begins with ``Right arm pain'' and later states that the patient ``denies any numbness or tingling in her hand.''
+
+\textbf{PriMock57} \cite{papadopoulos2022} (CC BY 4.0) contains 57 mock primary-care consultations with the doctor and the patient on separate audio channels. We use 20 consultations to measure speech recognition and all 57 transcripts to test the role classifier outside its training domain.
+
+\section{Method}
+\label{sec:method}
+Fig.~\ref{fig:pipeline} shows the system. All modules read and write the same JSON dialogue, so each one can be replaced or tested alone.
+
+\Figure[t!](topskip=0pt, botskip=0pt, midskip=0pt)[width=\columnwidth]{figures/pipeline.pdf}
+{Pipeline. The baseline and the method differ only in the shaded step. Text input skips the first step.\label{fig:pipeline}}
+
+\subsection{Speech Recognition and Diarization}
+We use WhisperX \cite{bain2023} with the Whisper \cite{radford2023} \texttt{small} model and the pyannote \cite{bredin2020} pipeline ``speaker-diarization-community-1,'' both as released. The output is a list of segments with start time, end time, speaker and text.
+
+\subsection{Speaker Role Classifier}
+All utterances of one speaker are joined into one document. We compute TF-IDF features over word 1--2-grams and character 3--5-grams (26,533 features) and train a logistic regression with balanced class weights. For two speakers the two probabilities are compared, so exactly one becomes the doctor. The speaker names are never a feature. We compare this model with two rules (the first speaker is the doctor; the speaker with the higher rate of ``you'' words is the doctor), with the same classifier trained on single utterances, and with BERT \cite{devlin2019} fine-tuned on single utterances.
+
+\subsection{Note Generation: Baseline and Method}
+The note is written by an open instruction-tuned LLM. We do not train it; its behavior comes from one fixed prompt. The prompt gives the model the task of a clinical scribe and six rules, which we shorten here:
+\begin{enumerate}
+\item use only information stated in the transcript;
+\item record a denied symptom as denied, never as present;
+\item do not turn a question of the doctor into a complaint;
+\item if speaker labels are present, use them to separate S from O; if they are absent, infer the speaker from the content;
+\item write ``Not mentioned in the transcript'' for an empty section;
+\item return only JSON with the keys S, O, A and P.
+\end{enumerate}
+Rule 4 lets the same prompt serve both conditions. We compare three inputs:
+\begin{itemize}
+\item \textbf{Baseline:} the transcript lines without any speaker information.
+\item \textbf{Method:} the same lines, each starting with \texttt{Doctor:} or \texttt{Patient:}, as predicted by our classifier.
+\item \textbf{Gold labels:} the same, with the ACI-Bench tags. This condition shows the effect of labels without classifier errors.
+\end{itemize}
+The prefix is the only change. Prompt, model, decoding and utterances are the same.
+
+\section{Experimental Setup}
+\label{sec:setup}
+\textbf{Metrics.} For notes, the main metric is the ROUGE-1 F-score against the reference note; we also report ROUGE-2 and ROUGE-L \cite{lin2004}. For roles, we report the share of encounters in which the doctor is found.
+
+\textbf{Spread and decision rule.} Decoding is greedy, so there are no sampling seeds. We resample the 40 dialogues with a paired bootstrap (2,000 resamples, seed 0) and report 95\% percentile intervals. We call a difference real only if its interval excludes zero. This rule was fixed at the mid-project stage, before the final runs.
+
+\textbf{Models and compute.} The notes are written by Qwen2.5-7B-Instruct \cite{qwen25} and Qwen3.5-9B \cite{qwen35} (thinking mode off), both in 4-bit precision on a Google Colab T4 GPU, with at most 1,500 new tokens (2,500 on a retry). The 120 notes of one model take about one hour. The role classifier trains in seconds on a CPU (seed 42). BERT-base is trained for 2 epochs with learning rate $2\cdot10^{-5}$, batch size 16, maximum length 128 and seeds 0, 1 and 2.
+
+\section{Results}
+\label{sec:results}
+\subsection{Main Result: Notes With and Without Labels}
+
+\begin{table*}[t]
+\caption{Main Results on the 40 Frozen Test Dialogues. Mean and 95\% Bootstrap Interval; the Difference Is Paired With the Baseline of the Same Model}
+\label{tab:main}
+\centering
+\begin{tabular}{llccccc}
+\toprule
+Model & Input & ROUGE-1 & ROUGE-2 & ROUGE-L & ROUGE-1 difference & Real?\\
+\midrule
+Qwen2.5-7B & no labels (baseline) & 0.460 [0.442, 0.478] & 0.193 & 0.271 & -- & --\\
+Qwen2.5-7B & predicted labels (method) & 0.427 [0.407, 0.448] & 0.171 & 0.254 & $-0.033$ [$-0.053$, $-0.014$] & yes, lower\\
+Qwen2.5-7B & gold labels & 0.427 [0.406, 0.448] & 0.172 & 0.254 & $-0.033$ [$-0.053$, $-0.014$] & yes, lower\\
+\midrule
+Qwen3.5-9B & no labels (baseline) & 0.525 [0.507, 0.542] & 0.226 & 0.318 & -- & --\\
+Qwen3.5-9B & predicted labels (method) & 0.528 [0.510, 0.546] & 0.224 & 0.313 & $+0.003$ [$-0.009$, $+0.014$] & no\\
+Qwen3.5-9B & gold labels & 0.530 [0.512, 0.547] & 0.224 & 0.313 & $+0.005$ [$-0.007$, $+0.016$] & no\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:main} gives one row per system. With Qwen2.5-7B, labels lower ROUGE-1 by 0.033 and the interval excludes zero; ROUGE-2 and ROUGE-L also fall. With Qwen3.5-9B the interval contains zero. The answer to our research question is therefore no: labels do not improve the note as measured by ROUGE, and claim C2 is refuted for these models and this prompt. A second run of Qwen2.5-7B with another version of the \texttt{transformers} library gave a similar difference with gold labels ($-0.031$ [$-0.050$, $-0.014$]).
+
+Fig.~\ref{fig:diff} shows the difference for every dialogue. With Qwen2.5-7B, labels lower ROUGE-1 in 27 of the 40 dialogues, and the losses (up to 0.18) are larger than the gains (up to 0.10). With Qwen3.5-9B, gains and losses are small and of similar size. The lower mean of the smaller model is therefore not the effect of one dialogue.
+
+\Figure[t!](topskip=0pt, botskip=0pt, midskip=0pt)[width=\columnwidth]{figures/differences.pdf}
+{ROUGE-1 of the note with predicted labels minus ROUGE-1 of the note without labels, one bar per test dialogue.\label{fig:diff}}
+
+\subsection{Ablation: Source of the Labels and Choice of Model}
+\textbf{Gold or predicted labels.} The two conditions give identical notes for 39 of the 40 dialogues. The exception is D2N114, where the doctor and patient tags of the dataset appear to be swapped. Classifier errors therefore do not explain the result, and we find no support for C3.
+
+\textbf{Model.} The larger and newer Qwen3.5-9B scores higher in every condition and does not react to the labels. The two models differ in size and generation, so this is a check of robustness and not a controlled comparison.
+
+\textbf{What labels change.} With Qwen2.5-7B, notes written with labels contain more first-person sentences in S (1.48 against 0.70 per note), but the interval of the difference contains zero ($+0.78$ [$-0.33$, $+1.95$]). We cannot claim a general change of style.
+
+\subsection{Speaker Roles}
+\begin{table}[t]
+\caption{Role Classification on ACI-Bench (\%)}
+\label{tab:roles}
+\centering
+\begin{tabular}{lcc}
+\toprule
+System & Utterance, test & Doctor found, test\\
+\midrule
+TF-IDF + LR, pooled (ours) & -- & 97.5 [92.5, 100]\\
+TF-IDF + LR, per utterance & 86.8 [82.7, 90.4] & 97.5 [92.5, 100]\\
+BERT, 3 seeds & 88.1 (87.7--88.5) & 95.0$^{*}$\\
+Rule: rate of ``you'' words & -- & 97.5 [92.5, 100]\\
+Rule: first speaker & -- & 95.0 [87.5, 100]\\
+\bottomrule
+\multicolumn{3}{p{80mm}}{\footnotesize Square brackets: 95\% interval. Round brackets: range over seeds. $^{*}$The BERT script counts D2N099, which has no patient line, as an error. On the 39 encounters with both speakers, BERT and our model both find the doctor in 38.}
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:roles} supports C1. Single utterances are classified correctly in 86.8\% of cases, but averaging them per speaker finds the doctor in 97.5\% of the encounters. BERT is slightly better on utterances and equal on speakers, so we keep the smaller model. The simple ``you'' rule is as good as our model: complete two-person visits are an easy case, and 40 encounters cannot separate the best systems.
+
+On PriMock57, without retraining, the classifier is correct for all 57 consultations, while the first-speaker rule falls to 70.2\%. The length of the dialogue matters most. As Fig.~\ref{fig:length} shows, the first 4 utterances give 70.2\%, and 10 utterances give 98.2\%. The demo therefore shows a warning below 10 utterances.
+
+Diarization errors change the text of each speaker. We simulated them on the first five minutes of the PriMock57 transcripts by moving utterances to the wrong speaker at the error rates we measured on real audio, and at multiples of these rates (20 random seeds each). Up to four times the measured rates the doctor is still found in every consultation, and in 99.6\% at six times. The share of utterances with the correct role falls from 95.5\% to 76.3\%, because the moved utterances themselves stay wrong. The simulation treats errors as independent, which real errors are not. We tested real recognizer output on one recording only: both speakers received the right role, and 56 of 64 segments (87.5\%) were labeled correctly.
+
+\Figure[t!](topskip=0pt, botskip=0pt, midskip=0pt)[width=\columnwidth]{figures/length.pdf}
+{Role accuracy on PriMock57 when only the first utterances are kept (57 consultations; 48 for two utterances, where both speakers must have spoken). Bars are 95\% intervals.\label{fig:length}}
+
+\subsection{Speech Recognition and Diarization}
+We mix the two channels of 20 PriMock57 consultations into one and use the first five minutes of each. The correct speaker of an utterance is the one whose own channel is louder, so the reference is approximate. Table~\ref{tab:asr} shows that 93.8\% of the utterances are assigned to the correct speaker and that the errors concentrate on utterances shorter than one second, such as ``yes'' or ``mm-hm.'' The \texttt{medium} model gives no clear gain, so we keep \texttt{small}.
+
+The word error rate of the \texttt{small} model is 18.4\% (3,130 errors in 17,004 words): 1,016 substitutions, 1,769 deletions and 345 insertions. Of the substitutions, 231 are only ``ok'' against ``okay''; without them the rate is about 17\%. A control recording in which one person reads both roles is recognized as one speaker. Diarization follows the voice and not the role, which is why a separate role step is needed.
+
+\begin{table}[t]
+\caption{Speaker Accuracy on PriMock57}
+\label{tab:asr}
+\centering
+\begin{tabular}{lrr}
+\toprule
+Condition & Correct / all & Accuracy (\%)\\
+\midrule
+\texttt{small}, 20 consultations & 1,923 / 2,050 & 93.8\\
+\quad utterances $<$ 1 s & 592 / 674 & 87.8\\
+\quad utterances $\geq$ 1 s & 1,331 / 1,376 & 96.7\\
+\texttt{small}, 10 consultations & 983 / 1,024 & 96.0\\
+\texttt{medium}, same 10 & 1,027 / 1,064 & 96.5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Demo}
+The demo is a web page that runs on one Colab T4 GPU. The user pastes a conversation with speakers A and B, or uploads audio. The page shows the transcript colored by role with the probability of each speaker, the SOAP note, and on request the note written without labels. If the dialogue is too short or only one speaker is found, a warning appears above the transcript.
+
+\section{Error Analysis}
+\label{sec:errors}
+We counted errors in the 40 notes of the final system (Qwen2.5-7B with predicted labels) and in the 40 baseline notes. Three categories concern the text of S and are found with fixed rules, one category per sentence. For the fourth we compared every blood pressure value spoken in the transcripts with the note. \todo{two members read the listed errors in results/note\_errors\_to\_check.csv, correct the counts if needed, and state here that the errors were checked by hand}
+
+\begin{table}[t]
+\caption{Errors in the Notes of Qwen2.5-7B}
+\label{tab:errors}
+\centering
+\begin{tabular}{@{}lrr@{\hskip 2mm}p{29mm}@{}}
+\toprule
+Category & Labels & No labels & Example (with labels)\\
+\midrule
+Repeated sentence & 24 & 2 & D2N120: ``i used to like playing golf.'' again\\
+Broken contraction & 13 & 2 & D2N104: ``i did n't know that.''\\
+Filler word & 7 & 9 & D2N097: ``um, mostly virtually, um''\\
+Wrong blood pressure & 3 & 1 & D2N110: ``one ten over sixty five'' $\rightarrow$ 140/65\\
+\midrule
+Total & 47 & 14 & 9 and 6 of 40 notes\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:errors} shows 47 errors with labels and 14 without. The increase is not spread over the notes: 19 of the 24 repeated sentences are in one note, D2N120, whose length is 79\% of its transcript. Here the model copies the dialogue instead of summarizing it. Table~\ref{tab:example} shows the same behavior in a shorter case. In D2N104, the note with labels keeps the words of the patient, while the note without labels is a summary in the third person. Copying is not limited to the labeled condition, however: in D2N110 it is the note without labels that is written in the first person. One possible reason is that lines with speaker names look like a dialogue to be continued, and our prompt never asks for a summary in the third person. We did not test this explanation. Spoken numbers are a second problem. The value 116/84 in D2N116 becomes 160/84 both with and without labels, so such errors are not caused by the labels alone.
+
+For the roles, the classifier trained on single utterances makes 269 errors on the test set. A sample of 30 contains 17 short replies such as ``okay'' that carry no role information, 5 errors in the tags of the dataset, 3 patient utterances with ``you'', and 5 others, of which 4 are clear doctor utterances. An LLM assigned these categories. \todo{a member confirms the 30 rows in results/kisi2\_error\_review.csv} Most of these errors disappear when the utterances of a speaker are combined.
+
+\begin{table}[t]
+\caption{Start of the Subjective Section for D2N104 (Qwen2.5-7B)}
+\label{tab:example}
+\centering
+\begin{tabular}{p{18mm}p{60mm}}
+\toprule
+Input & Generated text\\
+\midrule
+Predicted labels & ``i'm doing good, thank you. there were a couple days there i took an extra one, just because there was a little extra pain in my feet. [\ldots] i did n't know that.''\\
+No labels & ``Patient is doing well, on one prednisone daily due to occasional pain in feet. She took an extra prednisone once a week for a few days.''\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion and Limitations}
+\label{sec:conclusion}
+Speaker roles can be recovered from the text of a consultation with high accuracy, but adding them to the transcript did not improve the note that an LLM writes. With Qwen2.5-7B the labels lowered ROUGE, and a few notes copied the dialogue instead of summarizing it; with Qwen3.5-9B they made no measurable difference. For prompt-only note generation with these models, the role step can be left out without losing ROUGE. It may still help a person who reads the transcript, which we did not test.
+
+The study has clear limits. The data are English and role-played, and the test set has 40 dialogues. We used one prompt, two models and one greedy output per input. ROUGE measures word overlap with one reference note; it does not measure clinical correctness and cannot see who reported a symptom. Whether labels reduce such errors is still open. The roles were scored on transcripts whose speakers were already separated, and we did not score the full path from audio to note. The next steps are a manual count of who-said-what errors by two readers, a condition with anonymous labels A and B, and a prompt that asks for a third-person summary. The generated notes contain errors, including wrong numbers, and must be checked by a clinician.
+
+\section*{Acknowledgment}
+The authors used Claude (Anthropic) to help write code, analyze errors and draft the text of this paper, and GPT-6.3 Astra (OpenAI) to review an earlier version of the results. The authors reviewed and edited the content and take full responsibility for it. \todo{every member confirms that this is accurate}
+
+\begin{thebibliography}{00}
+\bibitem{krishna2021} K. Krishna, S. Khosla, J. P. Bigham, and Z. C. Lipton, ``Generating SOAP notes from doctor-patient conversations using modular summarization techniques,'' in \emph{Proc. ACL-IJCNLP}, 2021, pp. 4958--4972, doi: 10.18653/v1/2021.acl-long.384.
+\bibitem{yim2023} W. Yim, Y. Fu, A. Ben Abacha, N. Snider, T. Lin, and M. Yetisgen, ``Aci-bench: A novel ambient clinical intelligence dataset for benchmarking automatic visit note generation,'' \emph{Sci. Data}, vol. 10, Art. no. 586, 2023, doi: 10.1038/s41597-023-02487-3.
+\bibitem{abacha2023a} A. Ben Abacha, W. Yim, Y. Fan, and T. Lin, ``An empirical study of clinical note generation from doctor-patient encounters,'' in \emph{Proc. EACL}, 2023, pp. 2291--2302, doi: 10.18653/v1/2023.eacl-main.168.
+\bibitem{radford2023} A. Radford, J. W. Kim, T. Xu, G. Brockman, C. McLeavey, and I. Sutskever, ``Robust speech recognition via large-scale weak supervision,'' in \emph{Proc. ICML}, vol. 202, 2023, pp. 28492--28518.
+\bibitem{bain2023} M. Bain, J. Huh, T. Han, and A. Zisserman, ``WhisperX: Time-accurate speech transcription of long-form audio,'' in \emph{Proc. Interspeech}, 2023, doi: 10.21437/Interspeech.2023-78.
+\bibitem{bredin2020} H. Bredin \emph{et al.}, ``pyannote.audio: Neural building blocks for speaker diarization,'' in \emph{Proc. IEEE ICASSP}, 2020, pp. 7124--7128, doi: 10.1109/ICASSP40776.2020.9052974.
+\bibitem{abacha2023b} A. Ben Abacha, W. Yim, G. Adams, N. Snider, and M. Yetisgen, ``Overview of the MEDIQA-Chat 2023 shared tasks on the summarization \& generation of doctor-patient conversations,'' in \emph{Proc. ClinicalNLP}, 2023, pp. 503--513, doi: 10.18653/v1/2023.clinicalnlp-1.52.
+\bibitem{brake2024} N. Brake and T. Schaaf, ``Comparing two model designs for clinical note generation; Is an LLM a useful evaluator of consistency?'' in \emph{Findings Assoc. Comput. Linguistics: NAACL}, 2024, pp. 352--363, doi: 10.18653/v1/2024.findings-naacl.25.
+\bibitem{wangh2025} H. Wang \emph{et al.}, ``Towards adapting open-source large language models for expert-level clinical note generation,'' in \emph{Findings Assoc. Comput. Linguistics: ACL}, 2025, pp. 12084--12117, doi: 10.18653/v1/2025.findings-acl.626.
+\bibitem{wangj2024} J. Wang \emph{et al.}, ``NoteChat: A dataset of synthetic patient-physician conversations conditioned on clinical notes,'' in \emph{Findings Assoc. Comput. Linguistics: ACL}, 2024, pp. 15183--15201, doi: 10.18653/v1/2024.findings-acl.901.
+\bibitem{papadopoulos2022} A. Papadopoulos Korfiatis, F. Moramarco, R. Sarac, and A. Savkov, ``PriMock57: A dataset of primary care mock consultations,'' in \emph{Proc. ACL}, 2022, pp. 588--598, doi: 10.18653/v1/2022.acl-short.65.
+\bibitem{devlin2019} J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, ``BERT: Pre-training of deep bidirectional transformers for language understanding,'' in \emph{Proc. NAACL-HLT}, 2019, pp. 4171--4186, doi: 10.18653/v1/N19-1423.
+\bibitem{lin2004} C.-Y. Lin, ``ROUGE: A package for automatic evaluation of summaries,'' in \emph{Text Summarization Branches Out}, 2004, pp. 74--81.
+\bibitem{qwen25} Qwen Team, ``Qwen2.5 technical report,'' 2024, \emph{arXiv:2412.15115}.
+\bibitem{qwen35} Qwen Team, ``Qwen3.5-9B,'' model card, Hugging Face, 2026. [Online]. Available: \url{https://huggingface.co/Qwen/Qwen3.5-9B}
+\end{thebibliography}
+
+\EOD
+\end{document}

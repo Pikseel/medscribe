@@ -76,6 +76,7 @@ The datasets are not part of our work and must be taken from their official sour
 | `app/` | Gradio demo (text or audio), Colab notebook, tests, slide builders |
 | `common/` | shared JSON format and checker, sample dialogue, mock functions |
 | `results/` | metric files and presentations |
+| `paper/` | final paper (LaTeX, IEEE Access template) and its figures |
 | `report/` | earlier report draft |
 
 File names use a few Turkish words: `kisi1`–`kisi4` = team member 1–4, `rollu` = with gold labels, `rolsuz` = no labels, `istem` = prompt.
