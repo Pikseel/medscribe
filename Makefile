@@ -2,7 +2,13 @@ PYTHON ?= python3
 VENV := .repro-venv
 RUN := $(VENV)/bin/python
 
-.PHONY: reproduce
+.PHONY: table reproduce
+
+# Main results table of the paper (no GPU)
+table: $(VENV)/.ready
+	$(RUN) -m eval.main_table
+
+# Role results and the mid-project deck
 
 reproduce: $(VENV)/.ready
 	$(RUN) -m roles.train_roles
